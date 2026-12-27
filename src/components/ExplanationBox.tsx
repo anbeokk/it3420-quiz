@@ -11,6 +11,7 @@ import {
 import type { QuizQuestion } from '../types/quiz';
 import { MathText } from './MathText';
 import { formatOptionDisplay } from '../utils/grading';
+import { assetUrl } from '../utils/assetUrl';
 
 interface ExplanationBoxProps {
   question: QuizQuestion;
@@ -117,14 +118,14 @@ export const ExplanationBox: React.FC<ExplanationBoxProps> = ({
               type="button"
               onClick={() =>
                 onZoomImage(
-                  question.explanation.diagramSvg!,
+                  assetUrl(question.explanation.diagramSvg),
                   `Sơ đồ lời giải – ${question.originalCode ?? question.id}`
                 )
               }
               className="group relative w-full flex justify-center cursor-zoom-in"
             >
               <img
-                src={question.explanation.diagramSvg}
+                src={assetUrl(question.explanation.diagramSvg)}
                 alt="Sơ đồ lời giải"
                 className="max-h-72 object-contain rounded"
               />

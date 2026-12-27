@@ -1,5 +1,7 @@
 # IT3420 / IT3420E / IT3421 – Ứng dụng Luyện thi Điện tử cho Công nghệ thông tin (HUST)
 
+> **Làm bài trực tuyến ngay (không cần cài đặt):** **[https://anbeokk.github.io/it3420-quiz/](https://anbeokk.github.io/it3420-quiz/)**
+
 Ứng dụng web trắc nghiệm & luyện thi chuyên sâu cho học phần **Điện tử cho Công nghệ thông tin (IT3420 / IT3420E / IT3421 – Đại học Bách khoa Hà Nội)**, được xây dựng bằng **React + Vite + TypeScript + Tailwind CSS + KaTeX**.
 
 Toàn bộ **210 câu hỏi (187 câu duy nhất)** được trích xuất đầy đủ từ 7 tài liệu ôn tập và đối chiếu công thức, thuật ngữ chuẩn theo *Lecture Note v1.2 (27/10/2025)*.

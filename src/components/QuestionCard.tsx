@@ -14,6 +14,7 @@ import { CHAPTER_NAMES } from '../types/quiz';
 import { MathText } from './MathText';
 import { ExplanationBox } from './ExplanationBox';
 import { gradeAnswer } from '../utils/grading';
+import { assetUrl } from '../utils/assetUrl';
 
 interface QuestionCardProps {
   question: QuizQuestion;
@@ -160,26 +161,29 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             questionImages.length > 1 ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1'
           }`}
         >
-          {questionImages.map((imgSrc, imgIdx) => (
-            <button
-              key={imgIdx}
-              type="button"
-              onClick={() =>
-                onZoomImage(imgSrc, `Sơ đồ câu ${index + 1} (${question.originalCode ?? question.id})`)
-              }
-              className="group relative flex items-center justify-center bg-white rounded-xl border border-slate-200 dark:border-slate-700 p-3 hover:border-blue-400 transition cursor-zoom-in"
-            >
-              <img
-                src={imgSrc}
-                alt={`Hình minh họa câu ${index + 1}`}
-                className="max-h-72 w-auto object-contain rounded"
-                loading="lazy"
-              />
-              <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 px-2 py-1 rounded-md bg-slate-900/75 text-white text-xs opacity-80 group-hover:opacity-100 transition">
-                <ZoomIn className="w-3.5 h-3.5" /> Phóng to
-              </span>
-            </button>
-          ))}
+          {questionImages.map((imgSrc, imgIdx) => {
+            const resolvedSrc = assetUrl(imgSrc);
+            return (
+              <button
+                key={imgIdx}
+                type="button"
+                onClick={() =>
+                  onZoomImage(resolvedSrc, `Sơ đồ câu ${index + 1} (${question.originalCode ?? question.id})`)
+                }
+                className="group relative flex items-center justify-center bg-white rounded-xl border border-slate-200 dark:border-slate-700 p-3 hover:border-blue-400 transition cursor-zoom-in"
+              >
+                <img
+                  src={resolvedSrc}
+                  alt={`Hình minh họa câu ${index + 1}`}
+                  className="max-h-72 w-auto object-contain rounded"
+                  loading="lazy"
+                />
+                <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 px-2 py-1 rounded-md bg-slate-900/75 text-white text-xs opacity-80 group-hover:opacity-100 transition">
+                  <ZoomIn className="w-3.5 h-3.5" /> Phóng to
+                </span>
+              </button>
+            );
+          })}
         </div>
       )}
 
@@ -317,7 +321,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                 {opt.image && (
                   <div className="relative bg-white p-2.5 flex flex-col items-center">
                     <img
-                      src={opt.image}
+                      src={assetUrl(opt.image)}
                       alt={`Phương án ${opt.id}`}
                       onClick={() => {
                         if (!locked) handleSelectOption(opt.id);
@@ -328,7 +332,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                       type="button"
                       onClick={(e) => {
                         e.stopPropagation();
-                        onZoomImage(opt.image!, `Phương án ${opt.id}`);
+                        onZoomImage(assetUrl(opt.image), `Phương án ${opt.id}`);
                       }}
                       className="mt-1.5 inline-flex items-center gap-1 text-xs text-slate-500 hover:text-blue-600 cursor-pointer"
                     >
