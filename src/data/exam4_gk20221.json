@@ -1,0 +1,509 @@
+[
+  {
+    "id": "e4-01",
+    "originalCode": "Câu 1",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Câu trả lời nào sau đây đúng về chất bán dẫn?",
+    "options": [
+      { "id": "A", "text": "Không có đáp án đúng" },
+      { "id": "B", "text": "Electron là hạt dẫn đa số trong bán dẫn loại n, lỗ trống là hạt dẫn đa số trong bán dẫn loại p" },
+      { "id": "C", "text": "Lỗ trống là hạt dẫn đa số trong bán dẫn loại n, electron là hạt dẫn đa số trong bán dẫn loại p" },
+      { "id": "D", "text": "Electron và lỗ trống có mật độ như nhau trong mọi chất bán dẫn" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B**.",
+      "theoryRef": "Chương 2 – Mục 2.1.2: Chất bán dẫn loại n và loại p.",
+      "steps": [
+        "Bán dẫn **loại n** (pha tạp nguyên tố nhóm V như P, As) dư thừa **electron tự do** $\\Rightarrow$ hạt dẫn đa số là electron, hạt dẫn thiểu số là lỗ trống.",
+        "Bán dẫn **loại p** (pha tạp nguyên tố nhóm III như B, Al) dư thừa **lỗ trống** $\\Rightarrow$ hạt dẫn đa số là lỗ trống, hạt dẫn thiểu số là electron."
+      ],
+      "wrongOptionsNote": "Mật độ electron và lỗ trống chỉ bằng nhau trong bán dẫn thuần khiết (intrinsic), không phải mọi chất bán dẫn."
+    }
+  },
+  {
+    "id": "e4-02",
+    "originalCode": "Câu 2",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Chọn câu trả lời đúng về quá trình khuếch tán hạt tải tại lớp tiếp giáp p–n của Diode:",
+    "options": [
+      { "id": "A", "text": "Lỗ trống khuếch tán từ p sang n, electron khuếch tán từ p sang n" },
+      { "id": "B", "text": "Lỗ trống khuếch tán từ p sang n, electron khuếch tán từ n sang p" },
+      { "id": "C", "text": "Không có đáp án đúng" },
+      { "id": "D", "text": "Lỗ trống khuếch tán từ n sang p, electron khuếch tán từ p sang n" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Lỗ trống khuếch tán từ p sang n, electron khuếch tán từ n sang p).",
+      "theoryRef": "Chương 2 – Mục 2.2: Sự hình thành lớp tiếp giáp p–n và vùng nghèo.",
+      "steps": [
+        "Hạt tải luôn khuếch tán từ nơi có **nồng độ cao sang nơi có nồng độ thấp**.",
+        "Miền p giàu lỗ trống nên **lỗ trống khuếch tán từ p sang n**; miền n giàu electron nên **electron khuếch tán từ n sang p**, để lại các ion cố định trái dấu tạo thành vùng nghèo (depletion region)."
+      ]
+    }
+  },
+  {
+    "id": "e4-03",
+    "originalCode": "Câu 3",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Diode được ứng dụng tiêu biểu cho mạch nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Mạch chỉnh lưu, mạch lọc và mạch dao động" },
+      { "id": "B", "text": "Mạch lọc" },
+      { "id": "C", "text": "Mạch chỉnh lưu" },
+      { "id": "D", "text": "Mạch dao động" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Mạch chỉnh lưu).",
+      "theoryRef": "Chương 2 – Mục 2.7: Các ứng dụng của Diode (Mạch chỉnh lưu nửa chu kỳ, toàn chu kỳ).",
+      "steps": [
+        "Nhờ tính chất dẫn điện một chiều, ứng dụng cơ bản và điển hình nhất của diode là **mạch chỉnh lưu** (biến đổi dòng điện xoay chiều AC thành một chiều DC).",
+        "Mạch lọc chủ yếu dùng tụ điện/cuộn cảm (RC, LC); mạch dao động cần phần tử khuếch đại chủ động như BJT hoặc Op-Amp."
+      ]
+    }
+  },
+  {
+    "id": "e4-04",
+    "originalCode": "Câu 4",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Khi tiếp giáp B–E của transistor BJT phân cực thuận, chiều rộng vùng nghèo sẽ:",
+    "options": [
+      { "id": "A", "text": "Lúc đầu giữ nguyên, sau đó tăng lên" },
+      { "id": "B", "text": "Giảm" },
+      { "id": "C", "text": "Tăng" },
+      { "id": "D", "text": "Giữ nguyên" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Giảm).",
+      "theoryRef": "Chương 2 – Mục 2.2 & Chương 3 – Mục 3.1: Tiếp giáp p–n khi phân cực thuận.",
+      "steps": [
+        "Khi tiếp giáp p–n (ở đây là B–E) được phân cực thuận, điện trường ngoài ngược chiều với điện trường tiếp xúc bên trong, làm giảm hàng rào thế năng và đẩy các hạt đa số tiến sát về phía tiếp giáp.",
+        "Kết quả là **chiều rộng vùng nghèo giảm (thu hẹp lại)**, cho phép dòng điện thuận chạy qua dễ dàng."
+      ]
+    }
+  },
+  {
+    "id": "e4-05",
+    "originalCode": "Câu 5",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Nhận xét nào sau đây đúng nhất về transistor BJT?",
+    "options": [
+      { "id": "A", "text": "Là thiết bị hoạt động dựa trên điều khiển dòng" },
+      { "id": "B", "text": "Là thiết bị hoạt động dựa trên cả điều khiển dòng và áp" },
+      { "id": "C", "text": "Không đáp án nào đúng" },
+      { "id": "D", "text": "Là thiết bị hoạt động dựa trên điều khiển áp" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** (Là thiết bị hoạt động dựa trên điều khiển dòng).",
+      "theoryRef": "Chương 3 – Mục 3.1 & 3.6: Nguyên lý điều khiển dòng của transistor lưỡng cực BJT.",
+      "steps": [
+        "Trong vùng tích cực thuận, dòng collector tỷ lệ trực tiếp với dòng base theo quan hệ $I_C = \\beta I_B$ — tức dùng một dòng điện nhỏ $I_B$ ở cực nền để điều khiển dòng lớn $I_C$ ở cực thu.",
+        "Do đó BJT được phân loại là **linh kiện điều khiển bằng dòng điện (Current-controlled device)** (khác với MOSFET/FET là linh kiện điều khiển bằng điện áp)."
+      ]
+    }
+  },
+  {
+    "id": "e4-06",
+    "originalCode": "Câu 6",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho một transistor BJT cấu tạo từ silic mắc mạch như hình vẽ với $V_{CC} = 10\\text{ V}$, $R_C = 2\\text{ k}\\Omega$, $v_I = 5\\text{ V}$. Khi điện trở $R_C$ **tăng**, dòng điện cực đại $I_{C\\max}$ (dòng bão hòa) thay đổi như thế nào?",
+    "image": "/images/exam4/q06_bjt.png",
+    "options": [
+      { "id": "A", "text": "Tăng" },
+      { "id": "B", "text": "Giảm" },
+      { "id": "C", "text": "Không kết luận được" },
+      { "id": "D", "text": "Không thay đổi" }
+    ],
+    "correctAnswer": "B",
+    "systemKeyNote": "Mâu thuẫn với đáp án Moodle cũ: Hệ thống Moodle cũ (2022.1) chấm đáp án 'Không thay đổi', nhưng theo lý thuyết chuẩn trong Lecture Note Chương 3 thì I_C(max) = (V_CC − V_CE(sat)) / R_C nên khi R_C tăng, I_C(max) chắc chắn GIẢM!",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo bài giảng:** Đáp án chính xác là **B (Giảm)**. *(Đáp án theo hệ thống cũ Moodle 2022.1: D – Không thay đổi.)*",
+      "theoryRef": "Chương 3 – Mục 3.3.1: Phương trình đường tải một chiều $V_{CE} = V_{CC} - I_C R_C$ và dòng collector bão hòa cực đại.",
+      "steps": [
+        "**Phân tích chuẩn theo bài giảng:** Phương trình đường tải một chiều vòng C–E là $V_{CE} = V_{CC} - I_C R_C$.",
+        "Dòng collector cực đại $I_{C\\max}$ đạt được khi transistor bão hòa ($V_{CE} = V_{CE(\\text{sat})} \\approx 0.2\\text{ V}$, hoặc giao điểm trục tung $V_{CE}=0$): $$I_{C\\max} = \\frac{V_{CC} - V_{CE(\\text{sat})}}{R_C} \\approx \\frac{V_{CC}}{R_C}$$",
+        "Vì $R_C$ nằm ở **mẫu số**, khi $R_C$ tăng lên thì $I_{C\\max}$ bắt buộc **giảm**.",
+        "**Ghi chú về đáp án hệ thống cũ:** Trong bài thi thử Moodle 2022.1, câu này bị cài nhầm đáp án là *\"Không thay đổi\"* (có thể nhầm với câu hỏi về $I_C$ ở vùng tích cực thuận khi $I_B$ cố định thì $I_C = \\beta I_B$ không phụ thuộc $R_C$, nhưng đề lại hỏi $I_{C\\max}$!)."
+      ]
+    }
+  },
+  {
+    "id": "e4-07",
+    "originalCode": "Câu 7",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Dòng $I_B$ của một transistor **npn** ở chế độ tích cực thuận là:",
+    "options": [
+      { "id": "A", "text": "Dòng bão hòa ngược" },
+      { "id": "B", "text": "Dòng của lỗ trống" },
+      { "id": "C", "text": "Không có phương án đúng" },
+      { "id": "D", "text": "Dòng của các electron" }
+    ],
+    "correctAnswer": "B",
+    "systemKeyNote": "Mâu thuẫn với đáp án Moodle cũ: Hệ thống Moodle cũ chấm D (Dòng của các electron), tuy nhiên theo vật lý bán dẫn trong Lecture Note Chương 3, với BJT npn miền Base là loại p nên dòng I_B đi vào cực Base là dòng lỗ trống (bù đắp lỗ trống tái hợp và phun từ B sang E)!",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo bài giảng:** **B (Dòng của lỗ trống)**. *(Đáp án theo hệ thống cũ Moodle 2022.1: D – Dòng của các electron.)*",
+      "theoryRef": "Chương 3 – Mục 3.1.2: Dòng điện các hạt tải trong transistor npn ở chế độ tích cực thuận.",
+      "steps": [
+        "**Phân tích chuẩn theo bài giảng:** Ở transistor **npn**, miền Base là bán dẫn **loại p** (hạt dẫn đa số là **lỗ trống**). Khi tiếp giáp B–E phân cực thuận, một lượng nhỏ lỗ trống được phun từ Base sang Emitter và một phần lỗ trống trong Base tái hợp với các electron đi từ Emitter sang.",
+        "Để duy trì trung hòa điện tích, mạch ngoài phải liên tục cung cấp **lỗ trống** đi vào cực Base $\\Rightarrow$ bản chất dòng $I_B$ bên trong miền Base loại p là **dòng của lỗ trống** (trong khi dòng $I_C$ và phần lớn $I_E$ là dòng electron).",
+        "**Ghi chú về đáp án hệ thống cũ:** Hệ thống Moodle 2022.1 chọn đáp án **D (Dòng của các electron)** (xét theo dòng điện chạy trên dây dẫn kim loại bên ngoài cực Base vốn do electron mang điện, hoặc nhầm với dòng chính trong transistor npn)."
+      ]
+    }
+  },
+  {
+    "id": "e4-08",
+    "originalCode": "Câu 8",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Xem xét một transistor BJT tiêu chuẩn. So với miền Emitter và Collector, miền Base có đặc điểm độ dày như thế nào?",
+    "options": [
+      { "id": "A", "text": "Dày nhất" },
+      { "id": "B", "text": "Mỏng nhất" },
+      { "id": "C", "text": "Không kết luận được" },
+      { "id": "D", "text": "Có độ dày tương đương" }
+    ],
+    "correctAnswer": "B",
+    "systemKeyNote": "Mâu thuẫn với đáp án Moodle cũ: Hệ thống Moodle cũ chấm C (Không kết luận được) do lỗi cài đặt ngân hàng câu hỏi; theo mọi giáo trình và Lecture Note Chương 3, miền Base BẮT BUỘC phải MỎNG NHẤT!",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo bài giảng:** **B (Mỏng nhất)**. *(Đáp án theo hệ thống cũ Moodle 2022.1 bị sai là C – Không kết luận được.)*",
+      "theoryRef": "Chương 3 – Mục 3.1.1: Cấu trúc vật lý 3 miền Emitter – Base – Collector của transistor BJT.",
+      "steps": [
+        "**Phân tích chuẩn theo bài giảng:** Trong transistor BJT tiêu chuẩn, **miền Base được chế tạo rất mỏng (mỏng nhất)** và pha tạp nhẹ nhất để phần lớn hạt tải phun từ Emitter có thể khuếch tán xuyên qua Base sang Collector trước khi bị tái hợp, giúp đạt hệ số khuếch đại dòng $\\beta$ lớn (cỡ $50$–$300$).",
+        "**Ghi chú về đáp án hệ thống cũ:** Tệp PDF Moodle 2022.1 hiển thị đáp án *\"Không kết luận được\"* — đây là lỗi key đã biết của đề thi thử cũ, sinh viên cần nhớ kiến thức chuẩn là **Mỏng nhất**."
+      ]
+    }
+  },
+  {
+    "id": "e4-09",
+    "originalCode": "Câu 9",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 4,
+    "type": "mcq",
+    "question": "Khuếch đại thuật toán (Op-Amp) hoạt động được coi là **lý tưởng** nếu có các đặc trưng nào sau đây?",
+    "options": [
+      { "id": "A", "text": "Trở kháng đầu vào bằng vô cùng, hệ số khuếch đại vòng hở và trở kháng đầu ra bằng không" },
+      { "id": "B", "text": "Trở kháng đầu vào, hệ số khuếch đại vòng hở, trở kháng đầu ra đều bằng không" },
+      { "id": "C", "text": "Trở kháng đầu vào, hệ số khuếch đại vòng hở, trở kháng đầu ra đều bằng vô cùng" },
+      { "id": "D", "text": "Trở kháng đầu vào và hệ số khuếch đại vòng hở bằng vô cùng, trở kháng đầu ra bằng không" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** ($R_i = \\infty,\\; A_{OL} = \\infty,\\; R_o = 0$).",
+      "theoryRef": "Chương 4 – Mục 4.2: Các tính chất của Op-Amp lý tưởng.",
+      "steps": [
+        "Một Op-Amp lý tưởng thỏa mãn 3 thông số cơ bản:\n- Trở kháng đầu vào $R_i = \\infty$ (không hút dòng vào hai chân $+, -$: $i_+ = i_- = 0$).\n- Hệ số khuếch đại điện áp vòng hở $A_{OL} = \\infty$ (khi có hồi tiếp âm thì $v_+ = v_-$).\n- Trở kháng đầu ra $R_o = 0$ (điện áp ra không bị sụt áp theo tải)."
+      ]
+    }
+  },
+  {
+    "id": "e4-10",
+    "originalCode": "Câu 10",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Câu trả lời nào sau đây đúng về cấu tạo của transistor BJT?",
+    "options": [
+      { "id": "A", "text": "Một transistor BJT chỉ có một vùng nghèo" },
+      { "id": "B", "text": "Không đáp án nào đúng" },
+      { "id": "C", "text": "Một transistor BJT không có vùng nghèo" },
+      { "id": "D", "text": "Một transistor BJT có hai vùng nghèo" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** (Một transistor BJT có hai vùng nghèo).",
+      "theoryRef": "Chương 3 – Mục 3.1: Cấu trúc hai tiếp giáp p–n của BJT.",
+      "steps": [
+        "Transistor BJT (npn hoặc pnp) gồm 3 miền bán dẫn tạo thành **2 lớp tiếp giáp p–n**: tiếp giáp Base–Emitter (B–E) và tiếp giáp Base–Collector (B–C).",
+        "Tại mỗi lớp tiếp giáp p–n đều hình thành một vùng nghèo $\\Rightarrow$ một BJT có **hai vùng nghèo**."
+      ]
+    }
+  },
+  {
+    "id": "e4-11",
+    "originalCode": "Câu 11",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "duplicateOf": "e4-06",
+    "question": "Cho một BJT cấu tạo từ silic mắc như hình vẽ. Cho $V_{CC} = 10\\text{ V}$, $R_C = 2\\text{ k}\\Omega$, $v_I = 5\\text{ V}$. Khi điện trở $R_C$ tăng, dòng $I_{C\\max}$ thay đổi như thế nào?",
+    "image": "/images/exam4/q11_bjt.png",
+    "options": [
+      { "id": "A", "text": "Không thay đổi" },
+      { "id": "B", "text": "Giảm" },
+      { "id": "C", "text": "Tăng" },
+      { "id": "D", "text": "Không kết luận được" }
+    ],
+    "correctAnswer": "B",
+    "systemKeyNote": "Mâu thuẫn với đáp án Moodle cũ (lặp câu 6): Moodle cũ chấm A (Không thay đổi), nhưng theo lý thuyết chuẩn I_C(max) = (V_CC − V_CE(sat))/R_C nên khi R_C tăng thì I_C(max) GIẢM.",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo bài giảng:** **B (Giảm)**. *(Đáp án theo hệ thống cũ Moodle 2022.1: A – Không thay đổi.)*",
+      "theoryRef": "Chương 3 – Mục 3.3.1: Dòng bão hòa cực đại trên đường tải DC.",
+      "steps": [
+        "Tương tự Câu 6: $I_{C\\max} = \\dfrac{V_{CC} - V_{CE(\\text{sat})}}{R_C}$. Khi $R_C$ tăng thì mẫu số tăng nên $I_{C\\max}$ **giảm**.",
+        "*(Hệ thống Moodle cũ 2022.1 có lỗi lặp lại câu này với đáp án A – Không thay đổi.)*"
+      ]
+    }
+  },
+  {
+    "id": "e4-12",
+    "originalCode": "Câu 12",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Sử dụng định luật Kirchhoff về điện áp (KVL), hãy tìm giá trị điện áp $V_x$ trong mạch kín như hình vẽ, biết: $E = 18\\text{ V}$, $V_1 = 2.3\\text{ V}$, $V_2 = 5.1\\text{ V}$.\n\n*Chú ý: kết quả làm tròn đến 3 chữ số sau dấu phẩy (ví dụ: `3.135`).*",
+    "image": "/images/exam4/q12_kvl.png",
+    "correctAnswer": "20.800",
+    "acceptedAnswers": ["20.8", "20.80", "20.800"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập giá trị Vx (V), ví dụ: 20.800",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$V_x = 20.800\\text{ V}$**.",
+      "theoryRef": "Chương 1 – Mục 1.1: Định luật Kirchhoff về điện áp (KVL).",
+      "steps": [
+        "Đi theo chiều kim đồng hồ quanh vòng kín, lấy tổng đại số các độ tăng/giảm thế bằng $0$ (chú ý dấu $+, -$ của $V_2$: cực $-$ ở bên phải, cực $+$ ở bên trái!):",
+        "$$+E - V_1 - V_x + V_2 = 0$$",
+        "Suy ra: $$V_x = E - V_1 + V_2 = 18 - 2.3 + 5.1 = 20.800\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-13",
+    "originalCode": "Câu 13",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Cho mạch điện mắc nối tiếp như hình vẽ với $E = 10\\text{ V}$, $R_1 = 73\\ \\Omega$, $R_2 = 65\\ \\Omega$. Tính công suất tiêu thụ $P$ trên điện trở $R_2$ trong mạch?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy (đơn vị W).*",
+    "image": "/images/exam4/q13_series.png",
+    "correctAnswer": "0.341",
+    "acceptedAnswers": ["0.341"],
+    "unit": "W",
+    "numericTolerance": 0.005,
+    "placeholder": "Nhập công suất P trên R2 (W), ví dụ: 0.341",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$P_{R_2} = 0.341\\text{ W}$**.",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Mạch điện trở nối tiếp và công suất $P = I^2 R$.",
+      "steps": [
+        "Điện trở tương đương: $R_T = R_1 + R_2 = 73 + 65 = 138\\ \\Omega$.",
+        "Dòng điện trong mạch: $I = \\dfrac{E}{R_T} = \\dfrac{10}{138} \\approx 0.07246\\text{ A}$.",
+        "Công suất tiêu thụ trên $R_2$: $$P_{R_2} = I^2 R_2 = (0.07246)^2 \\times 65 = 0.3413\\text{ W} \\approx 0.341\\text{ W}$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-14",
+    "originalCode": "Câu 14",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Cho mạch điện mắc nối tiếp như hình vẽ với $E = 8\\text{ V}$, $R_1 = 221\\ \\Omega$, $R_2 = 153\\ \\Omega$. Tính dòng điện $I$ trong mạch?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy (đơn vị A).*",
+    "image": "/images/exam4/q14_series.png",
+    "correctAnswer": "0.021",
+    "acceptedAnswers": ["0.021"],
+    "unit": "A",
+    "numericTolerance": 0.002,
+    "placeholder": "Nhập dòng điện I (A), ví dụ: 0.021",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$I = 0.021\\text{ A}$**.",
+      "theoryRef": "Chương 1 – Mục 1.1: Định luật Ohm cho mạch nối tiếp.",
+      "steps": [
+        "Tổng trở mạch nối tiếp: $R_T = R_1 + R_2 = 221 + 153 = 374\\ \\Omega$.",
+        "Dòng điện trong mạch: $$I = \\frac{E}{R_T} = \\frac{8}{374} = 0.02139\\text{ A} \\approx 0.021\\text{ A}$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-15",
+    "originalCode": "Câu 15",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Cho mạch điện có diode như hình vẽ, biết: $V = 5\\text{ V}$, $V_D = 0.7\\text{ V}$, $R_1 = 45\\text{ k}\\Omega$, $R_2 = 33\\text{ k}\\Omega$, $R_3 = 42\\text{ k}\\Omega$. Tìm dòng điện qua Diode $I_D$ (đơn vị $\\text{mA}$)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy (ví dụ: `0.023`).*",
+    "image": "/images/exam4/q15_diode.png",
+    "correctAnswer": "0.023",
+    "acceptedAnswers": ["0.023", "0.023mA", "0.023 mA"],
+    "unit": "mA",
+    "numericTolerance": 0.002,
+    "placeholder": "Nhập dòng ID (mA), ví dụ: 0.023",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$I_D = 0.023\\text{ mA}$**.",
+      "theoryRef": "Chương 2 – Mục 2.5 & Chương 3 – Định lý Thevenin áp dụng cho mạch phân áp có diode.",
+      "steps": [
+        "**Bước 1 – Biến đổi Thevenin nhánh nguồn và $(R_1, R_2)$ phía bên trái diode:**\n$$V_{TH} = V \\cdot \\frac{R_2}{R_1 + R_2} = 5 \\times \\frac{33}{45 + 33} = \\frac{165}{78} = 2.1154\\text{ V}$$\n$$R_{TH} = R_1 \\parallel R_2 = \\frac{45 \\times 33}{45 + 33} = \\frac{1485}{78} = 19.0385\\text{ k}\\Omega$$",
+        "**Bước 2 – Kiểm tra điều kiện dẫn:** Vì $V_{TH} = 2.1154\\text{ V} > V_D = 0.7\\text{ V}$ nên diode phân cực thuận (dẫn điện).",
+        "**Bước 3 – Tính dòng điện qua diode $I_D$:** $$I_D = \\frac{V_{TH} - V_D}{R_{TH} + R_3} = \\frac{2.1154 - 0.7}{19.0385 + 42} = \\frac{1.4154}{61.0385} = 0.02319\\text{ mA} \\approx 0.023\\text{ mA}$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-16",
+    "originalCode": "Câu 16",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Để thực hiện phân tích một chiều, mạch khuếch đại npn được chuyển thành mạch tương đương Thevenin như hình sau. Biết: $R_{TH} = 41.2\\text{ k}\\Omega$, $V_{TH} = 6.3\\text{ V}$, $R_C = 7\\text{ k}\\Omega$, $R_E = 3.8\\text{ k}\\Omega$, $V_{CC} = 8\\text{ V}$, $\\beta = 1.6$, $V_{BE(\\text{on})} = 0.7\\text{ V}$. Hãy tính điện áp $V_{CEQ}$?\n\n*Chú ý: Làm tròn đến 3 chữ số sau dấu phẩy (đơn vị V). Giả thiết chỉ tính giá trị điện áp theo công thức vùng tích cực mà không xét tính thực tế của $\\beta$.*",
+    "image": "/images/exam4/q16_bjt_dc.png",
+    "correctAnswer": "5.689",
+    "acceptedAnswers": ["5.689"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập V_CEQ (V), ví dụ: 5.689",
+    "systemKeyNote": "Lưu ý thông số sinh tự động Moodle: β = 1.6 rất nhỏ so với BJT thực tế (β ≈ 50–300), do đó TUYỆT ĐỐI không được lấy gần đúng I_E ≈ I_C mà phải dùng công thức chính xác I_E = (β+1)I_B = 2.6 I_B (nếu dùng I_E ≈ I_C sẽ sai thành 6.106 V!).",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$V_{CEQ} = 5.689\\text{ V}$** (khớp 100% đáp án Moodle `5.689 V`; lưu ý không được xấp xỉ $I_E \\approx I_C$ vì $\\beta = 1.6$ rất nhỏ).",
+      "theoryRef": "Chương 3 – Mục 3.3.2: Phân tích mạch phân cực chia áp dùng công thức chính xác $I_E = (\\beta + 1)I_B$.",
+      "steps": [
+        "**Bước 1 – Tính dòng $I_B$ từ vòng B–E:** $$I_B = \\frac{V_{TH} - V_{BE(\\text{on})}}{R_{TH} + (1 + \\beta)R_E} = \\frac{6.3 - 0.7}{41.2 + (1 + 1.6) \\times 3.8} = \\frac{5.6}{41.2 + 9.88} = \\frac{5.6}{51.08} = 0.10963\\text{ mA}$$",
+        "**Bước 2 – Tính chính xác $I_C$ và $I_E$ (vì $\\beta = 1.6$ nhỏ nên $I_C$ và $I_E$ chênh nhau rất lớn!):** $$I_C = \\beta I_B = 1.6 \\times 0.10963 = 0.17541\\text{ mA}$$ $$I_E = (\\beta + 1) I_B = 2.6 \\times 0.10963 = 0.28504\\text{ mA}$$",
+        "**Bước 3 – Tính $V_{CEQ}$ từ vòng C–E:** $$V_{CEQ} = V_{CC} - I_C R_C - I_E R_E = 8 - 0.17541 \\times 7 - 0.28504 \\times 3.8 = 8 - 1.2279 - 1.0832 = 5.6889\\text{ V} \\approx 5.689\\text{ V}$$",
+        "**Ghi chú:** Trong thực tế BJT thường có $\\beta \\in [50, 300]$ nên $\\beta = 1.6$ là số liệu sinh ngẫu nhiên của đề Moodle; nhờ tính chính xác bằng $I_E = (\\beta+1)I_B$, kết quả khớp tuyệt đối $5.689\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "e4-17",
+    "originalCode": "Câu 17",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) với $V_A = \\infty$, $V_T = 0.026\\text{ V}$, $\\beta = 176$, $R_E = 1.8\\text{ k}\\Omega$, $R_1 \\parallel R_2 = 25.8\\text{ k}\\Omega$, $R_S = 6.8\\text{ k}\\Omega$, $R_C = 1.5\\text{ k}\\Omega$. Từ phân tích một chiều tìm được $I_{CQ} = 1.1\\text{ mA}$ và $V_{CEQ} = 5\\text{ V}$ (tích cực thuận). Chuyển sang mạch tương đương xoay chiều như hình (b). Hãy tính điện trở đầu vào $R_i$ (đơn vị $\\text{k}\\Omega$)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam4/q17_bjt_ac.png",
+    "correctAnswer": "23.890",
+    "acceptedAnswers": ["23.890", "23.89"],
+    "unit": "kΩ",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập điện trở vào Ri (kΩ), ví dụ: 23.890",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$R_i = 23.890\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.3 & 3.4.4: Trở kháng đầu vào của mạch khuếch đại E chung có $R_E$.",
+      "steps": [
+        "**Bước 1 – Tính $r_\\pi$:** $$r_\\pi = \\frac{\\beta V_T}{I_{CQ}} = \\frac{176 \\times 0.026}{1.1} = 4.160\\text{ k}\\Omega$$",
+        "**Bước 2 – Tính trở kháng nhìn vào cực Base ($R_{ib}$):** $$R_{ib} = r_\\pi + (1 + \\beta)R_E = 4.160 + (1 + 176) \\times 1.8 = 4.160 + 318.6 = 322.760\\text{ k}\\Omega$$",
+        "**Bước 3 – Tính điện trở vào $R_i$:** $$R_i = (R_1 \\parallel R_2) \\parallel R_{ib} = \\frac{25.8 \\times 322.760}{25.8 + 322.760} = 23.8903\\text{ k}\\Omega \\approx 23.890\\text{ k}\\Omega$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-18",
+    "originalCode": "Câu 18",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) với $V_A = \\infty$, $V_T = 0.026\\text{ V}$, $\\beta = 161$, $R_E = 1.9\\text{ k}\\Omega$, $R_1 \\parallel R_2 = 21.9\\text{ k}\\Omega$, $R_S = 8\\text{ k}\\Omega$, $R_C = 9.2\\text{ k}\\Omega$. Từ phân tích một chiều tìm được $I_{CQ} = 1.5\\text{ mA}$ và $V_{CEQ} = 3.5\\text{ V}$ (tích cực thuận). Hãy tính hệ số khuếch đại điện áp $A_v = \\dfrac{v_o}{v_S}$?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam4/q18_bjt_ac.png",
+    "correctAnswer": "-3.428",
+    "acceptedAnswers": ["-3.428"],
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập Av (ví dụ: -3.428)",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$A_v = -3.428$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.4: Hệ số khuếch đại điện áp tín hiệu nhỏ mạch E chung có $R_E$.",
+      "steps": [
+        "**Bước 1 – Tính $r_\\pi$ và $R_{ib}$:** $$r_\\pi = \\frac{\\beta V_T}{I_{CQ}} = \\frac{161 \\times 0.026}{1.5} = 2.7907\\text{ k}\\Omega$$ $$R_{ib} = r_\\pi + (1 + \\beta)R_E = 2.7907 + 162 \\times 1.9 = 310.5907\\text{ k}\\Omega$$",
+        "**Bước 2 – Tính $R_i$:** $$R_i = (R_1 \\parallel R_2) \\parallel R_{ib} = \\frac{21.9 \\times 310.5907}{21.9 + 310.5907} = 20.4575\\text{ k}\\Omega$$",
+        "**Bước 3 – Tính $A_v = \\dfrac{v_o}{v_S}$:** $$A_v = -\\frac{\\beta R_C}{R_{ib}} \\cdot \\frac{R_i}{R_i + R_S} = -\\frac{161 \\times 9.2}{310.5907} \\cdot \\frac{20.4575}{20.4575 + 8} = -4.7689 \\times 0.7189 = -3.4283 \\approx -3.428$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-19",
+    "originalCode": "Câu 19",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại vi sai tổng quát dùng Op-Amp lý tưởng như hình vẽ với $R_1 = 24\\text{ k}\\Omega$, $R_2 = 49\\text{ k}\\Omega$, $R_3 = 39\\text{ k}\\Omega$, $R_4 = 55\\text{ k}\\Omega$ và điện áp đầu vào $v_1 = 7\\text{ V}$, $v_2 = 5\\text{ V}$. Hãy tìm điện áp đầu ra $v_o$ (đơn vị V)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam4/q19_opamp_diff.png",
+    "correctAnswer": "-5.393",
+    "acceptedAnswers": ["-5.393"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập vo (V), ví dụ: -5.393",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$v_o = -5.393\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.5: Mạch khuếch đại vi sai tổng quát (khi $R_2/R_1 \\ne R_4/R_3$, dùng nguyên lý xếp chồng).",
+      "steps": [
+        "Công thức tổng quát của mạch khuếch đại vi sai (áp dụng xếp chồng cho $v_1$ và $v_2$): $$v_o = \\left(1 + \\frac{R_2}{R_1}\\right)\\left(\\frac{R_4}{R_3 + R_4}\\right)v_2 - \\frac{R_2}{R_1}v_1$$",
+        "Thay số:\n- Thành phần do $v_2$: $\\left(1 + \\dfrac{49}{24}\\right) \\times \\dfrac{55}{39 + 55} \\times 5 = \\dfrac{73}{24} \\times \\dfrac{55}{94} \\times 5 = 8.8985\\text{ V}$.\n- Thành phần do $v_1$: $-\\dfrac{49}{24} \\times 7 = -14.2917\\text{ V}$.",
+        "Cộng hai thành phần: $$v_o = 8.8985 - 14.2917 = -5.3932\\text{ V} \\approx -5.393\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e4-20",
+    "originalCode": "Câu 20",
+    "sourceFile": "[studocu.com] - Thi Giữa Kỳ IT3420 - Tài Liệu Cuối Kỳ Đạt Điểm Tối Đa.pdf",
+    "examId": "exam4_gk20221",
+    "examName": "Đề thi thử Giữa kỳ IT3420 (2022.1)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại đảo như hình vẽ, giả thiết Op-Amp lý tưởng. Hãy tìm hệ số khuếch đại điện áp $A_v$ với $R_1 = 25\\text{ k}\\Omega$, $R_2 = 64\\text{ k}\\Omega$?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam4/q20_opamp_inv.png",
+    "correctAnswer": "-2.560",
+    "acceptedAnswers": ["-2.560", "-2.56"],
+    "numericTolerance": 0.005,
+    "placeholder": "Nhập Av, ví dụ: -2.560",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$A_v = -2.560$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.1: Mạch khuếch đại đảo dùng Op-Amp lý tưởng.",
+      "steps": [
+        "Áp dụng công thức hệ số khuếch đại điện áp mạch đảo: $$A_v = \\frac{v_{\\text{out}}}{v_{\\text{in}}} = -\\frac{R_2}{R_1} = -\\frac{64\\text{ k}\\Omega}{25\\text{ k}\\Omega} = -2.560$$"
+      ]
+    }
+  }
+]

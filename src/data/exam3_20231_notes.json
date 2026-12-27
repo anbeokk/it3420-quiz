@@ -1,0 +1,673 @@
+[
+  {
+    "id": "e3-01",
+    "originalCode": "#a00819",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Khi thiết kế mạch tuần tự, cần phải xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có của chúng. Đối với Flip-flop $JK$ (tích cực mức cao), khi trạng thái hiện tại là $0$ chuyển sang trạng thái tiếp theo là $1$ thì đáp ứng đầu vào cho $J$–$K$ là gì trong các đầu vào $0, 1, X$ ($0$ hoặc $1$)?",
+    "options": [
+      { "id": "A", "text": "$J = 1;\\; K = X$" },
+      { "id": "B", "text": "$J = X;\\; K = 0$" },
+      { "id": "C", "text": "$J = X;\\; K = 1$" },
+      { "id": "D", "text": "$J = 0;\\; K = X$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($J = 1;\\; K = X$).",
+      "theoryRef": "Chương 8 – Mục 8.2.3: Bảng kích thích của Flip-flop JK.",
+      "steps": [
+        "Để Flip-flop JK chuyển từ $Q(t) = 0$ sang $Q(t+1) = 1$, có hai tổ hợp $(J, K)$ thỏa mãn:\n- Đặt $(J, K) = (1, 0)$ (chế độ Set $\\to 1$).\n- Đặt $(J, K) = (1, 1)$ (chế độ Toggle, đảo từ $0 \\to 1$).",
+        "Gộp hai trường hợp trên: $J$ bắt buộc bằng $1$, còn $K$ có thể là $0$ hoặc $1$ ($K = X$). Vậy $J = 1;\\; K = X$."
+      ],
+      "wrongOptionsNote": "Bảng kích thích chuẩn JK: $0 \\to 0$ là $(0, X)$; $0 \\to 1$ là $(1, X)$; $1 \\to 0$ là $(X, 1)$; $1 \\to 1$ là $(X, 0)$."
+    }
+  },
+  {
+    "id": "e3-02",
+    "originalCode": "#0983a9",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "short_answer",
+    "question": "Cho mạch logic như hình vẽ và giả thiết rằng trễ truyền lan của mạch không đáng kể. Nếu đặt vào tín hiệu clock một xung vuông với tần số $1.2\\text{ MHz}$ thì tín hiệu tại $Q_2$ ở mức logic $0$ liên tục trong khoảng **ngắn nhất** là bao lâu?\n\n*(Chú ý: Viết câu trả lời theo đơn vị micro giây ($\\mu\\text{s}$) và làm tròn đến 2 chữ số thập phân, ví dụ $5\\ \\mu\\text{s}$ thì viết `5.00`.)*",
+    "image": "/images/svg/exam3_q02_counter_mod9.svg",
+    "correctAnswer": "4.17",
+    "acceptedAnswers": ["4.17", "4.16", "3.33"],
+    "unit": "μs",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập thời gian (μs), ví dụ: 4.17",
+    "systemKeyNote": "Lưu ý bản nháp viết tay trong PDF: Người làm nháp viết 3.33 μs (4 chu kỳ: 0000→0011 khi mới khởi động từ 0), nhưng trong chu kỳ hoạt động tuần hoàn liên tục của bộ đếm MOD-9 (…→7→8→0→1→2→3→4…), trạng thái 8 (1000) nối liền ngay với 0,1,2,3 nên Q2=0 kéo dài 5 chu kỳ = 4.17 μs! Hệ thống chấp nhận cả 4.17 và 3.33 (xem giải thích chi tiết).",
+    "explanation": {
+      "summary": "Chu kỳ hoạt động tuần hoàn: **$4.17\\ \\mu\\text{s}$** ($5$ chu kỳ clock). Nếu tính riêng đoạn đầu từ lúc Reset $0000$: **$3.33\\ \\mu\\text{s}$** ($4$ chu kỳ clock).",
+      "theoryRef": "Chương 8 – Mục 8.4.2: Bộ đếm không đồng bộ có chân Clear và dạng sóng đầu ra theo thời gian.",
+      "steps": [
+        "**Bước 1 – Xác định cơ số bộ đếm:** Cổng NAND nối với $Q_3$ và $Q_0$ đưa vào chân $\\overline{\\text{Cl}}$ (tích cực mức $0$). Khi trạng thái đạt $Q_3Q_2Q_1Q_0 = 1001_{(2)} = 9$, mạch lập tức reset về $0000$. Vậy đây là **bộ đếm MOD-9** gồm $9$ trạng thái: `0000 (0), 0001 (1), 0010 (2), 0011 (3), 0100 (4), 0101 (5), 0110 (6), 0111 (7), 1000 (8)`.",
+        "**Bước 2 – Chu kỳ xung đồng hồ đầu vào:** $$T_{\\text{clk}} = \\frac{1}{f_{\\text{clk}}} = \\frac{1}{1.2\\text{ MHz}} = \\frac{5}{6}\\ \\mu\\text{s} \\approx 0.8333\\ \\mu\\text{s}$$",
+        "**Bước 3 – Theo dõi bit $Q_2$ qua các trạng thái:**\n- Các trạng thái $0, 1, 2, 3$: $Q_2 = 0$ ($4$ chu kỳ)\n- Các trạng thái $4, 5, 6, 7$: $Q_2 = 1$ ($4$ chu kỳ)\n- Trạng thái $8$ (`1000`): $Q_2 = 0$ ($1$ chu kỳ), sau đó quay ngay về `0000 (0)`!",
+        "**Bước 4 – Tính khoảng thời gian $Q_2 = 0$ liên tục:**\n- Trong chế độ chạy tuần hoàn liên tục (`… → 7 → [8 → 0 → 1 → 2 → 3] → 4 → …`), $Q_2 = 0$ kéo dài liên tục $1 + 4 = 5$ chu kỳ clock: $$t_{Q_2=0} = 5 \\times \\frac{1}{1.2\\text{ MHz}} = \\frac{5}{1.2}\\ \\mu\\text{s} \\approx 4.17\\ \\mu\\text{s}$$\n- *(Nếu đề chỉ xét khoảng ngay sau khởi tạo $0000$ trước vòng lặp đầu tiên: $4 \\times 0.8333 = 3.33\\ \\mu\\text{s}$ — đây là lý do bản nháp viết tay trong PDF ghi `3.33`.)*"
+      ]
+    }
+  },
+  {
+    "id": "e3-03",
+    "originalCode": "#cadaf6",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "short_answer",
+    "question": "Cho mạch logic bộ đếm MOD-9 như hình vẽ (xung đồng hồ vào $f = 1.2\\text{ MHz}$, trễ truyền lan không đáng kể). Tín hiệu tại $Q_3$ ở mức logic $0$ liên tục trong khoảng bao lâu?\n\n*(Chú ý: Viết câu trả lời theo micro giây ($\\mu\\text{s}$) và làm tròn đến 2 chữ số thập phân, ví dụ $5\\ \\mu\\text{s}$ thì viết `5.00`.)*",
+    "image": "/images/svg/exam3_q02_counter_mod9.svg",
+    "correctAnswer": "6.67",
+    "acceptedAnswers": ["6.67", "6.66"],
+    "unit": "μs",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập thời gian (μs), ví dụ: 6.67",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Bản nháp ghi 60.00 μs là SAI (đã nhầm lấy 8 / f_Q3 thay vì 8 / f_clk, bị phóng đại 9 lần!). Đáp án chính xác là 6.67 μs.",
+    "explanation": {
+      "summary": "Đáp án chính xác là **$6.67\\ \\mu\\text{s}$** (bản nháp viết tay `60.00` trong PDF bị sai do chia nhầm cho $f_{Q_3}$ thay vì $f_{\\text{clk}}$).",
+      "theoryRef": "Chương 8 – Mục 8.4.2: Chu kỳ và thời gian mức logic của từng ngõ ra trong bộ đếm MOD-N.",
+      "steps": [
+        "Bộ đếm MOD-9 đếm tuần hoàn qua $9$ trạng thái `0, 1, 2, 3, 4, 5, 6, 7, 8`.",
+        "Chu kỳ xung clock đầu vào: $T_{\\text{clk}} = \\dfrac{1}{1.2\\text{ MHz}} = \\dfrac{5}{6}\\ \\mu\\text{s} \\approx 0.8333\\ \\mu\\text{s}$. Tổng chu kỳ của một vòng đếm MOD-9 là $T_{Q_3} = 9 \\cdot T_{\\text{clk}} = 7.50\\ \\mu\\text{s}$.",
+        "Trong 1 vòng đếm $9$ trạng thái, bit $Q_3$ bằng $0$ ở **$8$ trạng thái liên tiếp** (`0000` đến `0111`, tức $0..7$) và bằng $1$ ở $1$ trạng thái (`1000`, tức $8$).",
+        "Do đó thời gian $Q_3 = 0$ liên tục là: $$t_{Q_3=0} = 8 \\times T_{\\text{clk}} = \\frac{8}{1.2\\text{ MHz}} = 6.6667\\ \\mu\\text{s} \\approx 6.67\\ \\mu\\text{s}$$"
+      ],
+      "wrongOptionsNote": "Lỗi sai trong nháp viết tay của PDF: lấy $t = 8 / f_{Q_3} = 8 \\times 7.5\\ \\mu\\text{s} = 60.00\\ \\mu\\text{s}$ — vô lý vì cả 1 chu kỳ của $Q_3$ chỉ có $7.5\\ \\mu\\text{s}$!"
+    }
+  },
+  {
+    "id": "e3-04",
+    "originalCode": "#22f573",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Trong mạch điện với các tham số như hình dưới đây, điện áp $V_{AB} = V_A - V_B$ là bao nhiêu?\n\n*Chú ý: Có tính đến chiều của dòng điện và điện áp phân cực thuận của diode là $0.7\\text{ V}$.*",
+    "image": "/images/svg/exam3_q04_diode.svg",
+    "options": [
+      { "id": "A", "text": "$-0.7\\text{ V}$" },
+      { "id": "B", "text": "$0.7\\text{ V}$" },
+      { "id": "C", "text": "$-5\\text{ V}$" },
+      { "id": "D", "text": "$15\\text{ V}$" }
+    ],
+    "correctAnswer": "A",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Ảnh gốc khoanh 0.7 V là sai dấu! Vì Anode ở B (đất) và Cathode ở A (áp hở mạch −5 V), diode dẫn từ B lên A nên V_B − V_A = 0.7 V ⇒ V_AB = V_A − V_B = −0.7 V.",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($-0.7\\text{ V}$).",
+      "theoryRef": "Chương 2 – Mục 2.5: Phân tích mạch diode một chiều bằng phương pháp giả thiết trạng thái (mô hình sụt áp hằng $V_\\gamma = 0.7\\text{ V}$).",
+      "steps": [
+        "**Bước 1 – Kiểm tra điện áp hở mạch tại nút $A$ (tạm tháo diode):**\nNguồn bên trái tạo thế $+10\\text{ V}$ nối qua $10\\text{ k}\\Omega$ đến $A$. Chú ý cực tính nguồn bên phải: cực âm ($-$) ở trên, cực dương ($+$) nối đất $\\Rightarrow$ tạo thế **$-20\\text{ V}$** nối qua $10\\text{ k}\\Omega$ đến $A$.\nVì hai điện trở đều bằng $10\\text{ k}\\Omega$, điện áp nút $A$ khi hở mạch diode là: $$V_{A(\\text{hở})} = \\frac{+10 + (-20)}{2} = -5\\text{ V}$$",
+        "**Bước 2 – Xác định trạng thái diode:**\nDiode có cực Anode nối với nút $B$ (đất, $V_B = 0\\text{ V}$) và cực Cathode nối với nút $A$ ($V_A = -5\\text{ V}$). Ta có $V_B - V_A = 0 - (-5) = +5\\text{ V} > 0.7\\text{ V}$ $\\Rightarrow$ **Diode phân cực thuận (dẫn điện)**!",
+        "**Bước 3 – Tính $V_{AB}$ và kiểm tra chiều dòng:**\nKhi diode dẫn: $V_B - V_A = V_\\gamma = 0.7\\text{ V} \\Rightarrow V_A = -0.7\\text{ V}$ và: $$V_{AB} = V_A - V_B = -0.7\\text{ V}$$ Kiểm tra dòng qua diode từ B lên A: $I_D = I_2 - I_1 = \\dfrac{-0.7 - (-20)}{10\\text{ k}} - \\dfrac{10 - (-0.7)}{10\\text{ k}} = 1.93 - 1.07 = 0.86\\text{ mA} > 0$ (thỏa mãn!)."
+      ],
+      "wrongOptionsNote": "Phương án B ($+0.7\\text{ V}$) bị ngược dấu do không để ý chiều mũi tên diode hướng từ B lên A; phương án C ($-5\\text{ V}$) là điện áp khi nhầm tưởng diode khóa."
+    }
+  },
+  {
+    "id": "e3-05",
+    "originalCode": "#3941eb",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch transistor BJT phân cực chia áp như hình vẽ. Các thông số của BJT gồm: $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 200$. Giả sử mạch có $V_{CC} = 4.5\\text{ V}$, $R_C = 6\\text{ k}\\Omega$, $R_E = 2\\text{ k}\\Omega$. Ở điểm làm việc $Q$ có $I_{CQ} = 0.2\\text{ mA}$, $R_{TH} = 200\\text{ k}\\Omega$. Vậy giá trị điện áp $V_{CE}$ là bao nhiêu?",
+    "image": "/images/svg/exam3_q05_bjt_divider.svg",
+    "options": [
+      { "id": "A", "text": "$3.8\\text{ V}$" },
+      { "id": "B", "text": "$3.2\\text{ V}$" },
+      { "id": "C", "text": "$2.9\\text{ V}$" },
+      { "id": "D", "text": "Không có đáp án đúng" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** ($2.9\\text{ V}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.2: Phân tích vòng C–E của mạch phân cực chia áp.",
+      "steps": [
+        "Tính dòng Emitter $I_{EQ}$ từ $I_{CQ} = 0.2\\text{ mA}$ và $\\beta = 200$: $$I_{EQ} = \\frac{\\beta + 1}{\\beta} I_{CQ} = \\frac{201}{200} \\times 0.2 = 0.201\\text{ mA}$$",
+        "Áp dụng KVL cho vòng C–E: $$V_{CE} = V_{CC} - I_{CQ} R_C - I_{EQ} R_E = 4.5 - 0.2 \\times 6 - 0.201 \\times 2 = 4.5 - 1.2 - 0.402 = 2.898\\text{ V} \\approx 2.9\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e3-06",
+    "originalCode": "#7c4379",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Khi thiết kế mạch tuần tự, cần xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có. Đối với Flip-flop $RS$ (tích cực mức cao), khi trạng thái hiện tại là $1$ chuyển sang trạng thái tiếp theo là $0$ thì đáp ứng đầu vào cho $R$–$S$ là gì trong các đầu vào $0, 1, X$ ($0$ hoặc $1$)?",
+    "options": [
+      { "id": "A", "text": "$R = 0;\\; S = X$" },
+      { "id": "B", "text": "$R = 1;\\; S = 0$" },
+      { "id": "C", "text": "$R = X;\\; S = 0$" },
+      { "id": "D", "text": "$R = 0;\\; S = 1$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($R = 1;\\; S = 0$).",
+      "theoryRef": "Chương 8 – Mục 8.2.1: Bảng kích thích của Flip-flop SR (RS).",
+      "steps": [
+        "Để xóa trạng thái từ $Q(t) = 1$ về $Q(t+1) = 0$ trên Flip-flop RS tích cực mức cao, bắt buộc kích chân **Reset ($R = 1$)** và tắt chân **Set ($S = 0$)** (trạng thái $R=1, S=1$ là cấm).",
+        "Do đó điều kiện kích thích duy nhất là **$R = 1;\\; S = 0$**."
+      ]
+    }
+  },
+  {
+    "id": "e3-07",
+    "originalCode": "#6b0365",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Trong mạch khuếch đại cộng đảo Op-Amp lý tưởng như hình vẽ, điện áp đầu ra $V_{\\text{OUT}}$ so với GND là bao nhiêu? Biết rằng: $V_1 = 1.2\\text{ V}$, $V_2 = -3.3\\text{ V}$, $V_3 = 5\\text{ V}$, $R_1 = 20\\text{ k}\\Omega$, $R_2 = 50\\text{ k}\\Omega$, $R_3 = 30\\text{ k}\\Omega$, $R_f = 15\\text{ k}\\Omega$.\n\n*(Làm tròn 2 chữ số sau dấu thập phân, đơn vị V, có tính đến dấu; ví dụ `2.50`.)*",
+    "image": "/images/svg/exam3_q07_opamp_sum.svg",
+    "correctAnswer": "-2.41",
+    "acceptedAnswers": ["-2.41", "-2.410"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập V_OUT (V), ví dụ: -2.41",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$V_{\\text{OUT}} = -2.41\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.4: Mạch khuếch đại cộng đảo (Inverting Summing Amplifier).",
+      "steps": [
+        "Áp dụng công thức mạch cộng đảo lý tưởng ($v_- = v_+ = 0\\text{ V}$): $$V_{\\text{OUT}} = -R_f \\left(\\frac{V_1}{R_1} + \\frac{V_2}{R_2} + \\frac{V_3}{R_3}\\right)$$",
+        "Thay các giá trị vào công thức: $$V_{\\text{OUT}} = -15 \\left(\\frac{1.2}{20} + \\frac{-3.3}{50} + \\frac{5}{30}\\right) = -15 \\times (0.06 - 0.066 + 0.16667)$$",
+        "$$V_{\\text{OUT}} = -15 \\times 0.16067 = -2.410\\text{ V} = -2.41\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e3-08",
+    "originalCode": "#88b0e2",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Dùng phương pháp Bảng Karnaugh để tối giản hàm Boole $Y(A,B,C,D)$ có: $AB'CD'$, $ABC'D$, $A'BC'D$ là các minterm và $ABCD$, $AB'C'D'$, $A'BCD$, $A'B'CD'$ là các trạng thái tùy định (don't care).\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự `A, A', B, B', C, C', D, D'`, không dấu cách.*",
+    "correctAnswer": "AB'D'+BD",
+    "acceptedAnswers": ["AB'D'+BD", "BD+B'CD'", "BD+AB'D'", "B'CD'+BD"],
+    "placeholder": "Nhập biểu thức tối giản (ví dụ: AB'D'+BD)",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Bản nháp viết 3 số hạng AB'D'+BD+B'CD' là DƯ THỪA! Chỉ cần đúng 2 số hạng (AB'D'+BD hoặc BD+B'CD') là đã phủ đủ cả 3 minterm.",
+    "explanation": {
+      "summary": "Có **2 biểu thức tối giản gồm đúng 2 số hạng**: **`AB'D'+BD`** hoặc **`BD+B'CD'`**.",
+      "theoryRef": "Chương 6 – Mục 6.5: Bìa Karnaugh 4 biến có don't care (loại bỏ số hạng dư thừa).",
+      "steps": [
+        "Quy đổi các số hạng về chỉ số thập phân $(A,B,C,D) = (8,4,2,1)$:\n- Minterm (= 1): $A'BC'D = m_5(0101)$, $AB'CD' = m_{10}(1010)$, $ABC'D = m_{13}(1101)$.\n- Don't care (= X): $A'B'CD' = d_2(0010)$, $A'BCD = d_7(0111)$, $AB'C'D' = d_8(1000)$, $ABCD = d_{15}(1111)$.",
+        "Gom nhóm lớn nhất trên bìa K-map:\n- Nhóm 4 ô $\\{m_5, d_7, m_{13}, d_{15}\\}$ $\\Rightarrow BD$ (phủ sạch cả $m_5$ và $m_{13}$).\n- Để phủ nốt minterm cuối cùng $m_{10}$, có 2 nhóm 2 ô tương đương:\n  + Ghép $\\{m_{10}, d_8\\} \\Rightarrow AB'D'$ $\\Rightarrow$ **`AB'D'+BD`**.\n  + Ghép $\\{m_{10}, d_2\\} \\Rightarrow B'CD'$ $\\Rightarrow$ **`BD+B'CD'`**.",
+        "Lưu ý: bản nháp viết tay trong PDF gom cả hai nhóm `AB'D'` và `B'CD'` cùng lúc cho cùng 1 ô $m_{10}$ nên bị dư 1 số hạng!"
+      ]
+    }
+  },
+  {
+    "id": "e3-09",
+    "originalCode": "#5eaa1c",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 1,
+    "type": "true_false",
+    "question": "Phát biểu sau đây Đúng hay Sai: *\"Tổng giá trị điện trở của một mạch gồm $2$ điện trở mắc nối tiếp luôn lớn hơn giá trị của điện trở lớn nhất trong mạch.\"*",
+    "options": [
+      { "id": "True", "text": "Đúng" },
+      { "id": "False", "text": "Sai" }
+    ],
+    "correctAnswer": "True",
+    "explanation": {
+      "summary": "Đáp án đúng là **Đúng**.",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Ghép nối tiếp điện trở.",
+      "steps": [
+        "Hai điện trở $R_1 > 0, R_2 > 0$ mắc nối tiếp có điện trở tương đương $R_{td} = R_1 + R_2$.",
+        "Vì cả hai giá trị đều dương nên $R_1 + R_2 > \\max(R_1, R_2)$ luôn đúng."
+      ]
+    }
+  },
+  {
+    "id": "e3-10",
+    "originalCode": "#1a6076",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Để thực hiện hàm logic $F = A \\cdot B \\cdot C' + A \\cdot B \\cdot C + A' \\cdot B' \\cdot C'$ bằng bộ giải mã 3–8 (như hình vẽ, trọng số $A=2^2, B=2^1, C=2^0$), thì các đầu ra nào của bộ giải mã cần được đưa vào cổng OR?",
+    "image": "/images/svg/exam3_q10_decoder38.svg",
+    "options": [
+      { "id": "A", "text": "$0, 6, 7$" },
+      { "id": "B", "text": "$0, 2, 6, 7$" },
+      { "id": "C", "text": "$0, 2, 6$" },
+      { "id": "D", "text": "$0, 2, 7$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($0, 6, 7$).",
+      "theoryRef": "Chương 7 – Mục 7.2: Thực hiện hàm Boole bằng bộ giải mã (Decoder) + cổng OR.",
+      "steps": [
+        "Quy đổi từng minterm sang chỉ số thập phân theo trọng số $(A, B, C) = (4, 2, 1)$:\n- $A \\cdot B \\cdot C' \\to 110_{(2)} = 6$\n- $A \\cdot B \\cdot C \\to 111_{(2)} = 7$\n- $A' \\cdot B' \\cdot C' \\to 000_{(2)} = 0$",
+        "Vậy cần nối các đầu ra **$0, 6, 7$** của bộ giải mã 3–8 vào cổng OR."
+      ]
+    }
+  },
+  {
+    "id": "e3-11",
+    "originalCode": "#a70a2e",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Cho bộ đếm không đồng bộ như hình vẽ, giá trị đầu ra nhị phân là $Q_3Q_2Q_1Q_0$. Giá trị đếm **lớn nhất** (theo hệ thập phân) của bộ đếm là bao nhiêu?",
+    "image": "/images/svg/exam3_q11_counter_mod13.svg",
+    "options": [
+      { "id": "A", "text": "$12$" },
+      { "id": "B", "text": "$11$" },
+      { "id": "C", "text": "$14$" },
+      { "id": "D", "text": "$13$" }
+    ],
+    "correctAnswer": "A",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Ảnh gốc khoanh 13 là SAI! Trạng thái 1101 (13) kích cổng NAND xóa ngay về 0000 nên 13 là cơ số (MOD-13), còn giá trị đếm lớn nhất là 12 (1100)!",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($12$).",
+      "theoryRef": "Chương 8 – Mục 8.4.2: Phân biệt cơ số bộ đếm (MOD-N) và giá trị đếm lớn nhất ($N - 1$).",
+      "steps": [
+        "Cổng NAND 3 ngõ vào lấy tín hiệu từ **$Q_3, Q_2, Q_0$** nối vào chân $\\overline{\\text{Cl}}$ (tích cực mức $0$).",
+        "Trạng thái đầu tiên làm cả $Q_3 = Q_2 = Q_0 = 1$ là $Q_3Q_2Q_1Q_0 = 1101_{(2)} = 13$. Ngay khi chạm tới $13$, cổng NAND ra mức $0$ và **xóa tức thời về `0000`**.",
+        "Do đó bộ đếm chỉ đếm các trạng thái ổn định từ $0$ đến **$12$** (`0000` $\\to$ `1100`). Giá trị đếm lớn nhất là **$12$** (cơ số của bộ đếm là $13$)."
+      ],
+      "wrongOptionsNote": "Đáp án D ($13$) là **cơ số (số trạng thái)** của bộ đếm, không phải giá trị đếm lớn nhất! Đề hỏi rõ *\"giá trị đếm lớn nhất\"*."
+    }
+  },
+  {
+    "id": "e3-12",
+    "originalCode": "#f42eb9",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch transistor BJT phân cực cố định như hình vẽ. Các thông số gồm: $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$, $V_{BB} = 4\\text{ V}$, $V_{CC} = 8\\text{ V}$, $R_B = 220\\text{ k}\\Omega$, $R_C = 2\\text{ k}\\Omega$. Công suất tiêu tán của BJT là bao nhiêu?",
+    "image": "/images/svg/exam3_q12_bjt_fixed.svg",
+    "options": [
+      { "id": "A", "text": "$7.5\\text{ mW}$" },
+      { "id": "B", "text": "$7.995\\text{ mW}$" },
+      { "id": "C", "text": "$7.511\\text{ mW}$" },
+      { "id": "D", "text": "$16.96\\text{ mW}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** ($7.511\\text{ mW}$ — tính chính xác kể cả thành phần $I_B V_{BE}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.1: Tính điểm làm việc tĩnh Q và công suất tiêu tán trên transistor $P_T = I_C V_{CE} + I_B V_{BE}$.",
+      "steps": [
+        "Tính điểm làm việc tĩnh:\n$$I_B = \\frac{V_{BB} - V_{BE(\\text{on})}}{R_B} = \\frac{4 - 0.7}{220\\text{ k}\\Omega} = 0.015\\text{ mA} = 15\\ \\mu\\text{A}$$\n$$I_C = \\beta I_B = 100 \\times 0.015 = 1.5\\text{ mA}$$\n$$V_{CE} = V_{CC} - I_C R_C = 8 - 1.5 \\times 2 = 5.0\\text{ V}$$",
+        "Tính tổng công suất tiêu tán chính xác của BJT: $$P_T = I_C V_{CE} + I_B V_{BE} = (1.5\\text{ mA})(5.0\\text{ V}) + (0.015\\text{ mA})(0.7\\text{ V}) = 7.5 + 0.0105 = 7.5105\\text{ mW} \\approx 7.511\\text{ mW}$$"
+      ],
+      "wrongOptionsNote": "Phương án A ($7.5\\text{ mW}$) là giá trị gần đúng bỏ qua $I_B V_{BE}$; khi đề liệt kê cả hai giá trị $7.5\\text{ mW}$ và $7.511\\text{ mW}$ thì đáp án chính xác đầy đủ là $7.511\\text{ mW}$."
+    }
+  },
+  {
+    "id": "e3-13",
+    "originalCode": "#d48ce7",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Hãy tối giản hàm Boole 5 biến:\n$$F(A,B,C,D,E) = \\sum m(0,1,7,8,11,13,15,16,18,19,21,25,26,27,29,31)$$\nvới các minterm $ABC'D'E'$, $A'BC'D'E$ và $AB'C'D'E$ là trạng thái tùy định (don't care).\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự `A, A', B, B', C, C', D, D', E, E'`, không dấu cách.*",
+    "correctAnswer": "AC'+AD'E+A'CDE+BE+C'D'",
+    "acceptedAnswers": [
+      "AC'+AD'E+A'CDE+BE+C'D'",
+      "AC'+A'CDE+AD'E+BE+C'D'"
+    ],
+    "placeholder": "Nhập biểu thức tối giản 5 biến",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Bản nháp viết 6 số hạng (gồm ABC' + AB'C') quên gộp lại thành AC'! Đáp án tối giản chuẩn chỉ còn đúng 5 số hạng: AC'+AD'E+A'CDE+BE+C'D'.",
+    "explanation": {
+      "summary": "Biểu thức tối giản duy nhất gồm **5 số hạng**: **`AC'+AD'E+A'CDE+BE+C'D'`**.",
+      "theoryRef": "Chương 6 – Mục 6.5: Bìa Karnaugh 5 biến (hai lớp $A=0$ và $A=1$) có trạng thái tùy định.",
+      "steps": [
+        "Quy đổi 3 ô don't care sang thập phân $(A,B,C,D,E) = (16,8,4,2,1)$:\n- $ABC'D'E' = 11000_{(2)} = 24$\n- $A'BC'D'E = 01001_{(2)} = 9$\n- $AB'C'D'E = 10001_{(2)} = 17$",
+        "Gom các nhóm tối ưu xuyên hai lớp $A=0$ và $A=1$ (đã kiểm chứng bằng thuật toán Quine–McCluskey):\n- Nhóm 8 ô $\\{16, 17(X), 18, 19, 24(X), 25, 26, 27\\}$ (cả hai cột $C=0$ ở lớp $A=1$) $\\Rightarrow AC'$\n- Nhóm 8 ô $\\{9(X), 11, 13, 15, 25, 27, 29, 31\\}$ ($B=1, E=1$ xuyên cả 2 lớp) $\\Rightarrow BE$\n- Nhóm 4 ô $\\{0, 1, 8, 9(X), 16, 17(X), 24(X), 25\\}$ $\\Rightarrow C'D'$ (8 ô!)\n- Nhóm 4 ô $\\{17(X), 21, 25, 29\\}$ (hàng $D'=1, E=1$ trên lớp $A=1$) $\\Rightarrow AD'E$\n- Nhóm 2 ô $\\{7, 15\\}$ (trên lớp $A=0$, $C=1, D=1, E=1$) $\\Rightarrow A'CDE$",
+        "Sắp xếp các tích theo thứ tự chữ cái `A, A', B, B', C, C', D, D', E, E'`: **`AC'+AD'E+A'CDE+BE+C'D'`**."
+      ]
+    }
+  },
+  {
+    "id": "e3-14",
+    "originalCode": "#b5360e",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Khi thiết kế mạch tuần tự, cần xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có. Đối với Flip-flop $RS$ (tích cực mức cao), khi trạng thái hiện tại là $0$ chuyển sang trạng thái tiếp theo là $0$ thì đáp ứng đầu vào cho $R$–$S$ là gì trong các đầu vào $0, 1, X$ ($0$ hoặc $1$)?",
+    "options": [
+      { "id": "A", "text": "$R = X;\\; S = 0$" },
+      { "id": "B", "text": "$R = 0;\\; S = 1$" },
+      { "id": "C", "text": "$R = 1;\\; S = 0$" },
+      { "id": "D", "text": "$R = 0;\\; S = X$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($R = X;\\; S = 0$).",
+      "theoryRef": "Chương 8 – Mục 8.2.1: Bảng kích thích của Flip-flop RS.",
+      "steps": [
+        "Để Flip-flop RS chuyển từ $Q(t) = 0$ sang $Q(t+1) = 0$, có hai tổ hợp hợp lệ:\n- $(R, S) = (0, 0)$ (giữ nguyên trạng thái $0$).\n- $(R, S) = (1, 0)$ (Reset về $0$).",
+        "Gộp lại: $S$ bắt buộc bằng $0$, còn $R$ tùy định ($X$). Vậy **$R = X;\\; S = 0$**."
+      ]
+    }
+  },
+  {
+    "id": "e3-15",
+    "originalCode": "#f94830",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Trong mạch điện hỗn hợp như hình dưới đây ($R_1$ mắc nối tiếp với nhánh song song $R_2 \\parallel R_3$), nếu **tăng** giá trị của $R_3$ thì công suất tiêu thụ trên $R_2$ thay đổi như thế nào?",
+    "image": "/images/svg/exam3_q15_resistors.svg",
+    "options": [
+      { "id": "A", "text": "Không thay đổi" },
+      { "id": "B", "text": "Tăng" },
+      { "id": "C", "text": "Giảm" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Tăng).",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Mạch điện trở hỗn hợp nối tiếp – song song và công suất $P = U^2/R$.",
+      "steps": [
+        "Điện trở tương đương nhánh song song: $R_{23} = \\dfrac{R_2 R_3}{R_2 + R_3} = \\dfrac{R_2}{1 + R_2/R_3}$. Khi $R_3$ **tăng** thì $R_{23}$ **tăng**.",
+        "Tổng trở mạch $R_{td} = R_1 + R_{23}$ **tăng** $\\Rightarrow$ dòng mạch chính $I = V_s / R_{td}$ **giảm** $\\Rightarrow$ sụt áp trên $R_1$ là $U_1 = I R_1$ **giảm**.",
+        "Suy ra điện áp rơi trên nhánh song song $U_2 = U_{23} = V_s - U_1$ **tăng**.",
+        "Vì $R_2$ không đổi, công suất tiêu thụ trên $R_2$ là $P_2 = \\dfrac{U_2^2}{R_2}$ sẽ **tăng**."
+      ]
+    }
+  },
+  {
+    "id": "e3-16",
+    "originalCode": "#f5ba85",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Để phân tích pha nạp của cuộn cảm $L$, người ta sử dụng mạch điện như hình bên trái. Khi giá trị điện trở $R$ được giữ cố định thì mối liên hệ giữa giá trị cuộn cảm ($L_1, L_2, L_3$) và thời gian quá độ được trình bày như đồ thị bên phải. Hãy chọn đáp án đúng.",
+    "image": "/images/svg/exam3_q16_rl_curves.svg",
+    "options": [
+      { "id": "A", "text": "$L_1 < L_2 < L_3$" },
+      { "id": "B", "text": "$L_1 = L_2 = L_3$" },
+      { "id": "C", "text": "Không có đáp án đúng" },
+      { "id": "D", "text": "$L_1 > L_2 > L_3$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($L_1 < L_2 < L_3$).",
+      "theoryRef": "Chương 1 – Mục 1.4.2: Hằng số thời gian mạch RL nối tiếp $\\tau = L/R$.",
+      "steps": [
+        "Phương trình dòng nạp cuộn cảm: $i_L(t) = \\dfrac{E}{R}(1 - e^{-t/\\tau})$ với hằng số thời gian $\\tau = \\dfrac{L}{R}$.",
+        "Hằng số thời gian $\\tau$ càng **nhỏ** thì dòng $i_L(t)$ tăng càng **nhanh** (đường cong càng dốc, sớm tiệm cận $E/R$).",
+        "Từ đồ thị: đường $L_1$ tăng nhanh nhất, sau đó đến $L_2$, chậm nhất là $L_3$ $\\Rightarrow \\tau_1 < \\tau_2 < \\tau_3$. Vì $R$ không đổi, suy ra **$L_1 < L_2 < L_3$**."
+      ]
+    }
+  },
+  {
+    "id": "e3-17",
+    "originalCode": "#406464",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) với các thông số: $R_1 = 30\\text{ k}\\Omega$, $R_2 = 40\\text{ k}\\Omega$, $R_C = 1\\text{ k}\\Omega$, $R_E = 1\\text{ k}\\Omega$, $V_{CC} = 8\\text{ V}$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$. Để thực hiện phân tích một chiều, cần chuyển sang mạch tương đương Thevenin như hình (b). Hãy tính điện trở $R_{TH}$ và điện áp $V_{TH}$?",
+    "image": "/images/svg/exam3_q17_bjt_thevenin.svg",
+    "options": [
+      { "id": "A", "text": "$R_{TH} = 30\\text{ k}\\Omega,\\; V_{TH} = 14\\text{ V}$" },
+      { "id": "B", "text": "$R_{TH} = 75\\text{ k}\\Omega,\\; V_{TH} = 3.4\\text{ V}$" },
+      { "id": "C", "text": "$R_{TH} = 17.1\\text{ k}\\Omega,\\; V_{TH} = 4.6\\text{ V}$" },
+      { "id": "D", "text": "$R_{TH} = 40\\text{ k}\\Omega,\\; V_{TH} = 18.7\\text{ V}$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** ($R_{TH} = 17.1\\text{ k}\\Omega,\\; V_{TH} = 4.6\\text{ V}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.2: Biến đổi tương đương Thevenin cho mạch BJT phân cực chia áp.",
+      "steps": [
+        "Tính điện trở tương đương Thevenin: $$R_{TH} = R_1 \\parallel R_2 = \\frac{30 \\times 40}{30 + 40} = \\frac{1200}{70} \\approx 17.14\\text{ k}\\Omega \\approx 17.1\\text{ k}\\Omega$$",
+        "Tính điện áp tương đương Thevenin: $$V_{TH} = V_{CC} \\cdot \\frac{R_2}{R_1 + R_2} = 8 \\times \\frac{40}{30 + 40} = \\frac{320}{70} \\approx 4.57\\text{ V} \\approx 4.6\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e3-18",
+    "originalCode": "#9c46ae",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Sử dụng phương pháp bảng Karnaugh để tối giản hàm Boole sau sang dạng tổng các tích (SoP), biết rằng $ABC'D$ ($m_{13}$) và $ABCD$ ($m_{15}$) là các trạng thái tùy định (don't care):\n$$F(A,B,C,D) = (A'+B'+C+D)(A+B'+C+D)(A+B+C+D')(A+B+C'+D')(A'+B+C+D')(A+B+C'+D)$$\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích (SoP), thứ tự `A, A', B, B', C, C', D, D'`, không dấu cách.*",
+    "correctAnswer": "AC+BC+BD+B'C'D'",
+    "acceptedAnswers": ["AC+BC+BD+B'C'D'"],
+    "placeholder": "Nhập biểu thức tối giản SoP (ví dụ: AC+BC+BD+B'C'D')",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Người làm nháp đảo ngược quy tắc Maxterm (hiểu nhầm A' là 0 thay vì 1 trong PoS) nên ra sai toàn bộ bìa K-map! Đáp án chuẩn xác đã kiểm chứng bằng Quine–McCluskey là AC+BC+BD+B'C'D'.",
+    "explanation": {
+      "summary": "Biểu thức tối giản SoP chính xác là **`AC+BC+BD+B'C'D'`**.",
+      "theoryRef": "Chương 6 – Mục 6.4 & 6.5: Quy ước Maxterm (PoS) và tối giản K-map có don't care.",
+      "steps": [
+        "**Bước 1 – Chuyển từng Maxterm (bằng $0$) sang chỉ số thập phân:** Nhớ quy tắc **trong Maxterm: biến thường $\\to 0$, biến đảo (`'`) $\\to 1$** (ngược với Minterm!):\n- $(A'+B'+C+D) \\to 1100 = M_{12}$\n- $(A+B'+C+D) \\to 0100 = M_4$\n- $(A+B+C+D') \\to 0001 = M_1$\n- $(A+B+C'+D') \\to 0011 = M_3$\n- $(A'+B+C+D') \\to 1001 = M_9$\n- $(A+B+C'+D) \\to 0010 = M_2$",
+        "**Bước 2 – Liệt kê Minterm (= 1) và Don't care (= X):**\n- Các ô $0$: $\\{1, 2, 3, 4, 9, 12\\}$.\n- Các ô don't care ($X$): $\\{13, 15\\}$.\n- Các ô $1$ còn lại: $\\{0, 5, 6, 7, 8, 10, 11, 14\\}$.",
+        "**Bước 3 – Gom nhóm trên bìa K-map 4 biến:**\n- Nhóm 4 ô $\\{m_{10}, m_{11}, m_{14}, d_{15}\\} \\Rightarrow AC$\n- Nhóm 4 ô $\\{m_6, m_7, m_{14}, d_{15}\\} \\Rightarrow BC$\n- Nhóm 4 ô $\\{m_5, m_7, d_{13}, d_{15}\\} \\Rightarrow BD$\n- Nhóm 2 ô $\\{m_0, m_8\\} \\Rightarrow B'C'D'$",
+        "Kết luận tối giản duy nhất: **`AC+BC+BD+B'C'D'`**."
+      ]
+    }
+  },
+  {
+    "id": "e3-19",
+    "originalCode": "#13df11",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Quá trình thêm các nguyên tử tạp chất (impurity atoms) vào chất bán dẫn thuần khiết được gọi là gì?",
+    "options": [
+      { "id": "A", "text": "Kết tinh (crystalization)" },
+      { "id": "B", "text": "Tái tổ hợp (recombination)" },
+      { "id": "C", "text": "Liên kết (bonding)" },
+      { "id": "D", "text": "Pha tạp (doping)" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** (Pha tạp – doping).",
+      "theoryRef": "Chương 2 – Mục 2.1.2: Chất bán dẫn pha tạp (loại n và loại p).",
+      "steps": [
+        "**Pha tạp (Doping)** là quá trình đưa có kiểm soát một lượng nhỏ nguyên tử tạp chất nhóm V (như P, As, Sb $\\to$ tạo bán dẫn loại n) hoặc nhóm III (như B, Al, Ga $\\to$ tạo bán dẫn loại p) vào tinh thể bán dẫn thuần (Si, Ge) để tăng mạnh độ dẫn điện."
+      ]
+    }
+  },
+  {
+    "id": "e3-20",
+    "originalCode": "#030a39",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Để thực hiện hàm logic $F = A \\cdot B \\cdot C' + A' \\cdot B \\cdot C' + A \\cdot B \\cdot C + A' \\cdot B' \\cdot C'$ bằng bộ giải mã 3–8 như hình vẽ, thì các đầu ra nào của bộ giải mã cần được đưa vào cổng OR?",
+    "image": "/images/svg/exam3_q10_decoder38.svg",
+    "options": [
+      { "id": "A", "text": "$1, 2, 4, 7$" },
+      { "id": "B", "text": "$0, 2, 5, 6$" },
+      { "id": "C", "text": "$0, 2, 6, 7$" },
+      { "id": "D", "text": "$1, 2, 6, 7$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** ($0, 2, 6, 7$).",
+      "theoryRef": "Chương 7 – Mục 7.2: Thực hiện hàm logic bằng bộ giải mã 3–8.",
+      "steps": [
+        "Quy đổi từng minterm theo trọng số $(A, B, C) = (4, 2, 1)$:\n- $A \\cdot B \\cdot C' = 110_{(2)} = 6$\n- $A' \\cdot B \\cdot C' = 010_{(2)} = 2$\n- $A \\cdot B \\cdot C = 111_{(2)} = 7$\n- $A' \\cdot B' \\cdot C' = 000_{(2)} = 0$",
+        "Sắp xếp tăng dần: **$0, 2, 6, 7$**."
+      ]
+    }
+  },
+  {
+    "id": "e3-21",
+    "originalCode": "#48f435",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Cần thiết kế một bộ đếm nhị phân không đồng bộ, có khả năng đếm sản phẩm trên băng chuyền. Mỗi lần $1$ sản phẩm đi qua $1$ điểm cố định, $1$ xung sẽ được tạo ra đưa vào xung đồng hồ. Nếu số lượng sản phẩm cần đếm tối đa là $160$ thì cần tối thiểu bao nhiêu Flip-flop?",
+    "options": [
+      { "id": "A", "text": "$8$" },
+      { "id": "B", "text": "$7$" },
+      { "id": "C", "text": "$9$" },
+      { "id": "D", "text": "$6$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($8$ Flip-flop).",
+      "theoryRef": "Chương 8 – Mục 8.4: Tính số Flip-flop tối thiểu của bộ đếm nhị phân.",
+      "steps": [
+        "Để đếm được giá trị tối đa $160$ (từ $0$ đến $160$, tức $161$ trạng thái), cần thỏa mãn $2^n - 1 \\ge 160 \\Leftrightarrow 2^n \\ge 161$.",
+        "Kiểm tra: $2^7 = 128 < 161$ (chỉ đếm tối đa $127$); $2^8 = 256 \\ge 161$ (đếm tối đa $255$). Vậy cần tối thiểu **$8$** Flip-flop."
+      ]
+    }
+  },
+  {
+    "id": "e3-22",
+    "originalCode": "#9c0de3",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Hãy tối giản hàm Boole 5 biến:\n$$F(A,B,C,D,E) = \\sum m(4,5,12,14,15,18,19,25,26,27,29,30,31)$$\nvới các minterm $ABC'D'E'$, $ABCD'E'$ và $AB'C'D'E'$ là trạng thái tùy định (don't care).\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự `A, A', B, B', C, C', D, D', E, E'`, không dấu cách.*",
+    "correctAnswer": "AB+AC'D+A'B'CD'+BCD+BCE'",
+    "acceptedAnswers": [
+      "AB+AC'D+A'B'CD'+BCD+BCE'",
+      "AB+A'B'CD'+AC'D+BCD+BCE'"
+    ],
+    "placeholder": "Nhập biểu thức tối giản 5 biến",
+    "systemKeyNote": "Sửa lỗi bản nháp viết tay trong PDF: Bản nháp ghi A'BCD và A'CD'E' chưa gộp tối ưu với lớp A=1; biểu thức tối giản chuẩn xác (ít biến nhất) là AB+AC'D+A'B'CD'+BCD+BCE'.",
+    "explanation": {
+      "summary": "Biểu thức tối giản chuẩn là **`AB+AC'D+A'B'CD'+BCD+BCE'`**.",
+      "theoryRef": "Chương 6 – Mục 6.5: Tối giản hàm 5 biến trên bìa Karnaugh (kiểm chứng bằng Quine–McCluskey).",
+      "steps": [
+        "Xác định 3 ô don't care $(A,B,C,D,E) = (16,8,4,2,1)$:\n- $ABC'D'E' = 11000_{(2)} = 24$\n- $ABCD'E' = 11100_{(2)} = 28$\n- $AB'C'D'E' = 10000_{(2)} = 16$",
+        "Gom các nhóm tối ưu xuyên hai lớp $A=0$ và $A=1$:\n- Nhóm 8 ô $\\{24(X), 25, 26, 27, 28(X), 29, 30, 31\\}$ (toàn bộ 2 cột $B=1$ ở lớp $A=1$) $\\Rightarrow AB$\n- Nhóm 4 ô $\\{18, 19, 26, 27\\}$ ($A=1, C=0, D=1$) $\\Rightarrow AC'D$\n- Nhóm 4 ô $\\{14, 15, 30, 31\\}$ ($B=1, C=1, D=1$ xuyên 2 lớp) $\\Rightarrow BCD$\n- Nhóm 4 ô $\\{12, 14, 28(X), 30\\}$ ($B=1, C=1, E=0$ xuyên 2 lớp) $\\Rightarrow BCE'$\n- Nhóm 2 ô $\\{4, 5\\}$ ($A=0, B=0, C=1, D=0$) $\\Rightarrow A'B'CD'$",
+        "Kết luận tối giản duy nhất: **`AB+AC'D+A'B'CD'+BCD+BCE'`**."
+      ]
+    }
+  },
+  {
+    "id": "e3-23",
+    "originalCode": "#416ce5",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Tín hiệu điện áp ra của mạch khuếch đại tín hiệu nhỏ mắc E chung luôn luôn:",
+    "options": [
+      { "id": "A", "text": "Cùng pha với tín hiệu vào" },
+      { "id": "B", "text": "Ngược pha với tín hiệu vào" },
+      { "id": "C", "text": "Lớn hơn và cùng pha với tín hiệu vào" },
+      { "id": "D", "text": "Bằng tín hiệu vào" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Ngược pha với tín hiệu vào).",
+      "theoryRef": "Chương 3 – Mục 3.4.4 & 3.5: Đặc điểm pha của mạch khuếch đại E chung.",
+      "steps": [
+        "Hệ số khuếch đại điện áp của mạch E chung luôn mang **dấu âm** ($A_v = -g_m R_C \\frac{r_\\pi}{r_\\pi + R_B} < 0$), điều này thể hiện điện áp đầu ra $v_o$ **ngược pha $180^\\circ$** với điện áp đầu vào $v_s$."
+      ]
+    }
+  },
+  {
+    "id": "e3-24",
+    "originalCode": "#398c4e",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Trong mạch điện như hình dưới đây ($R_1$ nối tiếp với $R_2 \\parallel R_3$), nếu **giảm** giá trị của $R_1$ thì hiện tượng gì xảy ra? Hãy chọn đáp án đúng.",
+    "image": "/images/svg/exam3_q15_resistors.svg",
+    "options": [
+      { "id": "A", "text": "Giảm dòng qua $R_3$" },
+      { "id": "B", "text": "Không có đáp án đúng" },
+      { "id": "C", "text": "Tăng điện áp rơi trên $R_1$" },
+      { "id": "D", "text": "Tăng dòng qua $R_3$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** (Tăng dòng qua $R_3$).",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Định luật Ohm và mạch điện trở hỗn hợp.",
+      "steps": [
+        "Khi $R_1$ **giảm**, tổng trở toàn mạch $R_{td} = R_1 + R_{23}$ **giảm**.",
+        "Dòng mạch chính $I = V_s / R_{td}$ **tăng**.",
+        "Điện áp rơi trên nhánh song song $U_{23} = I \\cdot R_{23}$ **tăng** (vì $R_{23}$ không đổi còn $I$ tăng).",
+        "Do đó dòng chạy qua $R_3$ là $I_3 = U_{23} / R_3$ sẽ **tăng** (và ngược lại $U_1 = V_s - U_{23}$ giảm)."
+      ]
+    }
+  },
+  {
+    "id": "e3-25",
+    "originalCode": "#6f0c6c",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Để thực hiện hàm logic $F = A \\cdot B' \\cdot C' + A' \\cdot B \\cdot C' + A \\cdot B \\cdot C + A' \\cdot B' \\cdot C$ bằng bộ giải mã 3–8 như hình vẽ, thì các đầu ra nào của bộ giải mã cần được đưa vào cổng OR?",
+    "image": "/images/svg/exam3_q10_decoder38.svg",
+    "options": [
+      { "id": "A", "text": "$1, 2, 4$" },
+      { "id": "B", "text": "$1, 2, 5$" },
+      { "id": "C", "text": "$1, 2, 6, 7$" },
+      { "id": "D", "text": "$1, 2, 4, 7$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** ($1, 2, 4, 7$).",
+      "theoryRef": "Chương 7 – Mục 7.2: Thực hiện hàm logic bằng bộ giải mã 3–8.",
+      "steps": [
+        "Quy đổi từng minterm theo trọng số $(A, B, C) = (4, 2, 1)$:\n- $A \\cdot B' \\cdot C' = 100_{(2)} = 4$\n- $A' \\cdot B \\cdot C' = 010_{(2)} = 2$\n- $A \\cdot B \\cdot C = 111_{(2)} = 7$\n- $A' \\cdot B' \\cdot C = 001_{(2)} = 1$",
+        "Sắp xếp tăng dần: **$1, 2, 4, 7$**."
+      ]
+    }
+  },
+  {
+    "id": "e3-26",
+    "originalCode": "#e421e7",
+    "sourceFile": "[studocu.com] - Electronics IT-IT3420 Final Exam Review Notes.pdf",
+    "examId": "exam3_20231_notes",
+    "examName": "Đề thi Cuối kỳ IT3420 (2023.1 – Kíp 3)",
+    "chapter": 8,
+    "type": "essay",
+    "question": "**[Câu tự luận]** Chuỗi ký tự `STR = \"ICT\"` cần được gửi từ hệ thống A (bên phát) sang hệ thống B (bên thu), lần lượt theo thứ tự `'I' → 'C' → 'T'`. Mã ASCII 8-bit của từng ký tự là `'I' = 0x49`, `'C' = 0x43`, `'T' = 0x54`. Hệ thống A gửi từng cụm **4-bit (nibble)** một (nibble cao trước, nibble thấp sau) và hệ thống B nhận lần lượt từng cụm 4-bit. Tuy nhiên, quá trình truyền có thể làm xáo trộn thứ tự các ký tự trong chuỗi (ví dụ `'CIT'`, `'TCI'`, `'ITC'`, ...).\n\nHãy thiết kế hệ thống kiểm tra liệu chuỗi `STR` có bị truyền sai hay không tại thời điểm truyền:\n- Chừng nào chuỗi vẫn đang được truyền đúng thứ tự thì hiển thị số `'0'` trên LED 7 thanh.\n- Nếu bị truyền sai thì hiển thị vị trí của ký tự bắt đầu bị truyền sai trên LED 7 thanh: sai từ ký tự thứ nhất (vị trí `'I'`) hiển thị `'1'`, sai từ ký tự thứ hai (vị trí `'C'`) hiển thị `'2'`.\n\na. Sử dụng **máy trạng thái Moore** để vẽ sơ đồ trạng thái và lập bảng chuyển trạng thái.\nb. Sử dụng **Flip-flop loại $D$** và các cổng logic cơ bản để thiết kế mạch.\nc. Thiết kế mạch giải mã hiển thị các số `'0'`, `'1'`, `'2'` trên một **LED 7 thanh chung Cathode** (như hình vẽ).",
+    "image": "/images/svg/exam3_q26_ict_system.svg",
+    "correctAnswer": "Xem bài giải mẫu chi tiết",
+    "explanation": {
+      "summary": "Bài giải mẫu đầy đủ theo mô hình **Moore** nhận từng nibble 4-bit của `'I'(0x4, 0x9) → 'C'(0x4, 0x3) → 'T'(0x5, 0x4)` với $7$ trạng thái (3 FF-D), bảng chuyển trạng thái, logic nhận dạng nibble và mạch giải mã LED 7 thanh chung Cathode hiển thị `0, 1, 2`.",
+      "theoryRef": "Chương 8 – Mục 8.5 & 8.6: Thiết kế máy trạng thái hữu hạn Moore với Flip-flop D; Chương 7 – Mục 7.2: Giải mã LED 7 thanh.",
+      "diagramSvg": "/images/svg/fsm_exam3_moore_ict.svg",
+      "steps": [
+        "**Bước 0 – Phân tích luồng nibble 4-bit (MSB nibble trước):**\n- Ký tự 1 (`'I' = 0x49`): nibble $0\\text{x}4$ (`0100`) rồi $0\\text{x}9$ (`1001`).\n- Ký tự 2 (`'C' = 0x43`): nibble $0\\text{x}4$ (`0100`) rồi $0\\text{x}3$ (`0011`).\n- Ký tự 3 (`'T' = 0x54`): nibble $0\\text{x}5$ (`0101`) rồi $0\\text{x}4$ (`0100`).\n*Nhận xét tinh tế:* Vì chỉ có 3 ký tự `'I','C','T'` bị hoán vị, nếu ký tự 1 đúng là `'I'` và ký tự 2 đúng là `'C'` thì ký tự 3 chắc chắn là `'T'` (không thể chỉ sai mỗi ký tự thứ 3!). Do đó hệ thống chỉ cần phát hiện sai ở vị trí 1 (`Out = 1`) hoặc sai ở vị trí 2 (`Out = 2`).",
+        "**Phần a – Định nghĩa trạng thái Moore & Bảng chuyển trạng thái:**\nĐặt đầu vào 4-bit là $X = X_3 X_2 X_1 X_0$. Dùng 3 Flip-flop $D$ ($Q_2 Q_1 Q_0$) mã hóa $7$ trạng thái (trạng thái `111` là don't care):\n- $S_0$ (`000`, Out=`0`): Chờ nibble cao của ký tự 1 (kỳ vọng `0x4`).\n- $S_1$ (`001`, Out=`0`): Đã nhận `0x4` của ký tự 1, chờ nibble thấp của `'I'` (kỳ vọng `0x9`).\n- $S_2$ (`010`, Out=`0`): Đã nhận đúng `'I'`, chờ nibble cao của ký tự 2 (kỳ vọng `0x4`).\n- $S_3$ (`011`, Out=`0`): Đã nhận `0x4` của ký tự 2, chờ nibble thấp của `'C'` (kỳ vọng `0x3`).\n- $S_4$ (`100`, Out=`0`): Đã nhận đúng `'I'` và `'C'` (chuỗi hợp lệ, giữ nguyên trạng thái đúng đến hết chuỗi).\n- $E_1$ (`101`, Out=`1`): Phát hiện sai ngay từ ký tự thứ nhất (giữ nguyên ở $E_1$ cho đến khi Reset).\n- $E_2$ (`110`, Out=`2`): Phát hiện sai từ ký tự thứ hai (giữ nguyên ở $E_2$ cho đến khi Reset).\n\n| Trạng thái ($Q_2Q_1Q_0$) | Nibble khớp kỳ vọng | Trạng thái kế tiếp (đúng) | Trạng thái kế tiếp (sai) | Đầu ra Moore ($Z_1Z_0$) |\n|---|---|---|---|---|\n| $S_0$ (`000`) | $X = 0\\text{x}4$ (`0100`) | $S_1$ (`001`) | $E_1$ (`101`) | `00` (số 0) |\n| $S_1$ (`001`) | $X = 0\\text{x}9$ (`1001`) | $S_2$ (`010`) | $E_1$ (`101`) | `00` (số 0) |\n| $S_2$ (`010`) | $X = 0\\text{x}4$ (`0100`) | $S_3$ (`011`) | $E_2$ (`110`) | `00` (số 0) |\n| $S_3$ (`011`) | $X = 0\\text{x}3$ (`0011`) | $S_4$ (`100`) | $E_2$ (`110`) | `00` (số 0) |\n| $S_4$ (`100`) | $X \\in \\{0\\text{x}5, 0\\text{x}4\\}$ | $S_4$ (`100`) | $S_4$ (`100`) | `00` (số 0) |\n| $E_1$ (`101`) | Mọi $X$ | $E_1$ (`101`) | $E_1$ (`101`) | `01` (số 1) |\n| $E_2$ (`110`) | Mọi $X$ | $E_2$ (`110`) | $E_2$ (`110`) | `10` (số 2) |",
+        "**Phần b – Thiết kế mạch bằng Flip-flop $D$ và cổng logic cơ bản:**\nĐịnh nghĩa 3 tín hiệu so sánh nibble từ đầu vào 4-bit $(X_3, X_2, X_1, X_0)$:\n- $M_4 = \\overline{X_3}\\, X_2\\, \\overline{X_1}\\, \\overline{X_0}$ (đúng bằng `0x4`)\n- $M_9 = X_3\\, \\overline{X_2}\\, \\overline{X_1}\\, X_0$ (đúng bằng `0x9`)\n- $M_3 = \\overline{X_3}\\, \\overline{X_2}\\, X_1\\, X_0$ (đúng bằng `0x3`)\nPhương trình đầu vào cho 3 Flip-flop $D$ ($D_i = Q_i^+$):\n- $D_2 = Q_2 + \\overline{Q_1}\\,\\overline{Q_0}\\,\\overline{M_4} + \\overline{Q_1}\\,Q_0\\,\\overline{M_9} + Q_1\\,\\overline{Q_0}\\,\\overline{M_4} + Q_1\\,Q_0$ *(một khi vào $S_4, E_1, E_2$ thì $Q_2$ giữ mức $1$)*\n- $D_1 = Q_2 Q_1 + \\overline{Q_2}\\,\\overline{Q_1}\\,Q_0 M_9 + \\overline{Q_2}\\,Q_1\\,\\overline{Q_0} + \\overline{Q_2}\\,Q_1 Q_0 \\overline{M_3}$\n- $D_0 = Q_2 Q_0 + \\overline{Q_2}\\,\\overline{Q_1}\\,\\overline{Q_0} + \\overline{Q_2}\\,\\overline{Q_1}\\,Q_0 \\overline{M_9} + \\overline{Q_2}\\,Q_1\\,\\overline{Q_0} M_4$\nĐầu ra mã hóa lỗi 2-bit $(Z_1, Z_0)$ trực tiếp từ trạng thái Moore: **$Z_1 = Q_2 Q_1$**, **$Z_0 = Q_2 Q_0$**!",
+        "**Phần c – Mạch giải mã LED 7 thanh chung Cathode hiển thị `0`, `1`, `2` (trạng thái $Z_1 Z_0 = 11$ là don't care):**\n\n| Số hiển thị | $Z_1 Z_0$ | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ | $g$ |\n|---|---|---|---|---|---|---|---|---|\n| `0` | `00` | 1 | 1 | 1 | 1 | 1 | 1 | 0 |\n| `1` | `01` | 0 | 1 | 1 | 0 | 0 | 0 | 0 |\n| `2` | `10` | 1 | 1 | 0 | 1 | 1 | 0 | 1 |\n| *(X)* | `11` | X | X | X | X | X | X | X |\n\nRút gọn tối giản (tận dụng $Z_1 Z_0 = 11$ là don't care):\n- $a = d = e = \\overline{Z_0}$\n- $b = 1$ (nối thẳng mức cao)\n- $c = \\overline{Z_1}$\n- $f = \\overline{Z_1}\\,\\overline{Z_0}$ (cổng NOR)\n- $g = Z_1$"
+      ]
+    }
+  }
+]

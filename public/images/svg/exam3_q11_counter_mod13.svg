@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 280" width="650" height="280"><style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .lbl { font-size: 14px; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .math { font-style: italic; font-family: 'Times New Roman', serif; font-size: 16px; }
+  .wire { stroke: #0f172a; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #334155; stroke-width: 1.5; fill: none; }
+  .box { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; }
+  .accent { stroke: #2563eb; stroke-width: 2; fill: none; }
+  .dot { fill: #0f172a; }
+</style><rect width="650" height="280" fill="#ffffff" rx="8"/>
+<text x="20" y="72" class="sm" font-weight="700">1.2 MHz</text>
+<path class="thin" d="M18,108 L18,86 L34,86 L34,108 L50,108 L50,86 L66,86 L66,108 L80,108"/>
+<line class="wire" x1="80" y1="108" x2="105" y2="108"/>
+<line class="wire" x1="88" y1="26" x2="555" y2="26"/>
+<circle cx="560" cy="26" r="3" fill="none" stroke="#0f172a" stroke-width="2"/>
+<text x="568" y="31" class="lbl">1</text>
+<rect class="box" x="110" y="54" width="84" height="106" rx="3"/>
+<text x="152" y="102" text-anchor="middle" class="lbl">FF0</text>
+<text x="118" y="72" class="sm">J</text>
+<text x="118" y="148" class="sm">K</text>
+<text x="128" y="113" class="sm">Clk</text>
+<text x="172" y="72" class="sm">Q<tspan dy="3" font-size="10">0</tspan></text>
+<text x="152" y="152" text-anchor="middle" class="sm">Cl</text>
+<circle cx="106" cy="108" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<polyline class="thin" points="110,102 120,108 110,114"/>
+<polyline class="wire" points="88,26 88,144 110,144"/>
+<line class="wire" x1="88" y1="68" x2="110" y2="68"/>
+<circle class="dot" cx="88" cy="26" r="3"/>
+<circle class="dot" cx="88" cy="68" r="3"/>
+<circle cx="152" cy="164" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<line class="wire" x1="152" y1="168" x2="152" y2="188"/>
+<polyline class="wire" points="194,68 214,68 214,108 232,108"/>
+<rect class="box" x="240" y="54" width="84" height="106" rx="3"/>
+<text x="282" y="102" text-anchor="middle" class="lbl">FF1</text>
+<text x="248" y="72" class="sm">J</text>
+<text x="248" y="148" class="sm">K</text>
+<text x="258" y="113" class="sm">Clk</text>
+<text x="302" y="72" class="sm">Q<tspan dy="3" font-size="10">1</tspan></text>
+<text x="282" y="152" text-anchor="middle" class="sm">Cl</text>
+<circle cx="236" cy="108" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<polyline class="thin" points="240,102 250,108 240,114"/>
+<polyline class="wire" points="218,26 218,144 240,144"/>
+<line class="wire" x1="218" y1="68" x2="240" y2="68"/>
+<circle class="dot" cx="218" cy="26" r="3"/>
+<circle class="dot" cx="218" cy="68" r="3"/>
+<circle cx="282" cy="164" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<line class="wire" x1="282" y1="168" x2="282" y2="188"/>
+<polyline class="wire" points="324,68 344,68 344,108 362,108"/>
+<rect class="box" x="370" y="54" width="84" height="106" rx="3"/>
+<text x="412" y="102" text-anchor="middle" class="lbl">FF2</text>
+<text x="378" y="72" class="sm">J</text>
+<text x="378" y="148" class="sm">K</text>
+<text x="388" y="113" class="sm">Clk</text>
+<text x="432" y="72" class="sm">Q<tspan dy="3" font-size="10">2</tspan></text>
+<text x="412" y="152" text-anchor="middle" class="sm">Cl</text>
+<circle cx="366" cy="108" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<polyline class="thin" points="370,102 380,108 370,114"/>
+<polyline class="wire" points="348,26 348,144 370,144"/>
+<line class="wire" x1="348" y1="68" x2="370" y2="68"/>
+<circle class="dot" cx="348" cy="26" r="3"/>
+<circle class="dot" cx="348" cy="68" r="3"/>
+<circle cx="412" cy="164" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<line class="wire" x1="412" y1="168" x2="412" y2="188"/>
+<polyline class="wire" points="454,68 474,68 474,108 492,108"/>
+<rect class="box" x="500" y="54" width="84" height="106" rx="3"/>
+<text x="542" y="102" text-anchor="middle" class="lbl">FF3</text>
+<text x="508" y="72" class="sm">J</text>
+<text x="508" y="148" class="sm">K</text>
+<text x="518" y="113" class="sm">Clk</text>
+<text x="562" y="72" class="sm">Q<tspan dy="3" font-size="10">3</tspan></text>
+<text x="542" y="152" text-anchor="middle" class="sm">Cl</text>
+<circle cx="496" cy="108" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<polyline class="thin" points="500,102 510,108 500,114"/>
+<polyline class="wire" points="478,26 478,144 500,144"/>
+<line class="wire" x1="478" y1="68" x2="500" y2="68"/>
+<circle class="dot" cx="478" cy="26" r="3"/>
+<circle class="dot" cx="478" cy="68" r="3"/>
+<circle cx="542" cy="164" r="4" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<line class="wire" x1="542" y1="168" x2="542" y2="188"/>
+<line class="wire" x1="584" y1="68" x2="610" y2="68"/>
+<line class="wire" x1="152" y1="188" x2="542" y2="188"/>
+<circle class="dot" cx="152" cy="188" r="3"/>
+<circle class="dot" cx="282" cy="188" r="3"/>
+<circle class="dot" cx="412" cy="188" r="3"/>
+<circle class="dot" cx="542" cy="188" r="3"/>
+<polyline class="wire" points="152,188 152,232 232,232"/>
+<path class="box" d="M286,210 L262,210 C244,210 240,220 240,232 C240,244 244,254 262,254 L286,254 Z"/>
+<circle cx="236" cy="232" r="4" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+<circle class="dot" cx="206" cy="68" r="3.5" fill="#dc2626"/>
+<polyline stroke="#dc2626" stroke-width="2" fill="none" points="206,68 206,216 286,216"/>
+<circle class="dot" cx="466" cy="68" r="3.5" fill="#dc2626"/>
+<polyline stroke="#dc2626" stroke-width="2" fill="none" points="466,68 466,232 286,232"/>
+<circle class="dot" cx="604" cy="68" r="3.5" fill="#dc2626"/>
+<polyline stroke="#dc2626" stroke-width="2" fill="none" points="604,68 604,248 286,248"/>
+</svg>

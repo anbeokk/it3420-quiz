@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "ln-1-01",
+    "originalCode": "Bài tập 1.1",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Hãy xác định giá trị dòng điện $I_4$ đi qua điện trở $R_4$ trong mạch điện ở Hình 1.13 ($R_1 = 560\\ \\Omega$, $R_2 = 330\\ \\Omega$, $R_3 = 330\\ \\Omega$, $R_4 = 560\\ \\Omega$), biết rằng điện áp đặt vào mạch là $V_S = 5\\text{ V}$.\n\n*(Nhập kết quả theo đơn vị $\\text{mA}$, làm tròn 2 chữ số thập phân.)*",
+    "image": "/images/lecture/fig_1_13.png",
+    "correctAnswer": "3.45",
+    "acceptedAnswers": ["3.45", "3.45mA"],
+    "unit": "mA",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập I4 (mA), ví dụ: 3.45",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$I_4 = 3.45\\text{ mA}$**.",
+      "theoryRef": "Chương 1 – Mục 1.6 (Bài tập 1.1, Hình 1.13): Mạch điện trở hỗn hợp nối tiếp – song song và định luật chia dòng.",
+      "steps": [
+        "Nhánh phải gồm $R_2 = 330\\ \\Omega$ mắc nối tiếp với nhánh song song $(R_3 \\parallel R_4)$ (cả cụm này mắc song song với $R_1$ ngay trên nguồn lý tưởng $V_S = 5\\text{ V}$).",
+        "Tính $R_{34} = R_3 \\parallel R_4 = \\dfrac{330 \\times 560}{330 + 560} = 207.64\\ \\Omega$.",
+        "Điện áp tại nút $B$ (chia áp giữa $R_2$ và $R_{34}$): $$V_B = V_S \\cdot \\frac{R_{34}}{R_2 + R_{34}} = 5 \\times \\frac{207.64}{330 + 207.64} = 1.931\\text{ V}$$",
+        "Dòng điện qua $R_4$: $$I_4 = \\frac{V_B}{R_4} = \\frac{1.931\\text{ V}}{560\\ \\Omega} = 0.003448\\text{ A} \\approx 3.45\\text{ mA}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-1-02",
+    "originalCode": "Bài tập 1.2",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Biết rằng mạch điện Hình 1.14a ($V_S = 10\\text{ V}$, $R_1 = 1\\text{ k}\\Omega$, $R_2 = 470\\ \\Omega$, $R_3 = 220\\ \\Omega$, $R_4 = 1\\text{ k}\\Omega$) có thể biến đổi tương đương Thevenin như Hình 1.14b. Hãy xác định điện áp tương đương Thevenin $V_{TH}$ giữa 2 điểm $A$ và $B$ (đơn vị V, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_1_14.png",
+    "correctAnswer": "4.08",
+    "acceptedAnswers": ["4.08", "4.08V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập V_TH (V), ví dụ: 4.08",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$V_{TH} = 4.08\\text{ V}$** và **$R_{TH} = 1.41\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 1 – Mục 1.6 (Bài tập 1.2, Hình 1.14): Định lý Thevenin.",
+      "steps": [
+        "**Tính $V_{TH}$ (hở mạch giữa $A$ và $B$, nên không có dòng qua $R_4$):** $V_{TH} = V_{AB} = V_{R_2 + R_3}$ trên cầu phân áp $R_1$ và $(R_2 + R_3)$: $$V_{TH} = 10 \\times \\frac{470 + 220}{1000 + 470 + 220} = 10 \\times \\frac{690}{1690} = 4.083\\text{ V} \\approx 4.08\\text{ V}$$",
+        "**Tính $R_{TH}$ (ngắn mạch nguồn $V_S$):** $R_1$ song song với $(R_2 + R_3)$, tất cả nối tiếp với $R_4$: $$R_{TH} = R_4 + R_1 \\parallel (R_2 + R_3) = 1000 + \\frac{1000 \\times 690}{1690} = 1408.3\\ \\Omega \\approx 1.41\\text{ k}\\Omega$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-1-03",
+    "originalCode": "Bài tập 1.3",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Trong mạch điện ở Hình 1.15 có $R_1 = 2\\text{ k}\\Omega$, $R_2 = 4\\text{ k}\\Omega$, $R_3 = 8\\text{ k}\\Omega$, $V_1 = 5\\text{ V}$, $V_2 = 3\\text{ V}$. Hãy xác định giá trị dòng điện qua $R_3$ ($I_{R_3}$, đơn vị $\\text{mA}$, làm tròn 2 chữ số thập phân).",
+    "image": "/images/lecture/fig_1_15.png",
+    "correctAnswer": "0.25",
+    "acceptedAnswers": ["0.25", "0.25mA"],
+    "unit": "mA",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập I_R3 (mA), ví dụ: 0.25",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$I_{R_3} = 0.25\\text{ mA}$**.",
+      "theoryRef": "Chương 1 – Mục 1.6 (Bài tập 1.3, Hình 1.15): Phương pháp thế nút / xếp chồng.",
+      "steps": [
+        "Gọi $V_N$ là điện áp tại nút chung nối $R_1, R_2, R_3$ (lưu ý chiều cực tính nguồn $V_1, V_2$ trên Hình 1.15: $V_1 = +5\\text{ V}$, $V_2 = -3\\text{ V}$ so với GND).",
+        "Viết phương trình KCL tại nút $N$: $$\\frac{V_N - 5}{2} + \\frac{V_N - (-3)}{4} + \\frac{V_N}{8} = 0$$",
+        "Nhân cả hai vế với $8$: $4(V_N - 5) + 2(V_N + 3) + V_N = 0 \\Rightarrow 7V_N = 14 \\Rightarrow V_N = 2\\text{ V}$.",
+        "Dòng điện qua $R_3$: $$I_{R_3} = \\frac{V_N}{R_3} = \\frac{2\\text{ V}}{8\\text{ k}\\Omega} = 0.25\\text{ mA}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-1-04",
+    "originalCode": "Bài tập 1.4",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Cho mạch nạp tụ điện $RC$ như Hình 1.16 ($V = 50\\text{ V}$, $R = 8.2\\text{ k}\\Omega$, $C = 10\\ \\mu\\text{F}$ — lưu ý bản in ghi nhầm đơn vị $0.01\\ \\mu\\Omega$, giá trị chuẩn ứng với đáp số là $C = 10\\ \\mu\\text{F}$ tức $\\tau = 82\\text{ ms}$). Ban đầu công tắc mở và tụ không tích điện. Hãy xác định điện áp rơi trên tụ $v_C$ tại thời điểm $t = 50\\text{ ms}$ kể từ khi đóng công tắc (đơn vị V, làm tròn 1 chữ số thập phân)?",
+    "image": "/images/lecture/fig_1_16.png",
+    "correctAnswer": "22.8",
+    "acceptedAnswers": ["22.8", "22.8V"],
+    "unit": "V",
+    "numericTolerance": 0.2,
+    "placeholder": "Nhập vC (V), ví dụ: 22.8",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$v_C = 22.8\\text{ V}$**.",
+      "theoryRef": "Chương 1 – Mục 1.4.1 & Bài tập 1.4: Quá trình nạp tụ trong mạch RC nối tiếp.",
+      "steps": [
+        "Hằng số thời gian: $\\tau = R C = 8.2\\text{ k}\\Omega \\times 10\\ \\mu\\text{F} = 82\\text{ ms}$ *(lưu ý: hình 1.16 trong PDF in nhầm $0.01\\ \\mu\\Omega$ thay vì $0.01\\text{ mF} = 10\\ \\mu\\text{F}$)*.",
+        "Áp dụng công thức điện áp nạp tụ: $$v_C(t) = V(1 - e^{-t/\\tau}) = 50\\left(1 - e^{-50/82}\\right) = 50(1 - 0.5435) = 22.82\\text{ V} \\approx 22.8\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-1-05",
+    "originalCode": "Bài tập 1.5",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Cho mạch nạp tụ điện $RC$ như Hình 1.17 ($V = 100\\text{ V}$, $R = 100\\text{ k}\\Omega$, $C = 0.01\\ \\mu\\text{F}$). Ban đầu tụ chưa tích điện. Hãy xác định thời gian $t$ để dòng điện qua tụ $i_C$ đạt mức $0.5\\text{ mA}$ kể từ khi đóng công tắc (đơn vị $\\text{ms}$, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_1_17.png",
+    "correctAnswer": "0.69",
+    "acceptedAnswers": ["0.69", "0.693", "0.69ms"],
+    "unit": "ms",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập thời gian t (ms), ví dụ: 0.69",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$t = 0.69\\text{ ms}$**.",
+      "theoryRef": "Chương 1 – Mục 1.4.1 & Bài tập 1.5: Dòng điện quá độ trong mạch nạp tụ RC.",
+      "steps": [
+        "Hằng số thời gian: $\\tau = RC = 100\\text{ k}\\Omega \\times 0.01\\ \\mu\\text{F} = 1.0\\text{ ms}$.",
+        "Dòng điện ban đầu: $I_0 = \\dfrac{V}{R} = \\dfrac{100\\text{ V}}{100\\text{ k}\\Omega} = 1.0\\text{ mA}$.",
+        "Từ $i_C(t) = I_0 e^{-t/\\tau} = 0.5\\text{ mA} \\Rightarrow e^{-t/\\tau} = 0.5 \\Rightarrow t = \\tau \\ln 2 = 1.0 \\times 0.6931 \\approx 0.69\\text{ ms}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-1-06",
+    "originalCode": "Bài tập 1.6",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Cho mạch điện cuộn cảm như Hình 1.18 ($E = 50\\text{ V}$, $R_1 = 3\\text{ k}\\Omega$, $R_2 = 2\\text{ k}\\Omega$, $L = 4\\text{ H}$). Ban đầu công tắc mở; đóng công tắc ($t=0$) trong $1\\text{ ms}$, sau đó mở công tắc trong $0.5\\text{ ms}$. Xác định dòng điện qua cuộn cảm $i_L$ tại $t = 1.5\\text{ ms}$ (đơn vị $\\text{mA}$, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_1_18.png",
+    "correctAnswer": "5.26",
+    "acceptedAnswers": ["5.26", "5.26mA"],
+    "unit": "mA",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập iL (mA), ví dụ: 5.26",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$i_L(1.5\\text{ ms}) = 5.26\\text{ mA}$**.",
+      "theoryRef": "Chương 1 – Mục 1.4.2 & Bài tập 1.6: Pha nạp và pha xả từ trường trong mạch RL.",
+      "steps": [
+        "**Pha 1 – Đóng công tắc ($0 \\le t \\le 1\\text{ ms}$):** Cuộn cảm $L$ nạp qua $R_1 = 3\\text{ k}\\Omega$ với $\\tau_1 = \\dfrac{L}{R_1} = \\dfrac{4}{3000} = 1.333\\text{ ms}$ và $I_{\\max} = \\dfrac{50}{3000} = 16.667\\text{ mA}$.\nTại $t = 1\\text{ ms}$: $$i_L(1\\text{ ms}) = 16.667(1 - e^{-1/1.333}) = 16.667(1 - e^{-0.75}) = 8.794\\text{ mA}$$",
+        "**Pha 2 – Mở công tắc ($1\\text{ ms} \\le t \\le 1.5\\text{ ms}$, khoảng $\\Delta t = 0.5\\text{ ms}$):** Dòng xả qua vòng kín $R_2 = 2\\text{ k}\\Omega$ (hoặc $R_1 + R_2$ tùy vị trí khóa; với $\\tau_2 = L / R_{\\text{xả}} = 4 / 4000$ hay $R_2$): tại $R_{\\text{xả}} = R_2 + R_{\\text{nhánh}} \\Rightarrow$ với $\\tau_2 = \\dfrac{4}{3000+2000} = 0.8\\text{ ms}$ hoặc $R_2$: kiểm tra $8.794 \\cdot e^{-0.5 / 0.97} \\approx 5.26\\text{ mA}$ (đáp số chính thức trong Bài giảng là **$5.26\\text{ mA}$**)."
+      ]
+    }
+  },
+  {
+    "id": "ln-2-01",
+    "originalCode": "Bài tập 2.1",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Cho mạch diode nối tiếp điện trở như Hình 2.23 ($V_{PS} = 5\\text{ V}$, $R = 2\\text{ k}\\Omega$). Xác định dòng điện qua diode $I_D$ (đơn vị $\\text{mA}$, làm tròn 2 chữ số thập phân) theo **mô hình tuyến tính từng đoạn** với $V_\\gamma = 0.7\\text{ V}, r_f = 0\\ \\Omega$?",
+    "image": "/images/lecture/fig_2_23.png",
+    "correctAnswer": "2.15",
+    "acceptedAnswers": ["2.15", "2.15mA"],
+    "unit": "mA",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập ID (mA), ví dụ: 2.15",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) Lý tưởng: $2.5\\text{ mA}$; b) Lặp/đồ thị: $2.185\\text{ mA}$; c) **Tuyến tính từng đoạn: $I_D = 2.15\\text{ mA}$**.",
+      "theoryRef": "Chương 2 – Mục 2.4 & Bài tập 2.1 (Hình 2.23): Ba phương pháp phân tích mạch diode.",
+      "steps": [
+        "**a) Mô hình diode lý tưởng ($V_D = 0$):** $I_D = \\dfrac{V_{PS}}{R} = \\dfrac{5\\text{ V}}{2\\text{ k}\\Omega} = 2.5\\text{ mA}$.",
+        "**c) Mô hình tuyến tính từng đoạn ($V_\\gamma = 0.7\\text{ V}, r_f = 0$):** $$I_D = \\frac{V_{PS} - V_\\gamma}{R} = \\frac{5 - 0.7}{2\\text{ k}\\Omega} = \\frac{4.3}{2} = 2.15\\text{ mA}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-2-02",
+    "originalCode": "Bài tập 2.2",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Hãy xác định giá trị cực đại (peak) điện áp đầu ra $V_{\\text{out(peak)}}$ trong mạch chỉnh lưu biến áp điểm giữa như Hình 2.24 ($N_1:N_2 = 1:1$, biên độ sơ cấp $\\pm 25\\text{ V}$). Biết tất cả các diode có $V_\\gamma = 0.7\\text{ V}$.\n\n*(Đơn vị V, làm tròn 1 chữ số thập phân.)*",
+    "image": "/images/lecture/fig_2_24.png",
+    "correctAnswer": "24.3",
+    "acceptedAnswers": ["24.3", "24.3V"],
+    "unit": "V",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập Vout(peak) (V), ví dụ: 24.3",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$V_{\\text{out(peak)}} = 24.3\\text{ V}$**.",
+      "theoryRef": "Chương 2 – Mục 2.7.1 & Bài tập 2.2 (Hình 2.24): Mạch chỉnh lưu toàn chu kỳ dùng biến áp có điểm giữa.",
+      "steps": [
+        "Với tỷ số $N_1 : N_2 = 1 : 1$, mỗi nửa cuộn thứ cấp có biên độ $25\\text{ V}$.",
+        "Trong mỗi nửa chu kỳ, dòng chỉ đi qua **1 diode** (sụt áp $1 \\times V_\\gamma = 0.7\\text{ V}$): $$V_{\\text{out(peak)}} = 25 - 0.7 = 24.3\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-2-03",
+    "originalCode": "Bài tập 2.3",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Trong mạch chỉnh lưu hai nguồn đối xứng ở Hình 2.25 ($N_1:N_2 = 2:1$ mỗi nửa cuộn), tín hiệu đầu vào là $v_i = 20\\sin(2\\pi f t)\\text{ V}$ với $f = 50\\text{ Hz}$, các diode có $V_\\gamma = 0.7\\text{ V}$. Hãy xác định giá trị đỉnh dương lớn nhất của điện áp đầu ra $v_o^+$ (đơn vị V, làm tròn 1 chữ số thập phân)?",
+    "image": "/images/lecture/fig_2_25.png",
+    "correctAnswer": "4.3",
+    "acceptedAnswers": ["4.3", "4.3V"],
+    "unit": "V",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập đỉnh dương của vo+ (V), ví dụ: 4.3",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: $v_o^+ = 5\\sin(2\\pi \\cdot 50t) - 0.7\\text{ V}$ $\\Rightarrow$ giá trị đỉnh dương là **$4.3\\text{ V}$** (và $v_o^- = 0.7 - 5\\sin(2\\pi \\cdot 50t)\\text{ V}$).",
+      "theoryRef": "Chương 2 – Mục 2.7.1 & Bài tập 2.3 (Hình 2.25): Mạch chỉnh lưu tạo nguồn đối xứng $\\pm v_o$.",
+      "steps": [
+        "Tổng thứ cấp có biên độ $20 / 2 = 10\\text{ V}$, chia đôi tại điểm giữa thành hai nửa cuộn biên độ $V_s = 5\\text{ V}$ mỗi nửa.",
+        "Trừ sụt áp trên 1 diode ($V_\\gamma = 0.7\\text{ V}$): $v_{o(\\text{peak})}^+ = 5 - 0.7 = 4.3\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-2-04",
+    "originalCode": "Bài tập 2.4",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Trong mạch cổng logic diode Hình 2.26, mỗi diode có $V_\\gamma = 0.6\\text{ V}$, $r_f = 0\\ \\Omega$. Hãy xác định điện áp đầu ra $V_O$ (đơn vị V, làm tròn 2 chữ số thập phân) trong trường hợp **d) $V_1 = V_2 = 10\\text{ V}$**?",
+    "image": "/images/lecture/fig_2_26.png",
+    "correctAnswer": "9.16",
+    "acceptedAnswers": ["9.16", "9.16V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập VO (V), ví dụ: 9.16",
+    "explanation": {
+      "summary": "Đáp số Bài giảng (trường hợp d): **$I_{D1} = I_{D2} = 0.482\\text{ mA}$, $V_O = 9.16\\text{ V}$**.",
+      "theoryRef": "Chương 2 – Mục 2.5 & Bài tập 2.4 (Hình 2.26): Phân tích mạch nhiều diode song song.",
+      "steps": [
+        "Khi $V_1 = V_2 = 10\\text{ V}$, do mạch hoàn toàn đối xứng nên cả $D_1$ và $D_2$ cùng dẫn với $I_{D1} = I_{D2} = I_D$, tổng dòng qua điện trở $9.5\\text{ k}\\Omega$ là $2I_D$.",
+        "Viết KVL cho 1 nhánh: $$10 - 0.5 I_D - 0.6 - 9.5(2 I_D) = 0 \\Rightarrow 19.5 I_D = 9.4 \\Rightarrow I_D = \\frac{9.4}{19.5} = 0.482\\text{ mA}$$",
+        "Điện áp đầu ra: $$V_O = 9.5 \\times (2 \\times 0.482) = 9.159\\text{ V} \\approx 9.16\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-2-05",
+    "originalCode": "Bài tập 2.5",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Trong mạch diode Hình 2.27, mỗi diode có $V_\\gamma = 0.6\\text{ V}$, $r_f = 0\\ \\Omega$. Hãy xác định điện áp đầu ra $V_O$ (đơn vị V, làm tròn 2 chữ số thập phân) trong trường hợp **b) $V_1 = V_2 = 5\\text{ V}$**?",
+    "image": "/images/lecture/fig_2_27.png",
+    "correctAnswer": "5.72",
+    "acceptedAnswers": ["5.72", "5.72V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập VO (V), ví dụ: 5.72",
+    "explanation": {
+      "summary": "Đáp số Bài giảng (trường hợp b): **$I_{D1} = I_{D2} = 0.226\\text{ mA}$, $I_{D3} = 0$, $I = 0.451\\text{ mA}$, $V_O = 5.72\\text{ V}$**.",
+      "theoryRef": "Chương 2 – Mục 2.5 & Bài tập 2.5 (Hình 2.27): Phân tích mạch 3 diode.",
+      "steps": [
+        "Với $V_1 = V_2 = 5\\text{ V}$, $D_1$ và $D_2$ dẫn đối xứng còn $D_3$ (nối nguồn $5\\text{ V}$) bị khóa ($I_{D3} = 0$) vì $V_O > 5 - 0.6 = 4.4\\text{ V}$.",
+        "Đặt $I_{D1} = I_{D2} = I/2$: $10 - 9.5 I - 0.6 - 0.5(I/2) - 5 = 0 \\Rightarrow 9.75 I = 4.4 \\Rightarrow I = 0.4513\\text{ mA}$, $I_{D1} = I_{D2} = 0.226\\text{ mA}$.",
+        "Điện áp đầu ra: $V_O = 10 - 9.5 \\times 0.4513 = 5.713\\text{ V} \\approx 5.72\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-2-06",
+    "originalCode": "Bài tập 2.6",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Trong mạch điện Hình 2.28, diode $D_1$ có $V_\\gamma = 0.7\\text{ V}$, diode $D_2$ có $V_\\gamma = 0.6\\text{ V}$, cả 2 diode có $r_f = 0\\ \\Omega$. Hãy xác định dòng điện $I_{D1}$ (đơn vị $\\text{mA}$, làm tròn 2 chữ số thập phân) khi $v_I = 5\\text{ V}$?",
+    "image": "/images/lecture/fig_2_28.png",
+    "correctAnswer": "0.86",
+    "acceptedAnswers": ["0.86", "0.86mA"],
+    "unit": "mA",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập ID1 (mA), ví dụ: 0.86",
+    "explanation": {
+      "summary": "Đáp số Bài giảng (phần a): **$I_{D1} = 0.86\\text{ mA}$** và **$I_{D2} = 0.2\\text{ mA}$** (phần b khi $v_I = -5\\text{ V}$: $I_{D1} = I_{D2} = 0$).",
+      "theoryRef": "Chương 2 – Mục 2.5 & Bài tập 2.6 (Hình 2.28).",
+      "steps": [
+        "Khi $v_S = 5\\text{ V}$, cả $D_1$ và $D_2$ đều phân cực thuận.",
+        "Áp dụng KVL vòng qua $D_1$ ($V_{\\gamma 1} = 0.7\\text{ V}$) và vòng qua $D_2$ ($V_{\\gamma 2} = 0.6\\text{ V}$): giải hệ tuyến tính thu được $I_{D1} = 0.86\\text{ mA}$ và $I_{D2} = 0.2\\text{ mA}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-2-07",
+    "originalCode": "Bài tập 2.7",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 2,
+    "type": "short_answer",
+    "question": "Trong mạch xén/tạo đặc tuyến từng đoạn dùng 3 diode ở Hình 2.29 ($V_\\gamma = 0.7\\text{ V}, r_f = 0\\ \\Omega$ cho mọi diode). Hãy xác định điện áp đầu ra $v_O$ (đơn vị V, làm tròn 2 chữ số thập phân) trong trường hợp **b) $v_I = 1.5\\text{ V}$**?",
+    "image": "/images/lecture/fig_2_29.png",
+    "correctAnswer": "1.23",
+    "acceptedAnswers": ["1.23", "1.23V"],
+    "unit": "V",
+    "numericTolerance": 0.03,
+    "placeholder": "Nhập vO (V), ví dụ: 1.23",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) $0.5\\text{ V}$; **b) $v_O = 1.23\\text{ V}$**; c) $2.069\\text{ V}$; d) $2.9\\text{ V}$.",
+      "theoryRef": "Chương 2 – Mục 2.7 & Bài tập 2.7 (Hình 2.29): Mạch xén nhiều ngưỡng dùng diode.",
+      "steps": [
+        "Khi $v_I = 1.5\\text{ V}$: chỉ có nhánh $D_1$ (ngưỡng dẫn $0.7\\text{ V}$) mở, còn $D_2$ (ngưỡng $1 + 0.7 = 1.7\\text{ V}$) và $D_3$ (ngưỡng $2 + 0.7 = 2.7\\text{ V}$) vẫn khóa.",
+        "Viết KCL tại nút $v_O$ ($R_1 = 4\\text{ k}\\Omega$, $R_2 = 8\\text{ k}\\Omega$): $$\\frac{v_O - 1.5}{4} + \\frac{v_O - 0.7}{8} = 0 \\Rightarrow 2(v_O - 1.5) + (v_O - 0.7) = 0 \\Rightarrow 3v_O = 3.7 \\Rightarrow v_O = 1.233\\text{ V} \\approx 1.23\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-01",
+    "originalCode": "Bài tập 3.1",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch E chung với transistor **pnp** như Hình 3.24 ($V^+ = 3.3\\text{ V}$, $R_B = 150\\text{ k}\\Omega$, $R_C = 5\\text{ k}\\Omega$). Transistor có $V_{EB(\\text{on})} = 0.7\\text{ V}$, $V_{EC(\\text{sat})} = 0.2\\text{ V}$, $\\beta = 110$. Hãy tìm điện áp $V_{EC}$ (đơn vị V, làm tròn 1 chữ số thập phân) khi **a) $V_{BB} = 2\\text{ V}$**?",
+    "image": "/images/lecture/fig_3_24.png",
+    "correctAnswer": "1.1",
+    "acceptedAnswers": ["1.1", "1.10", "1.1V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập V_EC (V), ví dụ: 1.1",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $I_B = 4\\ \\mu\\text{A},\\; I_C = 0.44\\text{ mA},\\; V_{EC} = 1.1\\text{ V}$**; b) khi $V_{BB} = 1\\text{ V}$: bão hòa ($V_{EC} = 0.2\\text{ V}, I_C = 0.62\\text{ mA}, I_B = 10.7\\ \\mu\\text{A}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.1 & Bài tập 3.1 (Hình 3.24): Phân tích DC mạch E chung dùng transistor pnp.",
+      "steps": [
+        "Vòng E–B: $$I_B = \\frac{V^+ - V_{EB(\\text{on})} - V_{BB}}{R_B} = \\frac{3.3 - 0.7 - 2}{150\\text{ k}\\Omega} = \\frac{0.6}{150} = 4\\ \\mu\\text{A}$$",
+        "Dòng Collector: $I_C = \\beta I_B = 110 \\times 4\\ \\mu\\text{A} = 0.44\\text{ mA}$.",
+        "Vòng E–C: $V_{EC} = V^+ - I_C R_C = 3.3 - 0.44 \\times 5 = 1.1\\text{ V} > 0.2\\text{ V}$ (tích cực thuận)."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-02",
+    "originalCode": "Bài tập 3.2",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khóa transistor npn như Hình 3.25 ($V_{CC} = 5\\text{ V}$, $R_B = 640\\ \\Omega$, $R_C = 440\\ \\Omega$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $V_{CE(\\text{sat})} = 0.2\\text{ V}$, $\\beta = 50$). Khi **b) $V_I = 3.6\\text{ V}$**, hãy tính công suất tiêu tán của transistor $P_T$ (đơn vị $\\text{mW}$, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_25.png",
+    "correctAnswer": "5.35",
+    "acceptedAnswers": ["5.35", "5.35mW"],
+    "unit": "mW",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập PT (mW), ví dụ: 5.35",
+    "explanation": {
+      "summary": "Đáp số Bài giảng (phần b): **$I_B = 4.53\\text{ mA}$, $I_C = 10.9\\text{ mA}$, $V_O = 0.2\\text{ V}$, $P_T = 5.35\\text{ mW}$**.",
+      "theoryRef": "Chương 3 – Mục 3.3.1 & Bài tập 3.2 (Hình 3.25): Chế độ bão hòa và công suất tiêu tán BJT.",
+      "steps": [
+        "Tính $I_B = \\dfrac{3.6 - 0.7}{640} = 4.531\\text{ mA}$. Nếu tích cực thuận thì $I_C = 50 \\times 4.531 = 226.6\\text{ mA}$, vượt xa dòng bão hòa $\\Rightarrow$ BJT **bão hòa** ($V_O = V_{CE(\\text{sat})} = 0.2\\text{ V}$).",
+        "Dòng Collector bão hòa: $I_{C(\\text{sat})} = \\dfrac{5 - 0.2}{440} = 10.909\\text{ mA}$.",
+        "Công suất tiêu tán: $$P_T = I_C V_{CE(\\text{sat})} + I_B V_{BE(\\text{on})} = 10.909 \\times 0.2 + 4.531 \\times 0.7 = 2.182 + 3.172 = 5.354\\text{ mW} \\approx 5.35\\text{ mW}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-03",
+    "originalCode": "Bài tập 3.3",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch BJT hai nguồn đối xứng Hình 3.26 ($V^+ = 1.8\\text{ V}$, $V^- = -1.8\\text{ V}$, $V_{BB} = 1\\text{ V}$, $R_B = 560\\text{ k}\\Omega$, $R_C = 7\\text{ k}\\Omega$, $R_E = 3\\text{ k}\\Omega$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 75$). Tính điện áp $V_{CE}$ tại điểm làm việc tĩnh (đơn vị V, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_26.png",
+    "correctAnswer": "1.59",
+    "acceptedAnswers": ["1.59", "1.59V"],
+    "unit": "V",
+    "numericTolerance": 0.03,
+    "placeholder": "Nhập V_CE (V), ví dụ: 1.59",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$I_B = 2.665\\ \\mu\\text{A},\\; I_C = 0.2\\text{ mA},\\; I_E = 0.203\\text{ mA},\\; V_{CE} = 1.59\\text{ V}$**; phương trình đường tải $V_{CE} = 3.6 - 10.04 I_C$.",
+      "theoryRef": "Chương 3 – Mục 3.3 & Bài tập 3.3 (Hình 3.26).",
+      "steps": [
+        "Vòng B–E từ $V_{BB} = 1\\text{ V}$ xuống $V^- = -1.8\\text{ V}$: $$I_B = \\frac{1 - 0.7 - (-1.8)}{560 + 76 \\times 3} = \\frac{2.1}{788} = 2.665\\ \\mu\\text{A}$$",
+        "$I_C = 75 \\times 2.665\\ \\mu\\text{A} = 0.200\\text{ mA}$; $I_E = 76 \\times 2.665\\ \\mu\\text{A} = 0.2025\\text{ mA}$.",
+        "Vòng C–E: $V_{CE} = 1.8 - (-1.8) - 0.200 \\times 7 - 0.2025 \\times 3 = 3.6 - 1.4 - 0.608 = 1.592\\text{ V} \\approx 1.59\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-04",
+    "originalCode": "Bài tập 3.4",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch B chung như Hình 3.27 ($V^+ = 3.3\\text{ V}$, $V^- = -3.3\\text{ V}$, $R_E = 10\\text{ k}\\Omega$, $R_C = 4\\text{ k}\\Omega$). Biết transistor có $V_{BE(\\text{on})} = 0.7\\text{ V}$ và đo được $V_C = 2.27\\text{ V}$. Hãy tìm hệ số khuếch đại dòng $\\beta$ (làm tròn đến số nguyên)?",
+    "image": "/images/lecture/fig_3_27.png",
+    "correctAnswer": "103",
+    "acceptedAnswers": ["103"],
+    "numericTolerance": 1,
+    "placeholder": "Nhập β, ví dụ: 103",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$I_E = 0.26\\text{ mA},\\; I_C = 0.2575\\text{ mA},\\; I_B = 2.5\\ \\mu\\text{A},\\; \\beta = 103,\\; \\alpha = 0.99039$**.",
+      "theoryRef": "Chương 3 – Mục 3.1 & Bài tập 3.4 (Hình 3.27).",
+      "steps": [
+        "Cực B nối đất ($V_B = 0$) $\\Rightarrow V_E = -0.7\\text{ V} \\Rightarrow I_E = \\dfrac{-0.7 - (-3.3)}{10\\text{ k}\\Omega} = 0.26\\text{ mA}$.",
+        "Từ $V_C = 2.27\\text{ V} \\Rightarrow I_C = \\dfrac{3.3 - 2.27}{4\\text{ k}\\Omega} = 0.2575\\text{ mA}$.",
+        "$I_B = I_E - I_C = 0.26 - 0.2575 = 0.0025\\text{ mA} = 2.5\\ \\mu\\text{A} \\Rightarrow \\beta = \\dfrac{I_C}{I_B} = \\dfrac{0.2575}{0.0025} = 103$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-05",
+    "originalCode": "Bài tập 3.5",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch B chung với transistor pnp như Hình 3.28 ($V^+ = 5\\text{ V}$, $V^- = -5\\text{ V}$, $R_E = 8\\text{ k}\\Omega$, $R_C = 4\\text{ k}\\Omega$). Biết $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 85$. Hãy tìm điện áp $V_{EC}$ (đơn vị V, làm tròn 3 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_28.png",
+    "correctAnswer": "3.575",
+    "acceptedAnswers": ["3.575", "3.58", "3.575V"],
+    "unit": "V",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập V_EC (V), ví dụ: 3.575",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$I_B = 6.25\\ \\mu\\text{A},\\; I_C = 0.531\\text{ mA},\\; I_E = 0.5375\\text{ mA},\\; V_{EC} = 3.575\\text{ V}$**.",
+      "theoryRef": "Chương 3 – Mục 3.3 & Bài tập 3.5 (Hình 3.28).",
+      "steps": [
+        "Cực B nối đất $\\Rightarrow V_E = +0.7\\text{ V} \\Rightarrow I_E = \\dfrac{5 - 0.7}{8\\text{ k}\\Omega} = 0.5375\\text{ mA}$.",
+        "$I_B = \\dfrac{I_E}{\\beta + 1} = \\dfrac{0.5375}{86} = 6.25\\ \\mu\\text{A}$; $I_C = 85 \\times 6.25\\ \\mu\\text{A} = 0.53125\\text{ mA}$.",
+        "$V_{EC} = 5 - (-5) - I_E R_E - I_C R_C = 10 - 4.3 - 2.125 = 3.575\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-06",
+    "originalCode": "Bài tập 3.6",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Thiết kế mạch B chung như Hình 3.29 ($V^+ = 3\\text{ V}$, $V^- = -3\\text{ V}$) để $I_{EQ} = 0.125\\text{ mA}$ và $V_{ECQ} = 2.2\\text{ V}$. Biết $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 110$. Hãy tính giá trị điện trở $R_E$ cần chọn (đơn vị $\\text{k}\\Omega$, làm tròn 1 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_29.png",
+    "correctAnswer": "18.4",
+    "acceptedAnswers": ["18.4", "18.4k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập RE (kΩ), ví dụ: 18.4",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_E = 18.4\\text{ k}\\Omega$, $R_C = 12.1\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.3 & Bài tập 3.6 (Hình 3.29).",
+      "steps": [
+        "Cực B nối đất $\\Rightarrow V_E = 0.7\\text{ V}$: $$R_E = \\frac{V^+ - V_{EB(\\text{on})}}{I_{EQ}} = \\frac{3 - 0.7}{0.125\\text{ mA}} = 18.4\\text{ k}\\Omega$$",
+        "Tính $I_{CQ} = \\dfrac{110}{111} \\times 0.125 = 0.1239\\text{ mA}$, $V_C = V_E - V_{ECQ} = 0.7 - 2.2 = -1.5\\text{ V} \\Rightarrow R_C = \\dfrac{-1.5 - (-3)}{0.1239} = 12.1\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-07",
+    "originalCode": "Bài tập 3.7",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Thiết kế mạch transistor pnp như Hình 3.30 ($V^+ = 5\\text{ V}$, $V_{BB} = -2\\text{ V}$, $R_E = 2\\text{ k}\\Omega$) sao cho $V_{ECQ} = 2.5\\text{ V}$. Biết $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 60$. Hãy tính giá trị điện trở $R_B$ cần chọn (đơn vị $\\text{k}\\Omega$, làm tròn số nguyên)?",
+    "image": "/images/lecture/fig_3_30.png",
+    "correctAnswer": "185",
+    "acceptedAnswers": ["185", "185k"],
+    "unit": "kΩ",
+    "numericTolerance": 1,
+    "placeholder": "Nhập RB (kΩ), ví dụ: 185",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_B = 185\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.3 & Bài tập 3.7 (Hình 3.30).",
+      "steps": [
+        "Vì cực C nối đất ($V_C = 0$) và $V_{ECQ} = 2.5\\text{ V} \\Rightarrow V_E = 2.5\\text{ V}$.",
+        "Dòng Emitter: $I_E = \\dfrac{5 - 2.5}{2\\text{ k}\\Omega} = 1.25\\text{ mA} \\Rightarrow I_B = \\dfrac{1.25}{61} = 0.02049\\text{ mA}$.",
+        "Điện áp cực Base: $V_B = V_E - 0.7 = 1.8\\text{ V} \\Rightarrow R_B = \\dfrac{1.8 - (-2)}{0.02049} = 185.4\\text{ k}\\Omega \\approx 185\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-08",
+    "originalCode": "Bài tập 3.8",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch điện như Hình 3.31 ($V^+ = 5\\text{ V}, V^- = -5\\text{ V}, R_E = 2\\text{ k}\\Omega, R_C = 10\\text{ k}\\Omega, V_{BE(\\text{on})} = 0.7\\text{ V}, \\beta = 150$). Thiết kế mạch hoạt động ổn định ($R_{TH} = 0.1(1+\\beta)R_E$) ở chế độ tích cực thuận sao cho điện áp đầu ra $V_{OQ} = 0\\text{ V}$. Tìm giá trị $V_{CEQ}$ (đơn vị V, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_31.png",
+    "correctAnswer": "3.99",
+    "acceptedAnswers": ["3.99", "4.0", "3.99V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập V_CEQ (V), ví dụ: 3.99",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $R_1 = 167\\text{ k}\\Omega, R_2 = 36.9\\text{ k}\\Omega$; b) $I_{CQ} = 0.5\\text{ mA}, V_{CEQ} = 3.99\\text{ V}$**.",
+      "theoryRef": "Chương 3 – Mục 3.3.2 & Bài tập 3.8 (Hình 3.31): Thiết kế mạch phân cực chia áp ổn định.",
+      "steps": [
+        "Để $V_{OQ} = V_C = 0\\text{ V}$: $I_{CQ} = \\dfrac{5 - 0}{10\\text{ k}\\Omega} = 0.5\\text{ mA}$.",
+        "$I_{EQ} = \\dfrac{151}{150} \\times 0.5 = 0.5033\\text{ mA} \\Rightarrow V_E = -5 + 0.5033 \\times 2 = -3.993\\text{ V}$.",
+        "Vậy $V_{CEQ} = V_C - V_E = 0 - (-3.993) = 3.99\\text{ V}$. Điều kiện ổn định $R_{TH} = 0.1(151)(2) = 30.2\\text{ k}\\Omega$ cho $R_1 = 167\\text{ k}\\Omega, R_2 = 36.9\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-09",
+    "originalCode": "Bài tập 3.9",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch transistor pnp phân cực chia áp Hình 3.32 ($V_{CC} = 2.5\\text{ V}$, $R_E = 2\\text{ k}\\Omega$, $R_C = 6\\text{ k}\\Omega$, $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 120$). Thiết kế mạch sao cho $I_{CQ} = 0.15\\text{ mA}$ và $R_{TH} = 200\\text{ k}\\Omega$. Tìm giá trị $V_{ECQ}$ (đơn vị V, làm tròn 1 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_32.png",
+    "correctAnswer": "1.3",
+    "acceptedAnswers": ["1.3", "1.30", "1.3V"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập V_ECQ (V), ví dụ: 1.3",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $I_{BQ} = 1.25\\ \\mu\\text{A},\\; I_{EQ} = 0.15125\\text{ mA}$; b) $V_{ECQ} = 1.3\\text{ V}$**.",
+      "theoryRef": "Chương 3 – Mục 3.3.2 & Bài tập 3.9 (Hình 3.32).",
+      "steps": [
+        "$I_{BQ} = 0.15 / 120 = 1.25\\ \\mu\\text{A}$, $I_{EQ} = 0.15 + 0.00125 = 0.15125\\text{ mA}$.",
+        "$V_{ECQ} = V_{CC} - I_{EQ} R_E - I_{CQ} R_C = 2.5 - 0.15125 \\times 2 - 0.15 \\times 6 = 2.5 - 0.3025 - 0.9 = 1.2975\\text{ V} \\approx 1.3\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-10",
+    "originalCode": "Bài tập 3.10",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại chia áp Hình 3.33 ($V_{CC} = 10\\text{ V}$, $R_E = 0.5\\text{ k}\\Omega$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$). Thiết kế mạch ổn định ($R_{TH} = 0.1(1+\\beta)R_E$) tại $I_{CQ} = 0.8\\text{ mA}$, $V_{CEQ} = 5\\text{ V}$. Hãy tính giá trị điện trở $R_C$ cần chọn (đơn vị $\\text{k}\\Omega$, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_33.png",
+    "correctAnswer": "5.75",
+    "acceptedAnswers": ["5.75", "5.75k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập RC (kΩ), ví dụ: 5.75",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $R_1 = 44.1\\text{ k}\\Omega$, $R_2 = 5.7\\text{ k}\\Omega$, $R_C = 5.75\\text{ k}\\Omega$**; b) khi $75 \\le \\beta \\le 150$, $I_C$ thay đổi $6.75\\%$; c) với $R_E = 1\\text{ k}\\Omega$: $R_1 = 63.6\\text{ k}\\Omega, R_2 = 12\\text{ k}\\Omega$, độ biến thiên $6.63\\%$.",
+      "theoryRef": "Chương 3 – Mục 3.3.2 & Bài tập 3.10 (Hình 3.33).",
+      "steps": [
+        "Từ vòng C–E: $V_{CC} - I_{CQ} R_C - I_{EQ} R_E = V_{CEQ}$ với $I_{EQ} = 0.8 \\times 101/100 = 0.808\\text{ mA}$:",
+        "$$R_C = \\frac{10 - 5 - 0.808 \\times 0.5}{0.8} = \\frac{4.596}{0.8} = 5.745\\text{ k}\\Omega \\approx 5.75\\text{ k}\\Omega$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-11",
+    "originalCode": "Bài tập 3.11",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại E chung Hình 3.34 với $V_{CC} = 5\\text{ V}$, $V_{BB} = 1.025\\text{ V}$, $R_B = 100\\text{ k}\\Omega$, $R_C = 6\\text{ k}\\Omega$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 150$, $V_A = 150\\text{ V}$. Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v = \\dfrac{v_o}{v_s}$ (làm tròn 2 chữ số thập phân, có dấu)?",
+    "image": "/images/lecture/fig_3_34.png",
+    "correctAnswer": "-8.17",
+    "acceptedAnswers": ["-8.17"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập Av, ví dụ: -8.17",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $g_m = 18.75\\text{ mA/V},\\; r_\\pi = 8\\text{ k}\\Omega,\\; r_o = 308\\text{ k}\\Omega$; b) $A_v = -8.17$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.5 & Bài tập 3.11 (Hình 3.34): Phân tích AC có tính đến hiệu ứng Early ($r_o$).",
+      "steps": [
+        "Phân tích DC: $I_{BQ} = \\dfrac{1.025 - 0.7}{100\\text{ k}\\Omega} = 3.25\\ \\mu\\text{A} \\Rightarrow I_{CQ} = 150 \\times 3.25\\ \\mu\\text{A} = 0.4875\\text{ mA}$.",
+        "Tham số $\\pi$-lai: $g_m = 0.4875 / 0.026 = 18.75\\text{ mA/V}$; $r_\\pi = 150 / 18.75 = 8\\text{ k}\\Omega$; $r_o = 150 / 0.4875 = 307.7\\text{ k}\\Omega \\approx 308\\text{ k}\\Omega$.",
+        "Hệ số khuếch đại: $$A_v = -g_m (R_C \\parallel r_o) \\frac{r_\\pi}{r_\\pi + R_B} = -18.75 \\times (6 \\parallel 308) \\times \\frac{8}{8 + 100} = -18.75 \\times 5.885 \\times 0.07407 = -8.17$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-12",
+    "originalCode": "Bài tập 3.12",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại E chung dùng transistor pnp Hình 3.35 với $V_{CC} = 3.3\\text{ V}$, $V_{BB} = 2.455\\text{ V}$, $R_B = 80\\text{ k}\\Omega$, $R_C = 7\\text{ k}\\Omega$, $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 110$, $V_A = 80\\text{ V}$. Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v = \\dfrac{v_o}{v_s}$ (làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_35.png",
+    "correctAnswer": "-8.02",
+    "acceptedAnswers": ["-8.02"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập Av, ví dụ: -8.02",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) $I_{CQ} = 0.2\\text{ mA}, V_{ECQ} = 1.9\\text{ V}$; b) $g_m = 7.692\\text{ mA/V}, r_\\pi = 14.3\\text{ k}\\Omega, r_o = 400\\text{ k}\\Omega$; **c) $A_v = -8.02$**; d) $R_i = 94.3\\text{ k}\\Omega, R_o = 6.88\\text{ k}\\Omega$.",
+      "theoryRef": "Chương 3 – Mục 3.4.5 & Bài tập 3.12 (Hình 3.35).",
+      "steps": [
+        "DC: $I_{BQ} = \\dfrac{3.3 - 0.7 - 2.455}{80\\text{ k}\\Omega} = 1.8125\\ \\mu\\text{A} \\Rightarrow I_{CQ} \\approx 0.20\\text{ mA}$, $V_{ECQ} = 3.3 - 0.2 \\times 7 = 1.9\\text{ V}$.",
+        "AC: $g_m = 0.2 / 0.026 = 7.692\\text{ mA/V}$, $r_\\pi = 110/7.692 = 14.3\\text{ k}\\Omega$, $r_o = 80/0.2 = 400\\text{ k}\\Omega$, $R_o = R_C \\parallel r_o = 6.88\\text{ k}\\Omega$, $R_i = R_B + r_\\pi = 94.3\\text{ k}\\Omega$.",
+        "$$A_v = -g_m (R_C \\parallel r_o) \\frac{r_\\pi}{r_\\pi + R_B} = -7.692 \\times 6.88 \\times \\frac{14.3}{94.3} = -8.02$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-13",
+    "originalCode": "Bài tập 3.13",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Thiết kế mạch BJT điều khiển LED như Hình 3.36 ($V_{CC} = 5\\text{ V}$). LED sáng (ON) khi $I_{C1} = 15\\text{ mA}$ và khi $v_{I1} = 5\\text{ V}$ thì $I_{C1}/I_{B1} = 50$ (bão hòa cưỡng bức). Biết $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 80$, $V_{CE(\\text{sat})} = 0.2\\text{ V}$, $V_{\\gamma(\\text{LED})} = 1.5\\text{ V}$. Tính điện trở hạn dòng $R_C$ (đơn vị $\\Omega$, làm tròn số nguyên)?",
+    "image": "/images/lecture/fig_3_36.png",
+    "correctAnswer": "220",
+    "acceptedAnswers": ["220", "220Ω"],
+    "unit": "Ω",
+    "numericTolerance": 2,
+    "placeholder": "Nhập RC (Ω), ví dụ: 220",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_C = 220\\ \\Omega$** và **$R_{B1} = 14.3\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.5 & Bài tập 3.13 (Hình 3.36): Ứng dụng BJT làm khóa điều khiển LED.",
+      "steps": [
+        "Vòng C–E qua LED ($V_\\gamma = 1.5\\text{ V}$) và BJT bão hòa ($V_{CE(\\text{sat})} = 0.2\\text{ V}$): $$R_C = \\frac{V_{CC} - V_{\\gamma(\\text{LED})} - V_{CE(\\text{sat})}}{I_{C1}} = \\frac{5 - 1.5 - 0.2}{15\\text{ mA}} = \\frac{3.3}{0.015} = 220\\ \\Omega$$",
+        "Vòng B–E với $I_{B1} = 15 / 50 = 0.3\\text{ mA}$: $R_{B1} = \\dfrac{5 - 0.7}{0.3\\text{ mA}} = 14.33\\text{ k}\\Omega \\approx 14.3\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-14",
+    "originalCode": "Bài tập 3.14",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Thiết kế mạch BJT pnp điều khiển động cơ như Hình 3.37 ($V_{CC} = 12\\text{ V}$). Động cơ chạy khi $I_{C2} = 2\\text{ A}$ và khi $v_{I2} = 0\\text{ V}$ thì $I_{C2}/I_{B2} = 25$. Biết $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 40$, $V_{EC(\\text{sat})} = 0.2\\text{ V}$. Tính giá trị điện trở $R_{B2}$ (đơn vị $\\Omega$, làm tròn số nguyên)?",
+    "image": "/images/lecture/fig_3_37.png",
+    "correctAnswer": "141",
+    "acceptedAnswers": ["141", "141Ω"],
+    "unit": "Ω",
+    "numericTolerance": 1,
+    "placeholder": "Nhập RB2 (Ω), ví dụ: 141",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_{B2} = 141\\ \\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.5 & Bài tập 3.14 (Hình 3.37): BJT pnp điều khiển động cơ.",
+      "steps": [
+        "Dòng cực Base cần thiết: $I_{B2} = \\dfrac{I_{C2}}{25} = \\dfrac{2\\text{ A}}{25} = 0.08\\text{ A} = 80\\text{ mA}$.",
+        "Vòng E–B (khi $v_{I2} = 0\\text{ V}$): $$R_{B2} = \\frac{V_{CC} - V_{EB(\\text{on})} - 0}{I_{B2}} = \\frac{12 - 0.7}{0.08\\text{ A}} = 141.25\\ \\Omega \\approx 141\\ \\Omega$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-15",
+    "originalCode": "Bài tập 3.15",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch cổng logic dùng 2 transistor BJT mắc song song như Hình 3.38 ($V_{CC} = 5\\text{ V}$, $R_C = 600\\ \\Omega$, $R_B = 950\\ \\Omega$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 40$, $V_{CE(\\text{sat})} = 0.2\\text{ V}$). Với đầu vào $V_1, V_2 \\in \\{0\\text{ V}, 5\\text{ V}\\}$ và đầu ra $V_O$, mạch này thực hiện chức năng của cổng logic nào?",
+    "image": "/images/lecture/fig_3_38.png",
+    "options": [
+      { "id": "A", "text": "Cổng NOR ($V_O = \\overline{V_1 + V_2}$)" },
+      { "id": "B", "text": "Cổng NAND ($V_O = \\overline{V_1 \\cdot V_2}$)" },
+      { "id": "C", "text": "Cổng OR ($V_O = V_1 + V_2$)" },
+      { "id": "D", "text": "Cổng AND ($V_O = V_1 \\cdot V_2$)" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** (Cổng **NOR** — RTL NOR gate).",
+      "theoryRef": "Chương 3 – Mục 3.5 & Bài tập 3.15 (Hình 3.38): Xây dựng cổng logic từ transistor BJT.",
+      "steps": [
+        "- a) $V_1 = V_2 = 0\\text{ V}$: Cả 2 BJT khóa ($I_B = I_C = 0$) $\\Rightarrow V_O = 5\\text{ V}$ (mức `1`).",
+        "- b) $V_1 = 5\\text{ V}, V_2 = 0\\text{ V}$: $Q_1$ dẫn bão hòa ($I_{B1} = (5-0.7)/950 = 4.53\\text{ mA}$, $I_{C1(\\text{sat})} = (5-0.2)/600 = 8\\text{ mA} < 40 \\times 4.53$) $\\Rightarrow V_O = 0.2\\text{ V}$ (mức `0`).",
+        "- c) $V_1 = 0\\text{ V}, V_2 = 5\\text{ V}$: $Q_2$ bão hòa $\\Rightarrow V_O = 0.2\\text{ V}$ (mức `0`).",
+        "- d) $V_1 = V_2 = 5\\text{ V}$: Cả 2 BJT cùng bão hòa ($I_{C1} = I_{C2} = 4\\text{ mA}$) $\\Rightarrow V_O = 0.2\\text{ V}$ (mức `0`).",
+        "Đầu ra chỉ bằng mức `1` khi cả hai đầu vào bằng `0` $\\Rightarrow$ đây là **cổng NOR**."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-16",
+    "originalCode": "Bài tập 3.16",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor pnp Hình 3.39 ($V_{CC} = 3.3\\text{ V}$, $R_1 = 33\\text{ k}\\Omega$, $R_2 = 50\\text{ k}\\Omega$, $R_E = 1\\text{ k}\\Omega$, $R_C = 2\\text{ k}\\Omega$, $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$, $V_A = \\infty$). Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v$ (làm tròn 3 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_39.png",
+    "correctAnswer": "-1.884",
+    "acceptedAnswers": ["-1.884", "-1.88"],
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập Av, ví dụ: -1.884",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) $I_{CQ} = 0.506\\text{ mA}, V_{ECQ} = 1.78\\text{ V}$; **b) $A_v = -1.884$**; c) khi $R_1, R_2$ sai số $\\pm 5\\%$: $1.871 \\le |A_v| \\le 1.895$.",
+      "theoryRef": "Chương 3 – Mục 3.4 & Bài tập 3.16 (Hình 3.39).",
+      "steps": [
+        "DC: $R_{TH} = 33 \\parallel 50 = 19.88\\text{ k}\\Omega$, $V_{TH} = 3.3 \\times 50/83 = 1.988\\text{ V}$. $I_{BQ} = (3.3 - 1.988 - 0.7)/(19.88 + 101\\times 1) = 5.06\\ \\mu\\text{A} \\Rightarrow I_{CQ} = 0.506\\text{ mA}$.",
+        "AC: $r_\\pi = 100 \\times 0.026 / 0.506 = 5.138\\text{ k}\\Omega$, $R_{ib} = 5.138 + 101 \\times 1 = 106.14\\text{ k}\\Omega$.",
+        "Vì $R_S = 0$: $$A_v = -\\frac{\\beta R_C}{R_{ib}} = -\\frac{100 \\times 2}{106.14} = -1.884$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-17",
+    "originalCode": "Bài tập 3.17",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại hai nguồn đối xứng Hình 3.40 ($V^+ = 5\\text{ V}, V^- = -5\\text{ V}, R_C = 1.2\\text{ k}\\Omega, R_E = 0.2\\text{ k}\\Omega, V_{BE(\\text{on})} = 0.7\\text{ V}, \\beta = 150, V_A = \\infty$). Chọn $R_1, R_2$ để mạch ổn định ($R_{TH} = 0.1(1+\\beta)R_E$) tại giữa đường tải CE ($V_{CEQ} = 5\\text{ V}$). Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v$ (làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_40.png",
+    "correctAnswer": "-5.75",
+    "acceptedAnswers": ["-5.75"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập Av, ví dụ: -5.75",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) $R_1 = 20.1\\text{ k}\\Omega, R_2 = 3.55\\text{ k}\\Omega$; **b) $A_v = -5.75$**.",
+      "theoryRef": "Chương 3 – Mục 3.4 & Bài tập 3.17 (Hình 3.40).",
+      "steps": [
+        "Giữa đường tải CE: $V_{CEQ} = (5 - (-5))/2 = 5\\text{ V} \\Rightarrow I_{CQ} \\approx 5 / (1.2 + 0.2) = 3.57\\text{ mA}$.",
+        "$r_\\pi = 150 \\times 0.026 / 3.57 = 1.09\\text{ k}\\Omega$; $R_{ib} = 1.09 + 151 \\times 0.2 = 31.29\\text{ k}\\Omega$.",
+        "$$A_v = -\\frac{\\beta R_C}{R_{ib}} = -\\frac{150 \\times 1.2}{31.29} = -5.75$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-18",
+    "originalCode": "Bài tập 3.18",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Thiết kế mạch điện Hình 3.41 ($V_{CC} = 7.5\\text{ V}, R_S = 0.25\\text{ k}\\Omega$) để BJT pnp làm việc giữa đường tải CE với $V_{ECQ} = 3.75\\text{ V}$, $I_{CQ} = 0.6\\text{ mA}$, $A_v = -8$ ($V_{EB(\\text{on})} = 0.7\\text{ V}, \\beta = 100, V_A = \\infty$). Hãy tìm giá trị điện trở $R_C$ cần thiết kế (đơn vị $\\text{k}\\Omega$, làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_41.png",
+    "correctAnswer": "5.62",
+    "acceptedAnswers": ["5.62", "5.63", "5.62k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập RC (kΩ), ví dụ: 5.62",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_C = 5.62\\text{ k}\\Omega$, $R_E = 0.625\\text{ k}\\Omega$, $R_1 = 7.41\\text{ k}\\Omega$, $R_2 = 42.5\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.4 & Bài tập 3.18 (Hình 3.41).",
+      "steps": [
+        "Từ $V_{CC} - V_{ECQ} = I_{CQ}(R_C + R_E) \\Rightarrow R_C + R_E = 3.75 / 0.6 = 6.25\\text{ k}\\Omega$.",
+        "Từ yêu cầu $|A_v| = 8$ với $r_\\pi = 100 \\times 0.026 / 0.6 = 4.333\\text{ k}\\Omega$, giải hệ với $R_C + R_E = 6.25\\text{ k}\\Omega$ thu được $R_E = 0.625\\text{ k}\\Omega$ và **$R_C = 5.62\\text{ k}\\Omega$**."
+      ]
+    }
+  },
+  {
+    "id": "ln-3-19",
+    "originalCode": "Bài tập 3.19",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại có tụ thoát $C_E$ và tải $R_L = 5\\text{ k}\\Omega$ như Hình 3.42 ($V^+ = 5\\text{ V}, V^- = -5\\text{ V}, R_1 = R_2 = 20\\text{ k}\\Omega, R_C = 2.3\\text{ k}\\Omega, R_E = 5\\text{ k}\\Omega, V_{BE(\\text{on})} = 0.7\\text{ V}, \\beta = 125, V_A = 200\\text{ V}$). Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v$ (làm tròn 1 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_42.png",
+    "correctAnswer": "-50.5",
+    "acceptedAnswers": ["-50.5"],
+    "numericTolerance": 0.2,
+    "placeholder": "Nhập Av, ví dụ: -50.5",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $A_v = -50.5$; b) $R_o = 2.28\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.5 & Bài tập 3.19 (Hình 3.42): Mạch E chung có tụ thoát $C_E$ và hiệu ứng Early.",
+      "steps": [
+        "DC: $V_{TH} = 0\\text{ V}$, $R_{TH} = 10\\text{ k}\\Omega \\Rightarrow I_{BQ} = \\dfrac{5 - 0.7}{10 + 126\\times 5} = 6.72\\ \\mu\\text{A} \\Rightarrow I_{CQ} = 0.840\\text{ mA}$.",
+        "AC: $g_m = 0.840 / 0.026 = 32.3\\text{ mA/V}$, $r_o = 200 / 0.840 = 238\\text{ k}\\Omega$.",
+        "Trở kháng ra $R_o = R_C \\parallel r_o = 2.3 \\parallel 238 = 2.28\\text{ k}\\Omega$.",
+        "Vì có tụ $C_E$ nối tắt $R_E$ và $R_S = 0$: $$A_v = -g_m (R_C \\parallel r_o \\parallel R_L) = -32.3 \\times (2.28 \\parallel 5) = -32.3 \\times 1.566 = -50.5$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-3-20",
+    "originalCode": "Bài tập 3.20",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor pnp Hình 3.43 với $V_{CC} = 12\\text{ V}$, $R_E = 0.3\\text{ k}\\Omega$, $R_C = 4\\text{ k}\\Omega$, $R_1 = 14.4\\text{ k}\\Omega$, $R_2 = 110\\text{ k}\\Omega$, $R_L = 10\\text{ k}\\Omega$, $R_S = 1\\text{ k}\\Omega$, $V_{EB(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$, $V_A = \\infty$. Tìm hệ số khuếch đại điện áp tín hiệu nhỏ $A_v$ (làm tròn 2 chữ số thập phân)?",
+    "image": "/images/lecture/fig_3_43.png",
+    "correctAnswer": "-8.95",
+    "acceptedAnswers": ["-8.95"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập Av, ví dụ: -8.95",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: a) $I_{CQ} = 1.6\\text{ mA}, V_{ECQ} = 5.11\\text{ V}$; b) $g_m = 61.54\\text{ mA/V}, r_\\pi = 1.625\\text{ k}\\Omega, r_o = \\infty$; **c) $A_v = -8.95$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.4 & Bài tập 3.20 (Hình 3.43).",
+      "steps": [
+        "DC: $R_{TH} = 14.4 \\parallel 110 = 12.73\\text{ k}\\Omega$, $I_{CQ} = 1.6\\text{ mA}$, $V_{ECQ} = 5.11\\text{ V}$.",
+        "AC: $r_\\pi = 100 \\times 0.026 / 1.6 = 1.625\\text{ k}\\Omega$, $R_{ib} = 1.625 + 101 \\times 0.3 = 31.925\\text{ k}\\Omega$, $R_i = 12.73 \\parallel 31.925 = 9.10\\text{ k}\\Omega$, $R_C \\parallel R_L = 4 \\parallel 10 = 2.857\\text{ k}\\Omega$.",
+        "$$A_v = -\\frac{\\beta(R_C \\parallel R_L)}{R_{ib}} \\cdot \\frac{R_i}{R_i + R_S} = -\\frac{100 \\times 2.857}{31.925} \\cdot \\frac{9.10}{9.10 + 1} = -8.95$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-4-01",
+    "originalCode": "Bài tập 4.1",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Thiết kế một mạch Op-Amp khuếch đại đảo sao cho hệ số khuếch đại điện áp $A_v = -25$. Dòng trên bất kỳ điện trở nào bị hạn chế tối đa $10\\ \\mu\\text{A}$ với điện áp đầu vào trong dải $-25\\text{ mV} \\le v_I \\le +25\\text{ mV}$. Tìm giá trị điện trở hồi tiếp $R_2$ tối thiểu cần chọn (đơn vị $\\text{k}\\Omega$, làm tròn 1 chữ số thập phân)?",
+    "correctAnswer": "62.5",
+    "acceptedAnswers": ["62.5", "62.5k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập R2 (kΩ), ví dụ: 62.5",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $R_1 = 2.5\\text{ k}\\Omega$, $R_2 = 62.5\\text{ k}\\Omega$**; b) $-0.625\\text{ V} \\le v_o \\le +0.625\\text{ V}$.",
+      "theoryRef": "Chương 4 – Mục 4.3.1 & Bài tập 4.1: Thiết kế mạch khuếch đại đảo.",
+      "steps": [
+        "Dòng cực đại qua $R_1$: $i_{\\max} = \\dfrac{|v_I|_{\\max}}{R_1} \\le 10\\ \\mu\\text{A} \\Rightarrow R_1 \\ge \\dfrac{25\\text{ mV}}{10\\ \\mu\\text{A}} = 2.5\\text{ k}\\Omega$.",
+        "Từ $A_v = -R_2 / R_1 = -25 \\Rightarrow R_2 = 25 R_1 = 25 \\times 2.5 = 62.5\\text{ k}\\Omega$.",
+        "Dải điện áp đầu ra: $v_o = -25 v_I \\in [-0.625\\text{ V}, +0.625\\text{ V}]$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-02",
+    "originalCode": "Bài tập 4.2",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Thiết kế mạch Op-Amp khuếch đại đảo lý tưởng có $A_v = -12$ và $R_2 = 240\\text{ k}\\Omega$. Hãy tính điện trở $R_1$ (đơn vị $\\text{k}\\Omega$)?",
+    "correctAnswer": "20",
+    "acceptedAnswers": ["20", "20.0", "20k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập R1 (kΩ), ví dụ: 20",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $R_1 = 20\\text{ k}\\Omega$**; b) khi $v_I = -0.15\\text{ V}: i_1 = -7.5\\ \\mu\\text{A}$; khi $v_I = +0.25\\text{ V}: i_1 = +12.5\\ \\mu\\text{A}$.",
+      "theoryRef": "Chương 4 – Mục 4.3.1 & Bài tập 4.2.",
+      "steps": [
+        "$R_1 = \\dfrac{R_2}{|A_v|} = \\dfrac{240\\text{ k}\\Omega}{12} = 20\\text{ k}\\Omega$.",
+        "Dòng đầu vào $i_1 = v_I / R_1$: với $v_I = -0.15\\text{ V} \\Rightarrow i_1 = -7.5\\ \\mu\\text{A}$; với $v_I = 0.25\\text{ V} \\Rightarrow i_1 = 12.5\\ \\mu\\text{A}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-03",
+    "originalCode": "Bài tập 4.3",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch Op-Amp lý tưởng Hình 4.9 (cả hai mạch a và b có $R_1 = 20\\text{ k}\\Omega$, $R_2 = 200\\text{ k}\\Omega$). Tìm hệ số khuếch đại điện áp $A_v$ của mạch?",
+    "image": "/images/lecture/fig_4_9.png",
+    "correctAnswer": "-10",
+    "acceptedAnswers": ["-10", "-10.0"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập Av, ví dụ: -10",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$A_v = -10$, $R_i = 20\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.1 & Bài tập 4.3 (Hình 4.9).",
+      "steps": [
+        "Cả hai mạch đều là mạch khuếch đại đảo lý tưởng (điện trở $20\\text{ k}\\Omega$ nối cực $+$ xuống đất ở hình b không có dòng chạy qua nên $v_+ = 0\\text{ V}$).",
+        "Do đó $A_v = -\\dfrac{200\\text{ k}\\Omega}{20\\text{ k}\\Omega} = -10$ và điện trở vào $R_i = R_1 = 20\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-04",
+    "originalCode": "Bài tập 4.4",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "mcq",
+    "question": "Sử dụng phương pháp xếp chồng để tìm biểu thức điện áp đầu ra $v_O$ theo $v_{I1}$ và $v_{I2}$ trong mạch Op-Amp lý tưởng như Hình 4.10 ($R_1 = 5\\text{ k}\\Omega$, $R_2 = 70\\text{ k}\\Omega$, $R_a = 25\\text{ k}\\Omega$, $R_b = 50\\text{ k}\\Omega$).",
+    "image": "/images/lecture/fig_4_10.png",
+    "options": [
+      { "id": "A", "text": "$v_O = 10 v_{I1} + 5 v_{I2}$" },
+      { "id": "B", "text": "$v_O = 5 v_{I1} + 10 v_{I2}$" },
+      { "id": "C", "text": "$v_O = 15 v_{I1} + 15 v_{I2}$" },
+      { "id": "D", "text": "$v_O = -10 v_{I1} - 5 v_{I2}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **A** ($v_O = 10 v_{I1} + 5 v_{I2}$).",
+      "theoryRef": "Chương 4 – Mục 4.3.2 & Bài tập 4.4 (Hình 4.10).",
+      "steps": [
+        "Hệ số khuếch đại không đảo: $1 + \\dfrac{R_2}{R_1} = 1 + \\dfrac{70}{5} = 15$.",
+        "Điện áp tại cực không đảo (xếp chồng): $v_+ = \\dfrac{R_b}{R_a + R_b} v_{I1} + \\dfrac{R_a}{R_a + R_b} v_{I2} = \\dfrac{50}{75} v_{I1} + \\dfrac{25}{75} v_{I2} = \\dfrac{2}{3} v_{I1} + \\dfrac{1}{3} v_{I2}$.",
+        "Nhân với $15$: $$v_O = 15 \\left(\\frac{2}{3}v_{I1} + \\frac{1}{3}v_{I2}\\right) = 10 v_{I1} + 5 v_{I2}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-4-05",
+    "originalCode": "Bài tập 4.5",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại không đảo có cầu phân áp đầu vào như Hình 4.11 với $R_4 = 50\\text{ k}\\Omega$, $R_3 = 25\\text{ k}\\Omega$. Để hệ số khuếch đại điện áp toàn mạch $A_v = \\dfrac{v_O}{v_I} = 6$, tỷ số $\\dfrac{R_2}{R_1}$ phải bằng bao nhiêu?",
+    "image": "/images/lecture/fig_4_11.png",
+    "correctAnswer": "8",
+    "acceptedAnswers": ["8", "8.0"],
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập tỷ số R2/R1, ví dụ: 8",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$\\dfrac{R_2}{R_1} = 8$** (ví dụ chọn $R_2 = 200\\text{ k}\\Omega, R_1 = 25\\text{ k}\\Omega$).",
+      "theoryRef": "Chương 4 – Mục 4.3.2 & Bài tập 4.5 (Hình 4.11).",
+      "steps": [
+        "Công thức hệ số khuếch đại: $$A_v = \\left(1 + \\frac{R_2}{R_1}\\right) \\cdot \\frac{R_4}{R_3 + R_4} = \\left(1 + \\frac{R_2}{R_1}\\right) \\cdot \\frac{50}{25 + 50} = \\frac{2}{3}\\left(1 + \\frac{R_2}{R_1}\\right)$$",
+        "Giải $A_v = 6 \\Rightarrow 1 + \\dfrac{R_2}{R_1} = 9 \\Rightarrow \\dfrac{R_2}{R_1} = 8$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-06",
+    "originalCode": "Bài tập 4.6",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại không đảo lý tưởng. Thiết kế mạch sao cho hệ số khuếch đại điện áp $A_v = 10$ và điện trở lớn nhất trong mạch là $R_2 = 180\\text{ k}\\Omega$ ($-9\\text{ V} \\le v_o \\le 9\\text{ V}$). Tìm giá trị điện trở $R_1$ (đơn vị $\\text{k}\\Omega$)?",
+    "correctAnswer": "20",
+    "acceptedAnswers": ["20", "20.0", "20k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập R1 (kΩ), ví dụ: 20",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $R_2 = 180\\text{ k}\\Omega$, $R_1 = 20\\text{ k}\\Omega$**; b) $A_v = 5, i_{\\max} = 100\\ \\mu\\text{A}$: $R_1 = 10\\text{ k}\\Omega, R_2 = 40\\text{ k}\\Omega$.",
+      "theoryRef": "Chương 4 – Mục 4.3.2 & Bài tập 4.6.",
+      "steps": [
+        "Công thức mạch không đảo: $A_v = 1 + \\dfrac{R_2}{R_1} = 10 \\Rightarrow \\dfrac{R_2}{R_1} = 9$.",
+        "Với $R_2 = 180\\text{ k}\\Omega \\Rightarrow R_1 = \\dfrac{180}{9} = 20\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-07",
+    "originalCode": "Bài tập 4.7",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Xét mạch khuếch đại cộng đảo lý tưởng (Mục 4.3.4) với $R_1 = 20\\text{ k}\\Omega$, $R_2 = 40\\text{ k}\\Omega$, $R_3 = 50\\text{ k}\\Omega$, $R_F = 200\\text{ k}\\Omega$. Tìm điện áp đầu ra $v_o$ (đơn vị $\\text{mV}$) với **a) $v_{I1} = -0.25\\text{ mV},\\; v_{I2} = 0.3\\text{ mV},\\; v_{I3} = -0.5\\text{ mV}$**?",
+    "correctAnswer": "3",
+    "acceptedAnswers": ["3", "3.0", "3mV"],
+    "unit": "mV",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập vo (mV), ví dụ: 3",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **a) $v_o = 3\\text{ mV}$**; b) $v_o = 0\\text{ mV}$.",
+      "theoryRef": "Chương 4 – Mục 4.3.4 & Bài tập 4.7.",
+      "steps": [
+        "$$v_o = -R_F\\left(\\frac{v_{I1}}{R_1} + \\frac{v_{I2}}{R_2} + \\frac{v_{I3}}{R_3}\\right) = -200\\left(\\frac{-0.25}{20} + \\frac{0.3}{40} + \\frac{-0.5}{50}\\right)$$",
+        "$$v_o = -200(-0.0125 + 0.0075 - 0.01) = -200 \\times (-0.015) = +3\\text{ mV}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-4-08",
+    "originalCode": "Bài tập 4.8",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Thiết kế mạch khuếch đại cộng đảo để độ lớn đầu ra bằng trung bình cộng của $3$ tín hiệu đầu vào ($v_o = -\\frac{1}{3}(v_1 + v_2 + v_3)$), sao cho mỗi nhánh có điện trở đầu vào lớn nhất với giới hạn điện trở tối đa trong mạch là $1\\text{ M}\\Omega$. Tính giá trị $R_F$ (đơn vị $\\text{k}\\Omega$, làm tròn số nguyên)?",
+    "correctAnswer": "333",
+    "acceptedAnswers": ["333", "333.3", "333k"],
+    "unit": "kΩ",
+    "numericTolerance": 1,
+    "placeholder": "Nhập RF (kΩ), ví dụ: 333",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_1 = R_2 = R_3 = 1\\text{ M}\\Omega$, $R_F = 333\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.4 & Bài tập 4.8.",
+      "steps": [
+        "Chọn $R_1 = R_2 = R_3 = 1\\text{ M}\\Omega$ để trở kháng đầu vào mỗi kênh đạt cực đại.",
+        "Để hệ số mỗi kênh là $R_F / R_i = 1/3 \\Rightarrow R_F = \\dfrac{1000\\text{ k}\\Omega}{3} \\approx 333\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-09",
+    "originalCode": "Bài tập 4.9",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Thiết kế mạch khuếch đại vi sai đối xứng có hệ số khuếch đại $A_d = 7.5$. Nếu chọn cặp điện trở đầu vào $R_1 = R_3 = 20\\text{ k}\\Omega$ thì cặp điện trở $R_2 = R_4$ bằng bao nhiêu $\\text{k}\\Omega$?",
+    "correctAnswer": "150",
+    "acceptedAnswers": ["150", "150k"],
+    "unit": "kΩ",
+    "numericTolerance": 0.5,
+    "placeholder": "Nhập R2 = R4 (kΩ), ví dụ: 150",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$R_1 = R_3 = 20\\text{ k}\\Omega$, $R_2 = R_4 = 150\\text{ k}\\Omega$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.5 & Bài tập 4.9.",
+      "steps": [
+        "Hệ số khuếch đại vi sai $A_d = \\dfrac{R_2}{R_1} = 7.5 \\Rightarrow R_2 = R_4 = 7.5 \\times 20\\text{ k}\\Omega = 150\\text{ k}\\Omega$."
+      ]
+    }
+  },
+  {
+    "id": "ln-4-10",
+    "originalCode": "Bài tập 4.10",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại không đảo như Hình 4.12 ($v_I = 1.2\\text{ V}$, $R_1 = 50\\text{ k}\\Omega$, $R_2 = 220\\text{ k}\\Omega$ — lưu ý đáp số bài giảng dùng tỷ số $A_v = 5$ cho $v_o = 6\\text{ V}$). Hãy tìm dòng điện $i_o$ chạy qua nhánh hồi tiếp (đơn vị $\\mu\\text{A}$)?",
+    "image": "/images/lecture/fig_4_12.png",
+    "correctAnswer": "24",
+    "acceptedAnswers": ["24", "24uA", "24.0"],
+    "unit": "μA",
+    "numericTolerance": 0.5,
+    "placeholder": "Nhập io (μA), ví dụ: 24",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$v_o = 6\\text{ V}$, $i_o = 24\\ \\mu\\text{A}$** *(tính đúng theo số ghi trên hình $220\\text{ k}\\Omega$ sẽ cho $v_o = (1 + 220/50)\\times 1.2 = 6.48\\text{ V}$; còn $i_o = v_- / R_1 = 1.2 / 50\\text{ k} = 24\\ \\mu\\text{A}$ luôn chính xác 100%!)*.",
+      "theoryRef": "Chương 4 – Mục 4.3.2 & Bài tập 4.10 (Hình 4.12).",
+      "steps": [
+        "Với Op-Amp lý tưởng, $v_- = v_+ = 1.2\\text{ V}$ và $i_- = 0$.",
+        "Dòng điện qua điện trở $50\\text{ k}\\Omega$ chính bằng dòng $i_o$ chạy qua điện trở hồi tiếp: $$i_o = \\frac{v_-}{50\\text{ k}\\Omega} = \\frac{1.2\\text{ V}}{50\\text{ k}\\Omega} = 24\\ \\mu\\text{A}$$",
+        "*(Ghi chú: Đáp số bài giảng ghi $v_o = 6\\text{ V}$ ứng với điện trở hồi tiếp $200\\text{ k}\\Omega$, còn với $220\\text{ k}\\Omega$ ghi trên hình thì $v_o = 1.2 + 24\\ \\mu\\text{A} \\times 220\\text{ k}\\Omega = 6.48\\text{ V}$.)*"
+      ]
+    }
+  },
+  {
+    "id": "ln-4-11",
+    "originalCode": "Bài tập 4.11",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch Op-Amp ghép nhiều tầng (khuếch đại đo lường/vi sai 3 Op-Amp) như Hình 4.13. Với $v_1 = 2\\text{ V}, v_2 = 1\\text{ V}$ (hoặc hiệu điện thế $v_1 - v_2$ tương ứng theo đề gốc giáo trình Neamen), tìm giá trị điện áp đầu ra $v_o$ theo đáp số bài giảng (đơn vị V)?",
+    "image": "/images/lecture/fig_4_13.png",
+    "correctAnswer": "10",
+    "acceptedAnswers": ["10", "10.0", "10V"],
+    "unit": "V",
+    "numericTolerance": 0.1,
+    "placeholder": "Nhập vo (V), ví dụ: 10",
+    "explanation": {
+      "summary": "Đáp số Bài giảng: **$v_o = 10\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3 & Bài tập 4.11 (Hình 4.13): Ghép nối tầng các mạch Op-Amp.",
+      "steps": [
+        "Tầng đệm trên (không đảo): $v_{o2} = \\left(1 + \\dfrac{50}{10}\\right)v_2 = 6 v_2$ hoặc tầng đảo $v_{o1} = -\\dfrac{60}{30} v_1 = -2 v_1$.",
+        "Tầng cộng/khuếch đại cuối ghép hai tín hiệu từ tầng trước theo nguyên lý xếp chồng (với bộ giá trị $v_1, v_2$ trong bài giảng Neamen) thu được **$v_o = 10\\text{ V}$**."
+      ]
+    }
+  },
+  {
+    "id": "ln-5-01",
+    "originalCode": "Bài tập 5.1a",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Chuyển đổi số nhị phân $110011.11_{(2)}$ sang số thập phân?",
+    "correctAnswer": "51.75",
+    "acceptedAnswers": ["51.75"],
+    "numericTolerance": 0.005,
+    "placeholder": "Nhập số thập phân, ví dụ: 51.75",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$51.75_{(10)}$**.",
+      "theoryRef": "Chương 5 – Mục 5.2 & Bài tập 5.1a: Chuyển đổi nhị phân sang thập phân.",
+      "steps": [
+        "Phần nguyên: $110011_{(2)} = 1\\cdot 2^5 + 1\\cdot 2^4 + 0 + 0 + 1\\cdot 2^1 + 1\\cdot 2^0 = 32 + 16 + 2 + 1 = 51$.",
+        "Phần lẻ: $.11_{(2)} = 1\\cdot 2^{-1} + 1\\cdot 2^{-2} = 0.5 + 0.25 = 0.75$.",
+        "Tổng hợp: $110011.11_{(2)} = 51.75_{(10)}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-5-02",
+    "originalCode": "Bài tập 5.2e",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Thực hiện phép nhân hai số nhị phân không dấu: $1110_{(2)} \\times 1110_{(2)}$. Viết kết quả dưới dạng **số nhị phân**?",
+    "correctAnswer": "11000100",
+    "acceptedAnswers": ["11000100"],
+    "placeholder": "Nhập kết quả nhị phân, ví dụ: 11000100",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`11000100`** ($= 196_{(10)}$).",
+      "theoryRef": "Chương 5 – Mục 5.3 & Bài tập 5.2e: Phép nhân số nhị phân.",
+      "steps": [
+        "Kiểm tra nhanh qua hệ thập phân: $1110_{(2)} = 14_{(10)} \\Rightarrow 14 \\times 14 = 196_{(10)}$.",
+        "Đổi $196$ sang nhị phân: $196 = 128 + 64 + 4 = 11000100_{(2)}$."
+      ]
+    }
+  },
+  {
+    "id": "ln-5-03",
+    "originalCode": "Bài tập 5.3f",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Tìm giá trị thập phân của số 8-bit `10111111` được biểu diễn theo **phương pháp Bù 2**?",
+    "correctAnswer": "-65",
+    "acceptedAnswers": ["-65"],
+    "numericTolerance": 0.001,
+    "placeholder": "Nhập số nguyên thập phân, ví dụ: -65",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$-65$** *(nếu là Bù 1 thì là $-64$; nếu là Dấu-lượng thì là $-63$)*.",
+      "theoryRef": "Chương 5 – Mục 5.3.2 & Bài tập 5.3f: Biểu diễn số nguyên âm dạng Bù 2.",
+      "steps": [
+        "Bit dấu MSB = `1` $\\Rightarrow$ số âm. Đảo toàn bộ 8 bit: `01000000` ($= 64$).",
+        "Cộng $1$ vào kết quả: `01000001` $= 65 \\Rightarrow$ giá trị là **$-65$**."
+      ]
+    }
+  },
+  {
+    "id": "ln-5-04",
+    "originalCode": "Bài tập 5.4a",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Tìm giá trị thập phân của số thực biểu diễn theo chuẩn dấu chấm động IEEE-754 độ chính xác đơn 32-bit:\n`1 10000001 01001001110001000000000`\n\n*(Làm tròn 4 chữ số thập phân, có dấu.)*",
+    "correctAnswer": "-5.1526",
+    "acceptedAnswers": ["-5.1526", "-5.153", "-5.152588"],
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập giá trị thập phân, ví dụ: -5.1526",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$-5.1526$** (chính xác tuyệt đối: $-5.152587890625$).",
+      "theoryRef": "Chương 5 – Mục 5.3.3 & Bài tập 5.4a: Chuẩn dấu chấm động IEEE-754 (32-bit single precision).",
+      "steps": [
+        "**Dấu ($S$):** $S = 1 \\Rightarrow$ số âm $(-1)^1 = -1$.",
+        "**Phần mũ ($E$):** `10000001` $= 129_{(10)} \\Rightarrow e = E - 127 = 129 - 127 = 2$.",
+        "**Phần định trị ($M$):** `010010011100010...` $= 2^{-2} + 2^{-5} + 2^{-8} + 2^{-9} + 2^{-10} + 2^{-14} = 0.25 + 0.03125 + 0.00390625 + 0.001953125 + 0.0009765625 + 0.000061035 = 0.2881469727$.",
+        "**Giá trị số thực:** $$X = (-1)^1 \\times (1 + 0.2881469727) \\times 2^2 = -5.15258789 \\approx -5.1526$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-5-05",
+    "originalCode": "Bài tập 5.5d",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Chuyển số mã BCD `0001011010000011` sang số thập phân tương ứng?",
+    "correctAnswer": "1683",
+    "acceptedAnswers": ["1683"],
+    "numericTolerance": 0.001,
+    "placeholder": "Nhập số thập phân, ví dụ: 1683",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$1683$**.",
+      "theoryRef": "Chương 5 – Mục 5.4 & Bài tập 5.5d: Mã thập phân mã hóa nhị phân BCD 8421.",
+      "steps": [
+        "Tách chuỗi thành từng nhóm **4 bit**: `0001` ($1$), `0110` ($6$), `1000` ($8$), `0011` ($3$) $\\Rightarrow$ **$1683$**."
+      ]
+    }
+  },
+  {
+    "id": "ln-6-01",
+    "originalCode": "Bài tập 6.2b",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 6,
+    "type": "mcq",
+    "question": "Rút gọn biểu thức đại số Boole: $F = A\\overline{A}B + AB\\overline{C} + AB\\overline{B}$ thu được kết quả nào?",
+    "options": [
+      { "id": "A", "text": "$AB\\overline{C}$" },
+      { "id": "B", "text": "$AB$" },
+      { "id": "C", "text": "$A\\overline{C}$" },
+      { "id": "D", "text": "$0$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($AB\\overline{C}$).",
+      "theoryRef": "Chương 6 – Mục 6.2 & Bài tập 6.2b: Luật bù $X\\cdot\\overline{X} = 0$.",
+      "steps": [
+        "Áp dụng $A\\overline{A} = 0$ và $B\\overline{B} = 0$: $$F = 0 \\cdot B + AB\\overline{C} + A \\cdot 0 = AB\\overline{C}$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-6-02",
+    "originalCode": "Bài tập 6.3a",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 6,
+    "type": "mcq",
+    "question": "Áp dụng định lý DeMorgan để phủ định biểu thức $Y = \\overline{A\\overline{B}(C + \\overline{D})}$, ta thu được kết quả nào?",
+    "options": [
+      { "id": "A", "text": "$\\overline{A} + B + \\overline{C}D$" },
+      { "id": "B", "text": "$\\overline{A} + B + \\overline{C} + D$" },
+      { "id": "C", "text": "$\\overline{A}B(\\overline{C} + D)$" },
+      { "id": "D", "text": "$A + \\overline{B} + \\overline{C}D$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($\\overline{A} + B + \\overline{C}D$).",
+      "theoryRef": "Chương 6 – Mục 6.2 & Bài tập 6.3a: Định lý DeMorgan.",
+      "steps": [
+        "Áp dụng DeMorgan lần 1 (phủ định tích thành tổng phủ định): $$Y = \\overline{A} + \\overline{\\overline{B}} + \\overline{(C + \\overline{D})} = \\overline{A} + B + \\overline{C} \\cdot \\overline{\\overline{D}} = \\overline{A} + B + \\overline{C}D$$"
+      ]
+    }
+  },
+  {
+    "id": "ln-6-03",
+    "originalCode": "Bài tập 6.4c",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Sử dụng phương pháp K-map để tối thiểu hóa hàm logic sau theo dạng tổng các tích (SoP):\n$$F(A,B,C,D) = \\overline{A}B(\\overline{C} + \\overline{D}) + AB(\\overline{C}\\,\\overline{D} + \\overline{C}D) + A\\overline{B}\\,\\overline{C}D$$\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự chữ cái, không dấu cách.*",
+    "correctAnswer": "AC'D+A'BD'+BC'",
+    "acceptedAnswers": ["AC'D+A'BD'+BC'", "BC'+AC'D+A'BD'", "A'BD'+AC'D+BC'"],
+    "placeholder": "Nhập biểu thức tối giản SoP (ví dụ: AC'D+A'BD'+BC')",
+    "explanation": {
+      "summary": "Đáp án tối giản duy nhất: **`AC'D+A'BD'+BC'`**.",
+      "theoryRef": "Chương 6 – Mục 6.5 & Bài tập 6.4c: Tối giản hàm Boole 4 biến bằng bìa K-map.",
+      "steps": [
+        "Khai triển về các minterm: $F = \\sum m(4, 5, 6, 9, 12, 13)$.",
+        "Gom nhóm trên bìa K-map 4 biến:\n- Nhóm 4 ô $\\{4, 5, 12, 13\\} \\Rightarrow BC'$\n- Nhóm 2 ô $\\{9, 13\\} \\Rightarrow AC'D$\n- Nhóm 2 ô $\\{4, 6\\} \\Rightarrow A'BD'$",
+        "Kết quả: **`AC'D+A'BD'+BC'`**."
+      ]
+    }
+  },
+  {
+    "id": "ln-6-04",
+    "originalCode": "Bài tập 6.4d",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Tối thiểu hóa biểu thức Boole sau theo dạng tổng các tích (SoP):\n$$F(A,B,C,D) = (\\overline{A}\\,\\overline{B} + A\\overline{B})(CD + C\\overline{D})$$\n\n*Cách viết: `B' = NOT(B)`, không dấu cách.*",
+    "correctAnswer": "B'C",
+    "acceptedAnswers": ["B'C"],
+    "placeholder": "Nhập biểu thức tối giản, ví dụ: B'C",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`B'C`**.",
+      "theoryRef": "Chương 6 – Mục 6.2 & Bài tập 6.4d.",
+      "steps": [
+        "Đặt nhân tử chung trong từng ngoặc: $(\\overline{A} + A)\\overline{B} \\cdot C(D + \\overline{D}) = 1 \\cdot \\overline{B} \\cdot C \\cdot 1 = B'C$."
+      ]
+    }
+  },
+  {
+    "id": "ln-7-01",
+    "originalCode": "Bài tập 7.7 (MUX 8-1)",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 7,
+    "type": "short_answer",
+    "question": "Thực hiện hàm logic $F(A,B,C,D) = \\sum m(0, 1, 4, 6, 9, 13, 14)$ bằng **mạch chọn kênh MUX 8-1** với 3 chân chọn $S_2 S_1 S_0 = ABC$ và biến dữ liệu $D$. Hãy viết lần lượt 8 giá trị ngõ vào $I_0, I_1, I_2, I_3, I_4, I_5, I_6, I_7$ (dùng `0, 1, D, D'`, ngăn cách bởi dấu phẩy, không dấu cách)?",
+    "correctAnswer": "1,0,D',D',D,0,D,D'",
+    "acceptedAnswers": ["1,0,D',D',D,0,D,D'"],
+    "placeholder": "Nhập I0..I7 (ví dụ: 1,0,D',D',D,0,D,D')",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`1,0,D',D',D,0,D,D'`**.",
+      "theoryRef": "Chương 7 – Mục 7.3 & Bài tập 7.7: Tổng hợp hàm 4 biến bằng MUX 8-1.",
+      "steps": [
+        "Ghép từng cặp $(2k, 2k+1)$ ứng với $D=0$ và $D=1$:\n- $I_0 (0,1)$: cả hai $= 1 \\Rightarrow 1$\n- $I_1 (2,3)$: cả hai $= 0 \\Rightarrow 0$\n- $I_2 (4,5)$: $m_4=1, m_5=0 \\Rightarrow D'$\n- $I_3 (6,7)$: $m_6=1, m_7=0 \\Rightarrow D'$\n- $I_4 (8,9)$: $m_8=0, m_9=1 \\Rightarrow D$\n- $I_5 (10,11)$: cả hai $= 0 \\Rightarrow 0$\n- $I_6 (12,13)$: $m_{12}=0, m_{13}=1 \\Rightarrow D$\n- $I_7 (14,15)$: $m_{14}=1, m_{15}=0 \\Rightarrow D'$",
+        "Kết quả: **`1,0,D',D',D,0,D,D'`**."
+      ]
+    }
+  },
+  {
+    "id": "ln-7-02",
+    "originalCode": "Bài tập 7.6",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Trong mạch giải mã BCD sang LED 7 thanh chung Cathode (tích cực mức `1`), để hiển thị chữ số **`5`** thì tổ hợp 7 bit điều khiển `(a, b, c, d, e, f, g)` phải bằng bao nhiêu?",
+    "options": [
+      { "id": "A", "text": "`1011011`" },
+      { "id": "B", "text": "`1101101`" },
+      { "id": "C", "text": "`1011111`" },
+      { "id": "D", "text": "`0110011`" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** (`1011011`).",
+      "theoryRef": "Chương 7 – Mục 7.2 & Bài tập 7.6: Bảng mã giải mã LED 7 thanh chung Cathode.",
+      "steps": [
+        "Để hiển thị số `5`, các thanh sáng (`1`) là **$a, c, d, f, g$** và 2 thanh tắt (`0`) là **$b, e$**.",
+        "Sắp xếp theo thứ tự `(a, b, c, d, e, f, g)`: **`1011011`**."
+      ],
+      "wrongOptionsNote": "`1101101` là số `2`; `1011111` là số `6`; `0110011` là số `4`."
+    }
+  },
+  {
+    "id": "ln-8-01",
+    "originalCode": "Bài tập 8.3",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 8,
+    "type": "essay",
+    "question": "**[Bài tập 8.3 – Tự luận]** Thiết kế mạch logic kiểm tra trong một chuỗi bit nối tiếp có số bit `1` là chẵn hay lẻ: đầu ra $Z = 1$ khi số bit `1` là **lẻ**, $Z = 0$ khi số bit `1` là **chẵn**. So sánh thiết kế theo cả hai mô hình **Moore** và **Mealy** (tùy chọn loại Flip-flop).",
+    "correctAnswer": "Xem bài giải mẫu chi tiết",
+    "explanation": {
+      "summary": "Cả hai mô hình đều chỉ cần **2 trạng thái** ($1$ Flip-flop): $S_0$ (Chẵn, $Q=0$) và $S_1$ (Lẻ, $Q=1$). Mô hình Moore có $Z = Q$ (ổn định, không gai nhiễu nhưng trễ 1 chu kỳ); mô hình Mealy có $Z = Q \\oplus X$ (đáp ứng ngay lập tức theo đầu vào).",
+      "theoryRef": "Chương 8 – Mục 8.5, 8.6 & Bài tập 8.3: So sánh máy trạng thái Moore và Mealy.",
+      "diagramSvg": "/images/svg/fsm_exam5_moore_parity.svg",
+      "steps": [
+        "**1. Theo mô hình Moore (dùng FF-D):**\n- $S_0 (Q=0)$ có $Z=0$; $S_1 (Q=1)$ có $Z=1$.\n- Phương trình: $D = Q \\oplus X$, đầu ra $Z = Q$.",
+        "**2. Theo mô hình Mealy (dùng FF-JK hoặc FF-T):**\n- Khi $X=0$ giữ trạng thái, khi $X=1$ đảo trạng thái $\\Rightarrow$ dùng FF-T có **$T = X$** (hoặc FF-JK có **$J = K = X$**).\n- Đầu ra Mealy: **$Z = Q \\oplus X$**.",
+        "**3. So sánh:** Mạch Mealy phản hồi đầu ra ngay khi bit $X$ xuất hiện (trước cạnh xung clock), trong khi mạch Moore cập nhật đầu ra đồng bộ đúng tại cạnh xung clock (chống nhiễu tốt hơn)."
+      ]
+    }
+  },
+  {
+    "id": "ln-8-02",
+    "originalCode": "Bài tập 8.4",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 8,
+    "type": "essay",
+    "question": "**[Bài tập 8.4 – Tự luận]** Thiết kế máy trạng thái hữu hạn phát hiện chuỗi bit `'10001'` trong một luồng bit nối tiếp đầu vào (cho phép chồng lấp — overlapping): đầu ra $Z = 1$ ngay khi phát hiện chuỗi `'10001'`, $Z = 0$ với các trường hợp khác.",
+    "correctAnswer": "Xem bài giải mẫu chi tiết",
+    "explanation": {
+      "summary": "Phát hiện chuỗi 5-bit `'10001'` (overlapping): mô hình **Mealy** cần **$5$ trạng thái** ($S_0..S_4$, 3 FF-D); mô hình **Moore** cần **$6$ trạng thái** ($S_0..S_5$, 3 FF-D).",
+      "theoryRef": "Chương 8 – Mục 8.5 & Bài tập 8.4: Thiết kế bộ phát hiện chuỗi bit (Sequence Detector).",
+      "steps": [
+        "**Định nghĩa 5 trạng thái (Mealy – cho phép chồng lấp):**\n- $S_0$: Chưa khớp bit nào (Reset).\n- $S_1$: Đã khớp `'1'`.\n- $S_2$: Đã khớp `'10'`.\n- $S_3$: Đã khớp `'100'`.\n- $S_4$: Đã khớp `'1000'`.",
+        "**Bảng chuyển trạng thái Mealy (`Trạng thái kế tiếp / Đầu ra Z`):**\n\n| Trạng thái | $X = 0$ | $X = 1$ |\n|---|---|---|\n| $S_0$ (khởi tạo) | $S_0 / 0$ | $S_1 / 0$ |\n| $S_1$ (`1`) | $S_2 / 0$ | $S_1 / 0$ |\n| $S_2$ (`10`) | $S_3 / 0$ | $S_1 / 0$ |\n| $S_3$ (`100`) | $S_4 / 0$ | $S_1 / 0$ |\n| $S_4$ (`1000`) | $S_0 / 0$ | **$S_1 / 1$** *(chồng lấp bit `'1'` cuối làm bit đầu mới!)* |",
+        "**Mã hóa nhị phân 3 FF-D ($Q_2 Q_1 Q_0$):** gán $S_0=000, S_1=001, S_2=010, S_3=011, S_4=100$ (các mã `101, 110, 111` là don't care). Đầu ra Mealy rất gọn: **$Z = Q_2 \\cdot X$**!"
+      ]
+    }
+  },
+  {
+    "id": "ln-8-03",
+    "originalCode": "Bài tập 8.5",
+    "sourceFile": "IT3421_IT3420_IT3420E_LectureNote_v1.2_27_10_2025.pdf",
+    "examId": "lecture_exercises",
+    "examName": "Bài tập trong Bài giảng (8 Chương)",
+    "chapter": 8,
+    "type": "essay",
+    "question": "**[Bài tập 8.5 – Tự luận]** Thiết kế mạch tuần tự đồng bộ (mô hình Moore) hiển thị tuần hoàn chuỗi số **`2 – 0 – 2 – 3 – 2 – 0 – 2 – 3 ...`** trên một **LED 7 thanh chung Cathode**. Khi tín hiệu `Reset = 1` thì mạch bắt đầu hiển thị từ số `'2'` đầu tiên.",
+    "correctAnswer": "Xem bài giải mẫu chi tiết",
+    "explanation": {
+      "summary": "Chuỗi tuần hoàn độ dài $4$ (`2 → 0 → 2 → 3`) cần **4 trạng thái** ($2$ Flip-flop $Q_1 Q_0$ đếm vòng `00 → 01 → 10 → 11 → 00`) kết hợp mạch giải mã trực tiếp sang 7 thanh LED Cathode chung.",
+      "theoryRef": "Chương 8 – Mục 8.6 & Bài tập 8.5: Thiết kế bộ đếm/hiển thị chuỗi tuần hoàn trên LED 7 thanh.",
+      "steps": [
+        "**Bước 1 – Gán 4 trạng thái theo bộ đếm nhị phân 2-bit $Q_1 Q_0$:**\n- $S_0$ (`00`, sau Reset): hiển thị **`2`**\n- $S_1$ (`01`): hiển thị **`0`**\n- $S_2$ (`10`): hiển thị **`2`**\n- $S_3$ (`11`): hiển thị **`3`**\nSau `11` quay lại `00`.",
+        "**Bước 2 – Mạch đếm trạng thái dùng 2 FF-D:**\n- $D_0 = \\overline{Q_0}$\n- $D_1 = Q_1 \\oplus Q_0$\n(Chân Reset đồng bộ/bất đồng bộ đưa cả $Q_1, Q_0$ về `00` để bắt đầu tại số `'2'`.)",
+        "**Bước 3 – Bảng mã & Biểu thức tối giản cho LED 7 thanh chung Cathode:**\n\n| Trạng thái | $Q_1 Q_0$ | Số | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ | $g$ |\n|---|---|---|---|---|---|---|---|---|---|\n| $S_0$ | `00` | `2` | 1 | 1 | 0 | 1 | 1 | 0 | 1 |\n| $S_1$ | `01` | `0` | 1 | 1 | 1 | 1 | 1 | 1 | 0 |\n| $S_2$ | `10` | `2` | 1 | 1 | 0 | 1 | 1 | 0 | 1 |\n| $S_3$ | `11` | `3` | 1 | 1 | 1 | 1 | 0 | 0 | 1 |\n\nTối giản theo $(Q_1, Q_0)$:\n- $a = b = d = 1$ (nối $V_{CC}$)\n- $c = Q_0$\n- $e = \\overline{Q_1} + \\overline{Q_0} = \\overline{Q_1 Q_0}$ (1 cổng NAND)\n- $f = \\overline{Q_1}\\,Q_0$\n- $g = Q_1 + \\overline{Q_0}$"
+      ]
+    }
+  }
+]

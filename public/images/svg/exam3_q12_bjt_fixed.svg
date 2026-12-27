@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260"><style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .lbl { font-size: 14px; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .math { font-style: italic; font-family: 'Times New Roman', serif; font-size: 16px; }
+  .wire { stroke: #0f172a; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #334155; stroke-width: 1.5; fill: none; }
+  .box { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; }
+  .accent { stroke: #2563eb; stroke-width: 2; fill: none; }
+  .dot { fill: #0f172a; }
+</style><rect width="420" height="260" fill="#ffffff" rx="8"/>
+  <!-- VBB -->
+  <line class="wire" x1="64" y1="112" x2="64" y2="140"/>
+  <line class="wire" x1="46" y1="140" x2="82" y2="140" stroke-width="2.5"/>
+  <line class="wire" x1="54" y1="150" x2="74" y2="150" stroke-width="3.5"/>
+  <line class="wire" x1="46" y1="160" x2="82" y2="160" stroke-width="2.5"/>
+  <line class="wire" x1="54" y1="170" x2="74" y2="170" stroke-width="3.5"/>
+  <line class="wire" x1="64" y1="170" x2="64" y2="210"/>
+  <text x="38" y="132" class="lbl">+</text><text x="38" y="182" class="lbl">−</text>
+  <text x="14" y="159" class="math">V<tspan dy="3" font-size="11">BB</tspan></text>
+  <!-- RB -->
+  <line class="wire" x1="64" y1="112" x2="96" y2="112"/>
+  <polyline class="wire" points="96,112 102,102 110,122 118,102 126,122 134,102 142,122 148,112"/>
+  <line class="wire" x1="148" y1="112" x2="212" y2="112"/>
+  <text x="122" y="92" text-anchor="middle" class="math">R<tspan dy="3" font-size="11">B</tspan></text>
+  <line class="thin" x1="108" y1="132" x2="144" y2="132"/><polyline class="thin" points="137,128 144,132 137,136"/>
+  <text x="126" y="150" text-anchor="middle" class="math">I<tspan dy="3" font-size="11">B</tspan></text>
+  <!-- Dashed box around BJT -->
+  <rect x="176" y="64" width="96" height="122" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <!-- BJT npn -->
+  <line class="wire" x1="212" y1="90" x2="212" y2="134" stroke-width="3.5"/>
+  <line class="wire" x1="212" y1="102" x2="244" y2="86"/>
+  <line class="wire" x1="212" y1="122" x2="244" y2="138"/>
+  <polygon points="244,138 230,136 236,127" fill="#0f172a"/>
+  <text x="196" y="104" class="lbl">B</text>
+  <text x="228" y="82" class="lbl">C</text>
+  <text x="228" y="156" class="lbl">E</text>
+  <text x="184" y="142" class="sm">+</text><text x="184" y="160" class="math">V<tspan dy="3" font-size="11">BE</tspan></text><text x="194" y="176" class="sm">−</text>
+  <text x="252" y="102" class="sm">+</text><text x="250" y="118" class="math">V<tspan dy="3" font-size="11">CE</tspan></text><text x="254" y="134" class="sm">−</text>
+  <!-- Emitter to GND -->
+  <line class="wire" x1="244" y1="138" x2="244" y2="230"/>
+  <line class="thin" x1="256" y1="160" x2="256" y2="190"/><polyline class="thin" points="252,183 256,190 260,183"/>
+  <text x="266" y="182" class="math">I<tspan dy="3" font-size="11">E</tspan></text>
+  <!-- Collector to RC & VCC -->
+  <polyline class="wire" points="244,86 244,34 336,34 336,56"/>
+  <line class="thin" x1="306" y1="46" x2="274" y2="46"/><polyline class="thin" points="281,42 274,46 281,50"/>
+  <text x="290" y="64" text-anchor="middle" class="math">I<tspan dy="3" font-size="11">C</tspan></text>
+  <polyline class="wire" points="336,56 346,62 326,72 346,82 326,92 346,102 326,112 336,118"/>
+  <text x="356" y="92" class="math">R<tspan dy="3" font-size="11">C</tspan></text>
+  <line class="wire" x1="336" y1="118" x2="336" y2="140"/>
+  <!-- VCC -->
+  <line class="wire" x1="318" y1="140" x2="354" y2="140" stroke-width="2.5"/>
+  <line class="wire" x1="326" y1="150" x2="346" y2="150" stroke-width="3.5"/>
+  <line class="wire" x1="318" y1="160" x2="354" y2="160" stroke-width="2.5"/>
+  <line class="wire" x1="326" y1="170" x2="346" y2="170" stroke-width="3.5"/>
+  <line class="wire" x1="336" y1="170" x2="336" y2="210"/>
+  <text x="362" y="132" class="lbl">+</text><text x="362" y="182" class="lbl">−</text>
+  <text x="368" y="159" class="math">V<tspan dy="3" font-size="11">CC</tspan></text>
+  <!-- Ground rail -->
+  <line class="wire" x1="64" y1="210" x2="336" y2="210"/>
+  <circle class="dot" cx="244" cy="210" r="3.5"/>
+  <line class="wire" x1="228" y1="230" x2="260" y2="230"/>
+  <line class="wire" x1="234" y1="237" x2="254" y2="237"/>
+  <line class="wire" x1="240" y1="244" x2="248" y2="244"/>
+</svg>

@@ -1,0 +1,749 @@
+[
+  {
+    "id": "e1-01",
+    "originalCode": "#fccf70",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "image_mcq",
+    "question": "Cho mạch transistor BJT npn mắc E chung như hình dưới đây. Hãy tìm mạch tương đương một chiều (DC) trong chế độ tích cực thuận ở các phương án bên dưới?",
+    "image": "/images/exam1/q01_circuit.png",
+    "options": [
+      { "id": "A", "text": "Hình A", "image": "/images/exam1/q01_opt_a.png" },
+      { "id": "B", "text": "Hình B", "image": "/images/exam1/q01_opt_b.png" },
+      { "id": "C", "text": "Hình C", "image": "/images/exam1/q01_opt_c.png" },
+      { "id": "D", "text": "Hình D", "image": "/images/exam1/q01_opt_d.png" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **Hình A**.",
+      "theoryRef": "Chương 3 – Mục 3.3.1: Mô hình tương đương một chiều của transistor BJT npn ở chế độ tích cực thuận.",
+      "steps": [
+        "Transistor trong đề là loại **npn** (mũi tên cực E hướng ra ngoài) hoạt động ở chế độ tích cực thuận: tiếp giáp B–E phân cực thuận và tiếp giáp B–C phân cực ngược.",
+        "Tiếp giáp B–E phân cực thuận được thay bằng **một diode hướng từ B sang E** (với điện áp rơi $V_{BE(\\text{on})} \\approx 0.7\\text{ V}$, cực dương ở B, cực âm ở E).",
+        "Nhánh C–E được thay bằng **nguồn dòng phụ thuộc $\\beta I_B$ hướng từ C xuống E** (cùng chiều dòng collector $I_C$ đi vào cực C và chảy xuống cực E)."
+      ],
+      "wrongOptionsNote": "Hình B vẽ ngược chiều diode B–E (hướng từ E lên B); Hình C vẽ ngược chiều nguồn dòng $\\beta I_B$ (hướng từ E lên C); Hình D vẽ ngược cả diode B–E lẫn nguồn dòng $\\beta I_B$."
+    }
+  },
+  {
+    "id": "e1-02",
+    "originalCode": "#6feb07",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Thời gian hằng số (hằng số thời gian) $\\tau$ trong mạch $RL$ được tính bằng công thức nào?",
+    "options": [
+      { "id": "A", "text": "$\\tau = L \\times R$" },
+      { "id": "B", "text": "$\\tau = R \\times L$" },
+      { "id": "C", "text": "$\\tau = \\dfrac{R}{L}$" },
+      { "id": "D", "text": "$\\tau = \\dfrac{L}{R}$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** ($\\tau = \\dfrac{L}{R}$).",
+      "theoryRef": "Chương 1 – Mục 1.4.2: Mạch RL nối tiếp và hằng số thời gian quá độ.",
+      "steps": [
+        "Trong mạch $RL$ nối tiếp, dòng điện quá độ tuân theo quy luật hàm mũ $i_L(t) = I_{\\max}(1 - e^{-t/\\tau})$ với hằng số thời gian:",
+        "$$\\tau = \\frac{L}{R}\\quad (\\text{đơn vị: giây, s})$$",
+        "Kiểm tra thứ nguyên: $[L]/[R] = \\text{H}/\\Omega = (\\text{V}\\cdot\\text{s}/\\text{A})/(\\text{V}/\\text{A}) = \\text{s}$."
+      ],
+      "wrongOptionsNote": "Công thức $\\tau = R \\times C$ áp dụng cho mạch $RC$, không phải mạch $RL$ (nhiều sinh viên dễ nhầm lẫn thành $L \\times R$ hoặc $R/L$)."
+    }
+  },
+  {
+    "id": "e1-03",
+    "originalCode": "#71f863",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Khi thiết kế mạch tuần tự, cần phải xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có của chúng. Đối với Flip-flop $T$ (tích cực mức cao), khi trạng thái hiện tại là $0$ chuyển sang trạng thái tiếp theo là $0$ thì đáp ứng đầu vào cho $T$ là gì trong các đầu vào $0, 1, X$ ($0$ hoặc $1$)?",
+    "options": [
+      { "id": "A", "text": "$T = 0$" },
+      { "id": "B", "text": "$T = 1$" },
+      { "id": "C", "text": "$T = X$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($T = 0$).",
+      "theoryRef": "Chương 8 – Mục 8.2.4: Flip-flop T (Toggle) và bảng kích thích.",
+      "steps": [
+        "Phương trình đặc trưng của Flip-flop $T$: $Q(t+1) = T \\oplus Q(t)$.",
+        "Bảng kích thích của Flip-flop $T$: giữ nguyên trạng thái ($0 \\to 0$ hoặc $1 \\to 1$) cần $T = 0$; đảo trạng thái ($0 \\to 1$ hoặc $1 \\to 0$) cần $T = 1$.",
+        "Vì $Q(t) = 0$ chuyển sang $Q(t+1) = 0$ (giữ nguyên trạng thái), ta suy ra $T = 0 \\oplus 0 = 0$."
+      ],
+      "wrongOptionsNote": "$T = 1$ sẽ làm Flip-flop đảo trạng thái từ $0 \\to 1$; $T = X$ là sai vì $T$ phải xác định duy nhất bằng $0$."
+    }
+  },
+  {
+    "id": "e1-04",
+    "originalCode": "#ed2bd5",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Đồ thị và sơ đồ mạch trong hai hình dưới đây biểu diễn cường độ dòng điện đi qua cuộn cảm $L = 10\\text{ mH}$ nối tiếp với điện trở $R = 1.0\\text{ k}\\Omega$ và nguồn $V_S = 10\\text{ V}$ trong thời gian quá độ (ngay sau khi đóng khóa). Nếu đặt Ampe-kế để đo dòng điện tại thời điểm $t = 4\\tau$ thì giá trị dòng điện qua cuộn cảm là bao nhiêu?",
+    "images": [
+      "/images/exam1/q04_graph.png",
+      "/images/exam1/q04_circuit.png"
+    ],
+    "options": [
+      { "id": "A", "text": "$0.98\\text{ mA}$" },
+      { "id": "B", "text": "$9.8\\text{ mA}$" },
+      { "id": "C", "text": "$98\\text{ mA}$" },
+      { "id": "D", "text": "$9.8\\text{ A}$" },
+      { "id": "E", "text": "Không xác định được" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($9.8\\text{ mA}$).",
+      "theoryRef": "Chương 1 – Mục 1.4.2: Quá trình nạp từ trường (quá độ dòng điện) trong mạch RL.",
+      "steps": [
+        "Tính dòng điện xác lập cực đại qua mạch $RL$ khi cuộn cảm nạp đầy (tương đương ngắn mạch): $$I_{F(\\max)} = \\frac{V_S}{R} = \\frac{10\\text{ V}}{1.0\\text{ k}\\Omega} = 10\\text{ mA}$$",
+        "Tại thời điểm $t = 4\\tau$, theo đồ thị (và công thức hàm mũ): $$i(4\\tau) = I_{F(\\max)}(1 - e^{-4}) \\approx 0.9817 \\times 10\\text{ mA} \\approx 98\\% \\times 10\\text{ mA} = 9.8\\text{ mA}$$"
+      ],
+      "wrongOptionsNote": "Các đáp án $0.98\\text{ mA}$, $98\\text{ mA}$, $9.8\\text{ A}$ đều sai bậc độ lớn (nhầm đơn vị $\\text{k}\\Omega$ thành $\\Omega$ hoặc sai dịch dấu phẩy)."
+    }
+  },
+  {
+    "id": "e1-05",
+    "originalCode": "#b23f00",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Khi tụ điện xả điện, quá trình này diễn ra qua đâu?",
+    "options": [
+      { "id": "A", "text": "Một nguồn điện" },
+      { "id": "B", "text": "Một tụ điện khác" },
+      { "id": "C", "text": "Không có điện trở" },
+      { "id": "D", "text": "Một điện trở" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** (Một điện trở).",
+      "theoryRef": "Chương 1 – Mục 1.3.2 & 1.4.1: Quá trình nạp và xả điện của tụ điện trong mạch RC.",
+      "steps": [
+        "Trong mạch $RC$, khi ngắt nguồn và khép kín tụ điện qua điện trở tải $R$, điện tích tích trữ trên hai bản cực của tụ điện sẽ phóng (xả) qua **điện trở $R$**, năng lượng điện trường chuyển hóa thành nhiệt năng trên $R$.",
+        "Điện áp trên tụ giảm theo quy luật hàm mũ: $v_C(t) = V_0 e^{-t/(RC)}$ với hằng số thời gian $\\tau = RC$."
+      ],
+      "wrongOptionsNote": "Xả trực tiếp không có điện trở sẽ gây ngắn mạch (dòng phóng cực lớn làm hỏng tụ); nguồn điện dùng để nạp chứ không phải phần tử tiêu tán khi xả."
+    }
+  },
+  {
+    "id": "e1-06",
+    "originalCode": "#daeb13",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Cho mạch logic như hình minh họa dưới đây. Khi nào thì mạch logic này hoạt động giống bộ chọn kênh (MUX) 2-1?",
+    "image": "/images/exam1/q06_mux.png",
+    "options": [
+      { "id": "A", "text": "$X = 0$" },
+      { "id": "B", "text": "$X = 1$" },
+      { "id": "C", "text": "$Y = 1$" },
+      { "id": "D", "text": "$Y = 0$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($X = 0$).",
+      "theoryRef": "Chương 7 – Mục 7.3: Bộ chọn kênh (Multiplexer – MUX 2-1).",
+      "steps": [
+        "Đọc mạch từ hình vẽ: ngõ vào $X$ đi qua cổng NOT tạo ra $\\overline{X}$ rồi cấp chung cho **cả hai cổng AND**. Ngõ vào $Y$ đi thẳng vào cổng AND dưới và đi qua cổng NOT ($\\overline{Y}$) vào cổng AND trên.",
+        "Biểu thức đầu ra: $$F = A \\cdot \\overline{X} \\cdot \\overline{Y} + B \\cdot \\overline{X} \\cdot Y = \\overline{X}(A\\overline{Y} + BY)$$",
+        "Để mạch hoạt động như bộ MUX 2-1 (chọn $A$ khi $Y=0$ và chọn $B$ khi $Y=1$, tức $F = A\\overline{Y} + BY$), ta cần chân cho phép $\\overline{X} = 1 \\Leftrightarrow X = 0$."
+      ],
+      "wrongOptionsNote": "Nếu $X = 1$ thì $\\overline{X} = 0 \\Rightarrow F = 0$ (mạch bị khóa); nếu cố định $Y = 0$ hay $Y = 1$ thì một trong hai kênh $A, B$ bị khóa vĩnh viễn nên không chọn kênh được."
+    }
+  },
+  {
+    "id": "e1-07",
+    "originalCode": "#474c6d",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Cần thiết kế một bộ đếm nhị phân không đồng bộ, có khả năng đếm sản phẩm trên băng chuyền. Mỗi lần $1$ sản phẩm đi qua $1$ điểm cố định, $1$ xung sẽ được tạo ra đưa vào xung đồng hồ. Nếu số lượng sản phẩm cần đếm tối đa là $500$ thì cần tối thiểu bao nhiêu Flip-flop?",
+    "options": [
+      { "id": "A", "text": "$8$" },
+      { "id": "B", "text": "$9$" },
+      { "id": "C", "text": "$10$" },
+      { "id": "D", "text": "$11$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($9$ Flip-flop).",
+      "theoryRef": "Chương 8 – Mục 8.4: Bộ đếm nhị phân không đồng bộ (Asynchronous Binary Counter).",
+      "steps": [
+        "Một bộ đếm nhị phân gồm $n$ Flip-flop có $2^n$ trạng thái, đếm được từ $0$ đến giá trị tối đa là $2^n - 1$.",
+        "Để đếm được tối đa $500$ sản phẩm (tức biểu diễn được các số từ $0$ đến $500$, cần ít nhất $501$ trạng thái), ta giải bất đẳng thức: $$2^n - 1 \\ge 500 \\Leftrightarrow 2^n \\ge 501$$",
+        "Kiểm tra: $2^8 = 256 < 501$ (chỉ đếm tối đa $255$), còn $2^9 = 512 \\ge 501$ (đếm tối đa $511$). Vậy cần tối thiểu $n = 9$ Flip-flop."
+      ],
+      "wrongOptionsNote": "$8$ FF chỉ đếm được tối đa $255$ sản phẩm; $10$ và $11$ FF đếm được nhưng không phải số lượng tối thiểu."
+    }
+  },
+  {
+    "id": "e1-08",
+    "originalCode": "#151f8d",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Điện trở carbon thường được sử dụng vì:",
+    "options": [
+      { "id": "A", "text": "Tất cả các phương án trên" },
+      { "id": "B", "text": "Tính ổn định cao" },
+      { "id": "C", "text": "Giá thành rẻ" },
+      { "id": "D", "text": "Dễ dàng sản xuất" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Giá thành rẻ) — lưu ý: trên thực tế điện trở carbon không có tính ổn định cao bằng điện trở màng kim loại (metal film).",
+      "theoryRef": "Chương 1 – Mục 1.1.1: Phân loại và đặc điểm của điện trở (điện trở than/carbon).",
+      "steps": [
+        "Điện trở than (carbon composition / carbon film) là loại phổ biến nhất trong các mạch điện tử thông dụng nhờ **giá thành rất rẻ** và dải giá trị rộng.",
+        "Nhược điểm của điện trở carbon so với điện trở màng kim loại là sai số lớn hơn ($\\pm 5\\%, \\pm 10\\%$), nhiễu nhiệt cao hơn và **độ ổn định theo nhiệt độ/thời gian không cao**.",
+        "Do đó phương án B (*Tính ổn định cao*) là chưa chính xác, kéo theo A (*Tất cả các phương án trên*) không đúng. Đáp án đặc trưng nhất là **Giá thành rẻ**."
+      ],
+      "wrongOptionsNote": "Lưu ý: một số ngân hàng trắc nghiệm tự động đôi khi chọn 'Giá thành rẻ' là lý do chính; 'Tính ổn định cao' là ưu điểm của điện trở màng kim loại (Metal Film) hoặc dây quấn (Wire-wound), không phải điện trở carbon."
+    }
+  },
+  {
+    "id": "e1-09",
+    "originalCode": "#4eb0ad",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) có các giá trị như sau: $V_A = \\infty$, $V_T = 0.026\\text{ V}$, $\\beta = 100$, $R_E = 0.7\\text{ k}\\Omega$, $R_1 \\parallel R_2 = 23.8\\text{ k}\\Omega$, $R_S = 1.7\\text{ k}\\Omega$, $R_C = 2\\text{ k}\\Omega$. Từ phân tích một chiều tìm được $I_{CQ} = 2.8\\text{ mA}$ và $V_{CEQ} = 5.2\\text{ V}$, transistor hoạt động ở chế độ tích cực thuận. Để thực hiện phân tích xoay chiều mạch khuếch đại, cần chuyển sang mạch tương đương xoay chiều như hình (b). Hãy tính hệ số khuếch đại điện áp $A_v = \\dfrac{v_O}{v_S}$?\n\n*Chú ý: Kết quả có tính đến dấu và làm tròn đến 3 chữ số sau dấu phẩy (ví dụ: `-3.135`).*",
+    "image": "/images/exam1/q09_bjt_ac.png",
+    "correctAnswer": "-2.550",
+    "acceptedAnswers": ["-2.55", "-2.550", "-2.549", "-2.551"],
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập giá trị Av (ví dụ: -2.550)",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$A_v = -2.550$** (tính chính xác: $-2.5496$).",
+      "theoryRef": "Chương 3 – Mục 3.4.3 & 3.4.4: Phân tích xoay chiều mạch E chung có điện trở $R_E$ không nối tụ thoát (mô hình $\\pi$-lai).",
+      "steps": [
+        "**Bước 1 – Tính các tham số mô hình $\\pi$-lai:** $$g_m = \\frac{I_{CQ}}{V_T} = \\frac{2.8\\text{ mA}}{0.026\\text{ V}} = 107.692\\text{ mA/V}$$ $$r_\\pi = \\frac{\\beta}{g_m} = \\frac{100}{107.692} = 0.9286\\text{ k}\\Omega$$",
+        "**Bước 2 – Tính trở kháng nhìn vào cực Base ($R_{ib}$) và trở kháng vào mạch ($R_i$):** $$R_{ib} = r_\\pi + (1 + \\beta)R_E = 0.9286 + (1 + 100) \\times 0.7 = 71.6286\\text{ k}\\Omega$$ $$R_i = (R_1 \\parallel R_2) \\parallel R_{ib} = \\frac{23.8 \\times 71.6286}{23.8 + 71.6286} = 17.8643\\text{ k}\\Omega$$",
+        "**Bước 3 – Tính hệ số khuếch đại điện áp $A_v = \\dfrac{v_O}{v_S}$:** $$v_b = v_S \\cdot \\frac{R_i}{R_i + R_S}, \\quad v_\\pi = v_b \\cdot \\frac{r_\\pi}{R_{ib}}, \\quad v_O = -g_m v_\\pi R_C = -\\beta \\frac{v_b}{R_{ib}} R_C$$ $$A_v = -\\frac{\\beta R_C}{R_{ib}} \\cdot \\frac{R_i}{R_i + R_S} = -\\frac{100 \\times 2}{71.6286} \\cdot \\frac{17.8643}{17.8643 + 1.7} = -2.7922 \\times 0.9131 = -2.5496 \\approx -2.550$$"
+      ]
+    }
+  },
+  {
+    "id": "e1-10",
+    "originalCode": "#d87a6e",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Điều gì xảy ra nếu áp dụng điện áp (phân cực thuận) lớn hơn điện áp ngưỡng lên diode?",
+    "options": [
+      { "id": "A", "text": "Diode sẽ không hoạt động" },
+      { "id": "B", "text": "Diode sẽ dẫn điện" },
+      { "id": "C", "text": "Diode sẽ bị hỏng" },
+      { "id": "D", "text": "Diode sẽ phát sáng" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Diode sẽ dẫn điện).",
+      "theoryRef": "Chương 2 – Mục 2.3: Đặc tuyến V–A của diode bán dẫn.",
+      "steps": [
+        "Khi đặt điện áp phân cực thuận $V_D > V_\\gamma$ (điện áp ngưỡng, khoảng $0.7\\text{ V}$ với Si và $0.3\\text{ V}$ với Ge), hàng rào thế năng ở tiếp giáp p–n bị vượt qua.",
+        "Vùng nghèo thu hẹp lại và dòng điện thuận chạy qua diode tăng nhanh — tức là **diode chuyển sang trạng thái dẫn điện (ON)**."
+      ],
+      "wrongOptionsNote": "Diode chỉ hỏng khi quá dòng/quá nhiệt hoặc vượt điện áp đánh thủng ngược; chỉ riêng LED mới phát sáng, không phải mọi loại diode."
+    }
+  },
+  {
+    "id": "e1-11",
+    "originalCode": "#30b86b",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Điện trở nào sẽ có giá trị điện trở lớn nhất trong số các điện trở sau?",
+    "options": [
+      { "id": "A", "text": "Điện trở $1\\text{ M}\\Omega$" },
+      { "id": "B", "text": "Điện trở $10\\ \\Omega$" },
+      { "id": "C", "text": "Điện trở $100\\ \\Omega$" },
+      { "id": "D", "text": "Điện trở $1\\text{ k}\\Omega$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** (Điện trở $1\\text{ M}\\Omega$).",
+      "theoryRef": "Chương 1 – Mục 1.1: Đơn vị và bội số của điện trở.",
+      "steps": [
+        "Quy đổi tất cả các giá trị về cùng đơn vị $\\Omega$: $1\\text{ M}\\Omega = 10^6\\ \\Omega = 1{,}000{,}000\\ \\Omega$, $1\\text{ k}\\Omega = 10^3\\ \\Omega = 1{,}000\\ \\Omega$.",
+        "So sánh: $10\\ \\Omega < 100\\ \\Omega < 1{,}000\\ \\Omega < 1{,}000{,}000\\ \\Omega$. Vậy $1\\text{ M}\\Omega$ lớn nhất."
+      ]
+    }
+  },
+  {
+    "id": "e1-12",
+    "originalCode": "#985bb1",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Khi thiết kế mạch tuần tự, cần phải xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có của chúng. Đối với Flip-flop $D$ (tích cực mức cao), khi trạng thái hiện tại là $0$ chuyển sang trạng thái tiếp theo là $1$ thì đáp ứng đầu vào cho $D$ là gì trong các đầu vào $0, 1, X$ ($0$ hoặc $1$)?",
+    "options": [
+      { "id": "A", "text": "$D = 0$" },
+      { "id": "B", "text": "$D = 1$" },
+      { "id": "C", "text": "$D = X$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($D = 1$).",
+      "theoryRef": "Chương 8 – Mục 8.2.2: Flip-flop D và bảng kích thích.",
+      "steps": [
+        "Phương trình đặc trưng của Flip-flop $D$ là $Q(t+1) = D$ (trạng thái tiếp theo luôn bằng đúng giá trị ngõ vào $D$ tại thời điểm xung clock tác động).",
+        "Do đó, để trạng thái tiếp theo $Q(t+1) = 1$ (từ $Q(t) = 0$), ta bắt buộc phải đặt $D = 1$."
+      ],
+      "wrongOptionsNote": "$D = 0$ sẽ cho $Q(t+1) = 0$; $D = X$ sai vì $D$ không có trạng thái tùy định trong bảng kích thích."
+    }
+  },
+  {
+    "id": "e1-13",
+    "originalCode": "#a925b0",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Cho bộ đếm không đồng bộ như hình dưới đây, giá trị đầu ra nhị phân là $Q_3Q_2Q_1Q_0$. Cơ số (modulo) của bộ đếm là bao nhiêu?",
+    "image": "/images/exam1/q13_counter.png",
+    "options": [
+      { "id": "A", "text": "$7$" },
+      { "id": "B", "text": "$8$" },
+      { "id": "C", "text": "$9$" },
+      { "id": "D", "text": "$10$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Cơ số $9$, tức MOD-9).",
+      "theoryRef": "Chương 8 – Mục 8.4.2: Bộ đếm không đồng bộ có cơ số bất kỳ (dùng chân Clear tích cực mức thấp).",
+      "steps": [
+        "Quan sát 4 Flip-flop JK có $J = K = 1$, đồng bộ sườn âm (đầu ra $Q_i$ nối sang $\\text{Clk}$ của tầng kế tiếp) $\\Rightarrow$ đây là **bộ đếm tiến nhị phân không đồng bộ**.",
+        "Các chân xóa $\\overline{\\text{Cl}}$ (tích cực mức $0$) nối chung với đầu ra của một cổng **NAND** có 2 đầu vào lấy từ **$Q_0$ và $Q_3$**.",
+        "Khi bộ đếm tiến từ $0000_{(2)} = 0$ đến trạng thái đầu tiên có $Q_3 = 1$ và $Q_0 = 1$, đó là $Q_3Q_2Q_1Q_0 = 1001_{(2)} = 9$. Ngay lập tức đầu ra NAND xuống $0$ và xóa toàn bộ các FF về $0000$.",
+        "Như vậy bộ đếm có $9$ trạng thái hợp lệ: $0, 1, 2, 3, 4, 5, 6, 7, 8$ $\\Rightarrow$ cơ số (modulo) của bộ đếm là **$9$**."
+      ],
+      "wrongOptionsNote": "Đừng nhầm giữa giá trị đếm lớn nhất ($8$) và cơ số/số trạng thái của bộ đếm ($9$). Giá trị $9$ ($1001$) là trạng thái reset tức thời."
+    }
+  },
+  {
+    "id": "e1-14",
+    "originalCode": "#48ebd2",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Sử dụng các biến đổi đại số Boole cần thiết để tối giản hàm sau:\n$$F(A,B,C) = AB + A(B+C) + B(B+C)$$\n\n*Chú ý cách viết: dùng `'` cho phép NOT, viết dạng tổng các tích theo thứ tự chữ cái `A, A', B, B', C, C'`, không dùng dấu cách (ví dụ: `AB+A'C+BD`).*",
+    "correctAnswer": "AC+B",
+    "acceptedAnswers": ["AC+B", "B+AC"],
+    "placeholder": "Nhập biểu thức tối giản (ví dụ: AC+B)",
+    "explanation": {
+      "summary": "Biểu thức tối giản là **$F = AC + B$** (hoặc $B + AC$).",
+      "theoryRef": "Chương 6 – Mục 6.2: Các định lý và quy tắc biến đổi đại số Boole (luật phân phối, luật lũy đẳng $X+X=X, X\\cdot X=X$, luật hấp thụ $X+XY=X$).",
+      "steps": [
+        "Khai triển các dấu ngoặc theo luật phân phối: $$F = AB + AB + AC + BB + BC$$",
+        "Áp dụng luật lũy đẳng ($AB + AB = AB$ và $BB = B$): $$F = AB + AC + B + BC$$",
+        "Áp dụng luật hấp thụ ($B + AB = B$ và $B + BC = B$): $$F = B(1 + A + C) + AC = B + AC$$",
+        "Viết theo thứ tự chữ cái chuẩn đề bài yêu cầu: **`AC+B`**."
+      ]
+    }
+  },
+  {
+    "id": "e1-15",
+    "originalCode": "#b72041",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 4,
+    "type": "mcq",
+    "question": "Cho mạch khuếch đại Op-Amp lý tưởng như hình dưới đây với các thông số $R_1 = 10\\text{ k}\\Omega$, $R_2 = 25\\text{ k}\\Omega$. Hãy tính hệ số khuếch đại điện áp $A_v = \\dfrac{v_o}{v_i}$ của mạch?",
+    "image": "/images/exam1/q15_opamp_inv.png",
+    "options": [
+      { "id": "A", "text": "$1.0$" },
+      { "id": "B", "text": "$-1.5$" },
+      { "id": "C", "text": "$2.0$" },
+      { "id": "D", "text": "$-2.5$" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** ($-2.5$).",
+      "theoryRef": "Chương 4 – Mục 4.3.1: Mạch khuếch đại đảo (Inverting Amplifier).",
+      "steps": [
+        "Nhận dạng mạch: tín hiệu $v_i$ đưa qua $R_1$ vào đầu vào đảo ($-$), đầu vào không đảo ($+$) nối đất, hồi tiếp âm qua $R_2$ $\\Rightarrow$ đây là **mạch khuếch đại đảo**.",
+        "Áp dụng công thức hệ số khuếch đại điện áp: $$A_v = \\frac{v_o}{v_i} = -\\frac{R_2}{R_1} = -\\frac{25\\text{ k}\\Omega}{10\\text{ k}\\Omega} = -2.5$$"
+      ],
+      "wrongOptionsNote": "Dấu trừ thể hiện tín hiệu ra ngược pha $180^\\circ$ với tín hiệu vào; không nhầm sang công thức khuếch đại không đảo $1 + R_2/R_1 = 3.5$."
+    }
+  },
+  {
+    "id": "e1-16",
+    "originalCode": "#e5da3f",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại vi sai như hình dưới đây với các thông số $R_1 = 40\\text{ k}\\Omega$, $R_2 = 80\\text{ k}\\Omega$, $v_1 = 1\\text{ V}$, $v_2 = 2\\text{ V}$. Điện áp đầu ra $v_o$ là bao nhiêu V?\n\n*(Đáp án viết dưới dạng làm tròn 1 chữ số sau dấu phẩy, ví dụ `0.0`)*",
+    "image": "/images/exam1/q16_opamp_diff.png",
+    "correctAnswer": "2.0",
+    "acceptedAnswers": ["2", "2.0", "2.00"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập giá trị vo (V), ví dụ: 2.0",
+    "explanation": {
+      "summary": "Đáp án đúng là **$v_o = 2.0\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.5: Mạch khuếch đại vi sai (Difference Amplifier).",
+      "steps": [
+        "Mạch khuếch đại vi sai đối xứng có hai cặp điện trở bằng nhau ($R_1 = 40\\text{ k}\\Omega$ và $R_2 = 80\\text{ k}\\Omega$).",
+        "Công thức điện áp đầu ra của mạch khuếch đại vi sai đối xứng: $$v_o = \\frac{R_2}{R_1}(v_2 - v_1)$$",
+        "Thay số: $$v_o = \\frac{80\\text{ k}\\Omega}{40\\text{ k}\\Omega} \\times (2 - 1) = 2 \\times 1 = 2.0\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e1-17",
+    "originalCode": "#15d892",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch transistor phân cực chia áp và mạch tương đương một chiều Thevenin như hình sau. Các thông số gồm: $R_1 = 40\\text{ k}\\Omega$, $R_2 = 20\\text{ k}\\Omega$, $R_C = 2\\text{ k}\\Omega$, $R_E = 1\\text{ k}\\Omega$, $V_{CC} = 10\\text{ V}$, $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$. Hãy tính điện trở tương đương Thevenin $R_{TH}$ và điện áp tương đương Thevenin $V_{TH}$?",
+    "image": "/images/exam1/q17_bjt_thevenin.png",
+    "options": [
+      { "id": "A", "text": "$R_{TH} = 13.3\\text{ k}\\Omega,\\; V_{TH} = 3.3\\text{ V}$" },
+      { "id": "B", "text": "$R_{TH} = 26.7\\text{ k}\\Omega,\\; V_{TH} = 6.7\\text{ V}$" },
+      { "id": "C", "text": "$R_{TH} = 20.0\\text{ k}\\Omega,\\; V_{TH} = 15.0\\text{ V}$" },
+      { "id": "D", "text": "$R_{TH} = 40.0\\text{ k}\\Omega,\\; V_{TH} = 30.0\\text{ V}$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($R_{TH} = 13.3\\text{ k}\\Omega,\\; V_{TH} = 3.3\\text{ V}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.2: Phân cực chia áp và biến đổi tương đương Thevenin.",
+      "steps": [
+        "Tính điện trở tương đương Thevenin (ngắn mạch nguồn $V_{CC}$ xuống đất nên $R_1 \\parallel R_2$): $$R_{TH} = R_1 \\parallel R_2 = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{40 \\times 20}{40 + 20} = \\frac{800}{60} \\approx 13.33\\text{ k}\\Omega \\approx 13.3\\text{ k}\\Omega$$",
+        "Tính điện áp tương đương Thevenin tại điểm phân áp giữa $R_1$ và $R_2$: $$V_{TH} = V_{CC} \\cdot \\frac{R_2}{R_1 + R_2} = 10 \\times \\frac{20}{40 + 20} = \\frac{10}{3} \\approx 3.33\\text{ V} \\approx 3.3\\text{ V}$$"
+      ],
+      "wrongOptionsNote": "Phương án B nhầm $R_1$ thay cho $R_2$ trong công thức chia áp ($V_{TH} = 10 \\times 40/60 = 6.7\\text{ V}$); các phương án C, D có $V_{TH} > V_{CC}$ là vô lý."
+    }
+  },
+  {
+    "id": "e1-18",
+    "originalCode": "#5a8fdd",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Theo quy ước vòng màu điện trở, màu nào trên điện trở tương ứng với giá trị chữ số $4$?",
+    "options": [
+      { "id": "A", "text": "Đỏ" },
+      { "id": "B", "text": "Tím" },
+      { "id": "C", "text": "Vàng" },
+      { "id": "D", "text": "Đen" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Vàng).",
+      "theoryRef": "Chương 1 – Mục 1.1.2: Bảng mã vòng màu điện trở.",
+      "steps": [
+        "Bảng quy ước màu chuẩn (0 đến 9): **Đen (0) – Nâu (1) – Đỏ (2) – Cam (3) – Vàng (4) – Lục (5) – Lam (6) – Tím (7) – Xám (8) – Trắng (9)**.",
+        "Như vậy giá trị $4$ tương ứng với màu **Vàng**."
+      ],
+      "wrongOptionsNote": "Đỏ ứng với $2$; Tím ứng với $7$; Đen ứng với $0$."
+    }
+  },
+  {
+    "id": "e1-19",
+    "originalCode": "#bc29eb",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 7,
+    "type": "mcq",
+    "question": "Hàm logic $Y(D, C, B, A) = \\sum(?)$ được thực hiện bằng cách sử dụng $1$ bộ MUX 8-to-1 như hình dưới đây. Các minterm của hàm $Y$ là gì?",
+    "image": "/images/exam1/q19_mux8.png",
+    "options": [
+      { "id": "A", "text": "$\\sum(2, 3, 4, 5, 9, 10, 11)$" },
+      { "id": "B", "text": "$\\sum(1, 2, 3, 4, 5, 9, 10, 12, 13)$" },
+      { "id": "C", "text": "$\\sum(4, 5, 9, 10, 12, 13)$" },
+      { "id": "D", "text": "$\\sum(8, 9, 10, 11)$" }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** ($\\sum(2, 3, 4, 5, 9, 10, 11)$).",
+      "theoryRef": "Chương 7 – Mục 7.3: Tổng hợp và phân tích hàm Boole bằng bộ chọn kênh MUX 8-1.",
+      "steps": [
+        "Thứ tự trọng số các biến là $(D, C, B, A) = (2^3, 2^2, 2^1, 2^0)$, trong đó $S_2 S_1 S_0 = CBA$ chọn chỉ số ngõ vào $I_k$ ($k \\in \\{0..7\\}$). Khi $D=0$ ta có minterm $m_k$; khi $D=1$ ta có minterm $m_{k+8}$.",
+        "Đọc giá trị từng ngõ vào trên sơ đồ mạch:\n- $I_0 = 0$ (nối GND) $\\Rightarrow$ không có minterm nào.\n- $I_1 = D$ $\\Rightarrow$ bằng $1$ khi $D=1 \\Rightarrow m_{1+8} = m_9$.\n- $I_2 = 1$ $\\Rightarrow$ bằng $1$ với cả $D=0, 1 \\Rightarrow m_2, m_{10}$.\n- $I_3 = 1$ $\\Rightarrow$ bằng $1$ với cả $D=0, 1 \\Rightarrow m_3, m_{11}$.\n- $I_4 = \\overline{D}$ (sau cổng NOT) $\\Rightarrow$ bằng $1$ khi $D=0 \\Rightarrow m_4$.\n- $I_5 = \\overline{D}$ $\\Rightarrow$ bằng $1$ khi $D=0 \\Rightarrow m_5$.\n- $I_6 = 0$, $I_7 = 0$ (nối GND) $\\Rightarrow$ không có minterm.",
+        "Tổng hợp theo thứ tự tăng dần: $Y(D, C, B, A) = \\sum m(2, 3, 4, 5, 9, 10, 11)$."
+      ],
+      "wrongOptionsNote": "Nếu nhầm dây $D$ và $\\overline{D}$ ở $I_1, I_4, I_5$ sẽ ra sai các chỉ số $1, 12, 13$ như ở phương án B và C."
+    }
+  },
+  {
+    "id": "e1-20",
+    "originalCode": "#fc1051",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Cho mạch gồm 3 điện trở mắc song song $R_1 = 560\\ \\Omega$, $R_2 = 270\\ \\Omega$, $R_3 = 330\\ \\Omega$ như hình dưới đây. Đồng hồ đo điện trở hiển thị giá trị $207.6\\ \\Omega$. Với giá trị đo được này, có thể kết luận gì?",
+    "image": "/images/exam1/q20_ohmmeter.png",
+    "options": [
+      { "id": "A", "text": "Điện trở $R_1$ bị hở (hỏng)" },
+      { "id": "B", "text": "Điện trở $R_2$ bị hở (hỏng)" },
+      { "id": "C", "text": "Điện trở $R_3$ bị hở (hỏng)" },
+      { "id": "D", "text": "Không thể kết luận" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Điện trở $R_2$ bị hở / hỏng).",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Mạch điện trở mắc song song và phương pháp dò lỗi mạch.",
+      "steps": [
+        "Nếu cả 3 điện trở hoạt động bình thường: $$R_{td} = \\left(\\frac{1}{560} + \\frac{1}{270} + \\frac{1}{330}\\right)^{-1} \\approx 117.4\\ \\Omega$$",
+        "Giá trị đo được là $207.6\\ \\Omega > 117.4\\ \\Omega$, chứng tỏ có một nhánh bị hở mạch. Kiểm tra từng trường hợp:\n- Nếu $R_1$ hở: $R_2 \\parallel R_3 = \\dfrac{270 \\times 330}{270 + 330} = 148.5\\ \\Omega$.\n- Nếu $R_2$ hở: $R_1 \\parallel R_3 = \\dfrac{560 \\times 330}{560 + 330} = 207.64\\ \\Omega \\approx 207.6\\ \\Omega$ (khớp tuyệt đối!).\n- Nếu $R_3$ hở: $R_1 \\parallel R_2 = \\dfrac{560 \\times 270}{560 + 270} = 182.2\\ \\Omega$.",
+        "Kết luận: điện trở **$R_2$ bị hở (hỏng)**."
+      ]
+    }
+  },
+  {
+    "id": "e1-21",
+    "originalCode": "#f0c484",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Cho mạch chỉnh lưu nửa chu kỳ dùng biến áp tỷ số $3:1$ với điện áp đỉnh sơ cấp $120\\text{ V}$ và tải $R_L = 220\\ \\Omega$ như hình sau. Điện áp cực đại (peak) rơi trên điện trở $R_L$ là bao nhiêu? Giả sử diode có điện áp ngưỡng $V_\\gamma = 0.7\\text{ V}$.",
+    "image": "/images/exam1/q21_rectifier.png",
+    "options": [
+      { "id": "A", "text": "$30\\text{ V}$" },
+      { "id": "B", "text": "$39.3\\text{ V}$" },
+      { "id": "C", "text": "$39.7\\text{ V}$" },
+      { "id": "D", "text": "$40\\text{ V}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($39.3\\text{ V}$).",
+      "theoryRef": "Chương 2 – Mục 2.7.1: Mạch chỉnh lưu nửa chu kỳ (Half-wave Rectifier).",
+      "steps": [
+        "Tính điện áp cực đại phía thứ cấp của máy biến áp có tỷ số vòng dây $N_1 : N_2 = 3 : 1$: $$V_{s(\\text{peak})} = \\frac{V_{p(\\text{peak})}}{3} = \\frac{120\\text{ V}}{3} = 40\\text{ V}$$",
+        "Trong nửa chu kỳ dương, diode dẫn điện và rơi trên nó một điện áp $V_\\gamma = 0.7\\text{ V}$. Vậy điện áp cực đại trên tải $R_L$ là: $$V_{R_L(\\text{peak})} = V_{s(\\text{peak})} - V_\\gamma = 40 - 0.7 = 39.3\\text{ V}$$"
+      ],
+      "wrongOptionsNote": "$40\\text{ V}$ là kết quả khi quên trừ sụt áp $0.7\\text{ V}$ trên diode; $39.7\\text{ V}$ nhầm với diode Ge ($0.3\\text{ V}$)."
+    }
+  },
+  {
+    "id": "e1-22",
+    "originalCode": "#7dd319",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 7,
+    "type": "short_answer",
+    "question": "Hàm $F(A,B) = \\sum(0, 2, 3)$ được thực hiện bằng cách sử dụng một bộ MUX 4-1 như hình trong bài. Trong đó: $I_0, I_1, I_2, I_3$ là các đầu vào; $Y$ (tức $F$) là đầu ra; $X_1, X_0$ là các tín hiệu lựa chọn (ứng với $A, B$; ví dụ khi $X_1 X_0 = 01$ thì $I_1$ được chọn). Các đầu vào nào của bộ 4-to-1 MUX có mức logic $0$?\n\n*Chú ý cách viết: viết theo thứ tự `I0, I1, I2, I3`, không dùng dấu cách (ví dụ: `I0,I2,I3`).*",
+    "image": "/images/exam1/q22_mux4.png",
+    "correctAnswer": "I1",
+    "acceptedAnswers": ["I1", "i1", "I_1"],
+    "placeholder": "Nhập đầu vào có mức logic 0 (ví dụ: I1)",
+    "explanation": {
+      "summary": "Đáp án đúng là **`I1`**.",
+      "theoryRef": "Chương 7 – Mục 7.3: Thực hiện hàm logic bằng bộ chọn kênh MUX 4-1.",
+      "steps": [
+        "Với $2$ biến đầu vào $(A, B)$ nối trực tiếp vào 2 chân chọn $(X_1, X_0)$ của MUX 4-1, mỗi tổ hợp $(A, B)$ chọn đúng một đầu vào $I_k$:",
+        "- $(A,B) = 00$ (minterm $0 \\in F$) $\\Rightarrow I_0 = 1$\n- $(A,B) = 01$ (minterm $1 \\notin F$) $\\Rightarrow I_1 = 0$\n- $(A,B) = 10$ (minterm $2 \\in F$) $\\Rightarrow I_2 = 1$\n- $(A,B) = 11$ (minterm $3 \\in F$) $\\Rightarrow I_3 = 1$",
+        "Do đó chỉ có duy nhất đầu vào **`I1`** mang mức logic $0$."
+      ]
+    }
+  },
+  {
+    "id": "e1-23",
+    "originalCode": "#3e8a52",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Cho mạch transistor BJT phân cực cố định như hình sau. Các thông số gồm: $V_{BE(\\text{on})} = 0.7\\text{ V}$, $\\beta = 100$, $V_{BB} = 6\\text{ V}$, $V_{CC} = 8\\text{ V}$, $R_B = 220\\text{ k}\\Omega$, $R_C = 2\\text{ k}\\Omega$. Giá trị dòng điện tại điểm làm việc $I_{CQ}$ là bao nhiêu?",
+    "image": "/images/exam1/q23_bjt_fixed.png",
+    "options": [
+      { "id": "A", "text": "$3.05\\text{ mA}$" },
+      { "id": "B", "text": "$2.41\\text{ mA}$" },
+      { "id": "C", "text": "$0.32\\text{ mA}$" },
+      { "id": "D", "text": "$2.73\\text{ mA}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($2.41\\text{ mA}$).",
+      "theoryRef": "Chương 3 – Mục 3.3.1: Phân tích một chiều mạch BJT phân cực cố định.",
+      "steps": [
+        "Áp dụng KVL cho vòng B–E (giả sử BJT hoạt động ở chế độ tích cực thuận): $$I_{BQ} = \\frac{V_{BB} - V_{BE(\\text{on})}}{R_B} = \\frac{6 - 0.7}{220\\text{ k}\\Omega} = \\frac{5.3}{220} \\approx 0.02409\\text{ mA} = 24.09\\ \\mu\\text{A}$$",
+        "Tính dòng collector $I_{CQ}$: $$I_{CQ} = \\beta I_{BQ} = 100 \\times 0.02409\\text{ mA} = 2.409\\text{ mA} \\approx 2.41\\text{ mA}$$",
+        "Kiểm chứng chế độ làm việc bằng vòng C–E: $$V_{CEQ} = V_{CC} - I_{CQ} R_C = 8 - 2.409 \\times 2 = 3.182\\text{ V} > V_{CE(\\text{sat})} = 0.2\\text{ V}$$ $\\Rightarrow$ Giả thiết tích cực thuận hoàn toàn đúng!"
+      ],
+      "wrongOptionsNote": "$2.73\\text{ mA}$ là lỗi quên trừ $V_{BE(\\text{on})} = 0.7\\text{ V}$ ($100 \\times 6/220 = 2.73\\text{ mA}$); $3.05\\text{ mA}$ là lỗi cộng nhầm $+0.7\\text{ V}$ ($100 \\times 6.7/220 = 3.05\\text{ mA}$)."
+    }
+  },
+  {
+    "id": "e1-24",
+    "originalCode": "#0af15d",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Cho ký hiệu Flip-flop JK như hình dưới đây. Flip-flop trên đồng bộ theo kiểu gì?",
+    "image": "/images/exam1/q24_ff_jk.png",
+    "options": [
+      { "id": "A", "text": "Đồng bộ mức cao" },
+      { "id": "B", "text": "Đồng bộ mức thấp" },
+      { "id": "C", "text": "Đồng bộ sườn dương" },
+      { "id": "D", "text": "Đồng bộ sườn âm" }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "summary": "Đáp án đúng là **D** (Đồng bộ sườn âm).",
+      "theoryRef": "Chương 8 – Mục 8.2: Quy ước ký hiệu xung đồng hồ (CLK) của Flip-flop.",
+      "steps": [
+        "Quan sát chân `CLK` trên hình vẽ: có **hình tam giác `>`** (biểu thị kích bằng sườn xung – edge-triggered) kết hợp với **vòng tròn đảo `○`** ở phía ngoài.",
+        "Quy ước chuẩn:\n- Chỉ có đường thẳng (không tam giác, không vòng tròn): Đồng bộ mức cao.\n- Chỉ có vòng tròn (không tam giác): Đồng bộ mức thấp.\n- Có tam giác (không vòng tròn): Đồng bộ sườn dương (lên, $0 \\to 1$).\n- Có **vòng tròn + tam giác**: **Đồng bộ sườn âm (xuống, $1 \\to 0$)**."
+      ]
+    }
+  },
+  {
+    "id": "e1-25",
+    "originalCode": "#82ba0c",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "image_mcq",
+    "question": "Cho mạch khuếch đại transistor npn có tụ thoát $C_E$ mắc song song với $R_E$ và các thông số $V_A = 100\\text{ V}$, $\\beta = 180$, $V_{BE(\\text{on})} = 0.7\\text{ V}$ như hình dưới đây. Mạch tín hiệu nhỏ tương đương xoay chiều là mạch nào trong 4 hình sau?",
+    "image": "/images/exam1/q25_circuit.png",
+    "options": [
+      { "id": "A", "text": "Hình A", "image": "/images/exam1/q25_opt_a.png" },
+      { "id": "B", "text": "Hình B", "image": "/images/exam1/q25_opt_b.png" },
+      { "id": "C", "text": "Hình C", "image": "/images/exam1/q25_opt_c.png" },
+      { "id": "D", "text": "Hình D", "image": "/images/exam1/q25_opt_d.png" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **Hình C**.",
+      "theoryRef": "Chương 3 – Mục 3.4.2 & 3.4.5: Các bước vẽ mạch tín hiệu nhỏ xoay chiều (tụ ngắn mạch, nguồn DC nối đất, hiệu ứng Early $r_o$).",
+      "steps": [
+        "**Tụ điện coi như ngắn mạch đối với tín hiệu xoay chiều:** $C_{C1}, C_{C2}$ nối tắt; đặc biệt tụ thoát $C_E$ mắc song song với $R_E$ sẽ **nối tắt điện trở $R_E$ xuống đất** $\\Rightarrow$ trong mạch xoay chiều **không còn $R_E$**, cực E nối trực tiếp xuống đất.",
+        "**Nguồn DC $V^+$ nối đất xoay chiều:** $R_1$ nối song song với $R_2$ ($R_1 \\parallel R_2$), và $R_C$ nối từ cực C xuống đất.",
+        "**Hiệu ứng Early ($V_A = 100\\text{ V} < \\infty$):** Xuất hiện điện trở đầu ra $r_o = V_A / I_{CQ}$ mắc song song giữa cực C và cực E (xuống đất).",
+        "**Chiều nguồn dòng phụ thuộc:** Với BJT npn, nguồn dòng $g_m V_\\pi$ hướng **từ C xuống E** (đi xuống đất). Đối chiếu 4 hình, chỉ có **Hình C** thỏa mãn đầy đủ cả 4 điều kiện trên!"
+      ],
+      "wrongOptionsNote": "Hình A & B còn giữ lại $R_E$ (sai vì có tụ $C_E$ nối tắt) và thiếu $r_o$; Hình A & D còn vẽ ngược chiều mũi tên nguồn dòng $g_m V_\\pi$ (hướng lên trên)."
+    }
+  },
+  {
+    "id": "e1-26",
+    "originalCode": "#f138f0",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Cho mạch chia áp gồm nguồn $120\\text{ V}$, ba điện trở $R_1 = R_2 = R_3 = 10\\text{ k}\\Omega$ và tải $R_L = 330\\text{ k}\\Omega$ như hình dưới đây. Khi công tắc để ở vị trí $V_1$ (nối với điểm $A$), điện áp tại điểm $B$ là bao nhiêu?",
+    "image": "/images/exam1/q26_divider.png",
+    "options": [
+      { "id": "A", "text": "$120\\text{ V}$" },
+      { "id": "B", "text": "$80.0\\text{ V}$" },
+      { "id": "C", "text": "$78.4\\text{ V}$" },
+      { "id": "D", "text": "$79.6\\text{ V}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($80.0\\text{ V}$).",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Mạch phân áp có tải và không tải.",
+      "steps": [
+        "Khi công tắc ở vị trí **$V_1$**, tải $R_L = 330\\text{ k}\\Omega$ được nối trực tiếp từ điểm $A$ (nguồn áp lý tưởng $+120\\text{ V}$) xuống đất.",
+        "Do đó $R_L$ mắc song song với toàn bộ nhánh $(R_1 + R_2 + R_3)$ và **không ảnh hưởng đến mạch chia áp** tại các nút $B, C$!",
+        "Áp dụng công thức chia áp cho nhánh $R_1, R_2, R_3$ mắc nối tiếp: $$V_B = 120\\text{ V} \\times \\frac{R_2 + R_3}{R_1 + R_2 + R_3} = 120 \\times \\frac{10 + 10}{10 + 10 + 10} = 120 \\times \\frac{2}{3} = 80.0\\text{ V}$$"
+      ],
+      "wrongOptionsNote": "Đáp án $78.4\\text{ V}$ là điện áp tại $B$ nếu công tắc gạt sang vị trí $V_2$ (lúc đó $R_L$ mới mắc song song với $R_2 + R_3$: $120 \\times (20 \\parallel 330)/(10 + 20 \\parallel 330) = 78.4\\text{ V}$). Hãy đọc kỹ đề hỏi vị trí $V_1$!"
+    }
+  },
+  {
+    "id": "e1-27",
+    "originalCode": "#348dbd",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Transistor BJT là gì?",
+    "options": [
+      { "id": "A", "text": "Một loại linh kiện điện tử cho phép dòng điện chạy theo một chiều" },
+      { "id": "B", "text": "Một loại linh kiện bán dẫn có khả năng khuếch đại tín hiệu" },
+      { "id": "C", "text": "Một loại tụ điện" },
+      { "id": "D", "text": "Một loại điện trở" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Một loại linh kiện bán dẫn có khả năng khuếch đại tín hiệu).",
+      "theoryRef": "Chương 3 – Mục 3.1 & 3.5: Khái niệm và ứng dụng của transistor lưỡng cực BJT.",
+      "steps": [
+        "Transistor lưỡng cực (BJT – Bipolar Junction Transistor) là **linh kiện bán dẫn chủ động 3 cực (B, C, E)** có khả năng **khuếch đại tín hiệu** (khi ở vùng tích cực thuận) và hoạt động như khóa chuyển mạch điện tử (khi ở vùng khóa/bão hòa)."
+      ],
+      "wrongOptionsNote": "Phương án A là mô tả của Diode; C và D là linh kiện thụ động."
+    }
+  },
+  {
+    "id": "e1-28",
+    "originalCode": "#71ce45",
+    "sourceFile": "[studocu.com] - Bài thi trắc nghiệm đề thi thử cuối kỳ số 1 (không set thời gian) 2024.1.pdf",
+    "examId": "exam1_20241",
+    "examName": "Đề thi thử Cuối kỳ số 1 (2024.1)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "*(Câu #71ce45 – Khôi phục đầy đủ từ hình mạch gốc trang 17 bị cắt chữ khi xuất PDF)* Cho mạch điện gồm 4 điện trở giống nhau $R_1, R_2, R_3, R_4$ mắc nối tiếp vào nguồn một chiều $20\\text{ V}$ như hình vẽ. Dùng vôn kế đo hai bước: **Bước 1** đo tổng điện áp trên $(R_1 + R_2)$ được $6.67\\text{ V}$; **Bước 2** đo điện áp trên riêng $R_1$ được $0\\text{ V}$. Có thể kết luận lỗi nào đã xảy ra trong mạch?",
+    "image": "/images/exam1/q28_troubleshoot.png",
+    "options": [
+      { "id": "A", "text": "Điện trở $R_1$ bị ngắn mạch (chập mạch)" },
+      { "id": "B", "text": "Điện trở $R_1$ bị hở mạch (đứt)" },
+      { "id": "C", "text": "Điện trở $R_2$ bị ngắn mạch (chập mạch)" },
+      { "id": "D", "text": "Mạch hoạt động bình thường" }
+    ],
+    "correctAnswer": "A",
+    "systemKeyNote": "Lưu ý PDF gốc: Câu #71ce45 ở trang 16–17 bị cắt phần chữ và câu 29–31 bị cắt mất khi sinh viên in trang web ra PDF; ảnh mạch 600×508 gốc vẫn nguyên vẹn trong PDF và đã được khôi phục câu hỏi chuẩn theo giáo trình Floyd.",
+    "explanation": {
+      "summary": "Đáp án đúng là **A** (Điện trở $R_1$ bị ngắn mạch / chập mạch).",
+      "theoryRef": "Chương 1 – Mục 1.1.3: Phân áp trên mạch nối tiếp và chẩn đoán sự cố ngắn mạch/hở mạch.",
+      "steps": [
+        "Nếu mạch gồm 4 điện trở giống nhau hoạt động bình thường với nguồn $20\\text{ V}$, mỗi điện trở sẽ chịu $20 / 4 = 5\\text{ V}$, nên tổng áp trên $(R_1 + R_2)$ phải bằng $10\\text{ V}$.",
+        "Thực tế **Bước 1** đo được $V_{R_1 + R_2} = 6.67\\text{ V} = \\dfrac{20\\text{ V}}{3}$ $\\Rightarrow$ trong mạch chỉ còn **3 điện trở** đang chia đều điện áp $20\\text{ V}$, tức có đúng $1$ điện trở bị **ngắn mạch** ($R = 0\\ \\Omega$).",
+        "**Bước 2** đo riêng hai đầu $R_1$ thu được $V_{R_1} = 0\\text{ V}$ trong khi vẫn có dòng chạy qua mạch (vì Bước 1 có áp $6.67\\text{ V}$ trên $R_2$) $\\Rightarrow$ chắc chắn **$R_1$ bị ngắn mạch**!"
+      ],
+      "wrongOptionsNote": "Nếu $R_1$ bị hở mạch thì không có dòng chạy qua mạch, điện áp đo hai đầu $R_1$ sẽ bằng toàn bộ điện áp nguồn $20\\text{ V}$ chứ không phải $0\\text{ V}$."
+    }
+  }
+]

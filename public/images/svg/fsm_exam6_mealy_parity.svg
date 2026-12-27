@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190"><style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .lbl { font-size: 14px; font-weight: 600; }
+  .sm { font-size: 12px; }
+  .math { font-style: italic; font-family: 'Times New Roman', serif; font-size: 16px; }
+  .wire { stroke: #0f172a; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .thin { stroke: #334155; stroke-width: 1.5; fill: none; }
+  .box { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; }
+  .accent { stroke: #2563eb; stroke-width: 2; fill: none; }
+  .dot { fill: #0f172a; }
+</style>
+  <defs><marker id="arr4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e293b"/></marker></defs>
+  <rect width="460" height="190" fill="#ffffff" rx="8"/>
+  <text x="230" y="24" text-anchor="middle" class="lbl">Sơ đồ trạng thái Mealy – Kiểm tra tính chẵn lẻ chuỗi bit (X / Z)</text>
+  <circle cx="135" cy="112" r="36" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="135" y="108" text-anchor="middle" class="lbl">S0 (Chẵn)</text><text x="135" y="124" text-anchor="middle" class="sm">Q = 0</text>
+  <circle cx="335" cy="112" r="36" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="335" y="108" text-anchor="middle" class="lbl">S1 (Lẻ)</text><text x="335" y="124" text-anchor="middle" class="sm">Q = 1</text>
+  <line x1="35" y1="112" x2="96" y2="112" stroke="#1e293b" stroke-width="2" marker-end="url(#arr4)"/><text x="42" y="103" class="sm">Reset</text>
+  <path d="M167,92 Q235,54 303,92" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arr4)"/><text x="235" y="67" text-anchor="middle" class="lbl">1 / 1</text>
+  <path d="M303,132 Q235,170 167,132" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arr4)"/><text x="235" y="168" text-anchor="middle" class="lbl">1 / 0</text>
+  <path d="M115,80 C95,40 175,40 155,80" fill="none" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr4)"/><text x="135" y="48" text-anchor="middle" class="sm">0 / 0</text>
+  <path d="M315,80 C295,40 375,40 355,80" fill="none" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr4)"/><text x="335" y="48" text-anchor="middle" class="sm">0 / 1</text>
+</svg>

@@ -1,0 +1,624 @@
+[
+  {
+    "id": "e5-01",
+    "originalCode": "Câu 1",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Chất bán dẫn loại nào thì có hạt dẫn đa số là lỗ trống?",
+    "options": [
+      { "id": "A", "text": "Loại n" },
+      { "id": "B", "text": "Cả loại n và loại p" },
+      { "id": "C", "text": "Loại p" },
+      { "id": "D", "text": "Không có đáp án đúng" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Loại p).",
+      "theoryRef": "Chương 2 – Mục 2.1.2: Chất bán dẫn pha tạp loại p và loại n.",
+      "steps": [
+        "Chất bán dẫn **loại p** (pha tạp nguyên tố hóa trị III như Bo, Nhôm, Gali) thiếu electron liên kết nên tạo ra mật độ **lỗ trống** rất lớn — lỗ trống là hạt dẫn đa số (còn electron là hạt dẫn thiểu số)."
+      ]
+    }
+  },
+  {
+    "id": "e5-02",
+    "originalCode": "Câu 2",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 2,
+    "type": "mcq",
+    "question": "Một lớp tiếp giáp p–n có hàng rào thế năng (barrier potential) khoảng $0.7\\text{ V}$. Cách nào sau đây có thể **giảm** hàng rào thế năng của lớp tiếp giáp p–n này còn khoảng $0.6\\text{ V}$?",
+    "options": [
+      { "id": "A", "text": "Tăng điện áp phân cực thuận cho lớp tiếp giáp" },
+      { "id": "B", "text": "Tăng nhiệt độ cho lớp tiếp giáp" },
+      { "id": "C", "text": "Giảm nhiệt độ cho lớp tiếp giáp" },
+      { "id": "D", "text": "Giảm điện áp phân cực thuận cho lớp tiếp giáp" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Tăng nhiệt độ cho lớp tiếp giáp).",
+      "theoryRef": "Chương 2 – Mục 2.2 & 2.3: Ảnh hưởng của nhiệt độ đến hàng rào thế năng (điện áp ngưỡng $V_\\gamma$) của tiếp giáp p–n.",
+      "steps": [
+        "Hàng rào thế năng nội tại của tiếp giáp p–n (Si) **giảm tuyến tính khi nhiệt độ tăng**, với hệ số nhiệt khoảng **$-2\\text{ mV}/^\\circ\\text{C}$** (tăng $50^\\circ\\text{C}$ làm $V_\\gamma$ giảm khoảng $0.1\\text{ V}$, từ $0.7\\text{ V}$ xuống $0.6\\text{ V}$).",
+        "Nguyên nhân vật lý: nhiệt độ cao sinh ra nhiều cặp electron–lỗ trống nội sinh ($n_i$ tăng mạnh), làm giảm thế tiếp xúc $V_{bi} = V_T \\ln(N_A N_D / n_i^2)$."
+      ]
+    }
+  },
+  {
+    "id": "e5-03",
+    "originalCode": "Câu 3",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 2,
+    "type": "true_false",
+    "question": "Phát biểu sau đây Đúng hay Sai: *\"Về mặt lý thuyết, nếu một diode có điện áp phân cực thuận luôn ổn định ở một mức nào đó (ví dụ $0.7\\text{ V}$), thì diode đó có thể sử dụng được như một nguồn điện một chiều.\"*",
+    "options": [
+      { "id": "True", "text": "Đúng" },
+      { "id": "False", "text": "Sai" }
+    ],
+    "correctAnswer": "False",
+    "explanation": {
+      "summary": "Đáp án đúng là **Sai**.",
+      "theoryRef": "Chương 2 – Mục 2.4: Mô hình sụt áp hằng $V_\\gamma$ của diode khi dẫn điện.",
+      "steps": [
+        "Diode là phần tử **tiêu thụ năng lượng** (sụt áp $0.7\\text{ V}$ chỉ xuất hiện khi có nguồn ngoài cấp dòng phân cực thuận đi qua nó).",
+        "Trong mô hình tuyến tính từng đoạn, ta thay diode bằng một ký hiệu nguồn áp $0.7\\text{ V}$ chỉ để **mô phỏng độ sụt áp** chống lại dòng điện; bản thân diode không thể tự sinh năng lượng để đóng vai trò một nguồn điện một chiều độc lập."
+      ]
+    }
+  },
+  {
+    "id": "e5-04",
+    "originalCode": "Câu 4",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 2,
+    "type": "true_false",
+    "duplicateOf": "e2-14",
+    "question": "Cho mạch điện như hình vẽ (chú ý: giá trị điện áp $V$ là giá trị tuyệt đối). Với các giá trị $V = 100\\text{ V}$, $R = 56\\ \\Omega$ thì diode $D$ phân cực thuận. Phát biểu trên là Đúng hay Sai?",
+    "image": "/images/exam5/q04_diode.png",
+    "options": [
+      { "id": "True", "text": "Đúng" },
+      { "id": "False", "text": "Sai" }
+    ],
+    "correctAnswer": "True",
+    "explanation": {
+      "summary": "Đáp án đúng là **Đúng**.",
+      "theoryRef": "Chương 2 – Mục 2.3: Xác định trạng thái phân cực thuận/ngược của diode.",
+      "steps": [
+        "Cực dương ($+$) của nguồn $V$ ở bên phải đẩy dòng qua $R$ xuống đất (GND), sau đó đi từ đất **lên qua diode $D$** (từ Anode sang Cathode) rồi về cực âm ($-$) bên trái.",
+        "Chiều dòng điện khớp chiều mũi tên diode $\\Rightarrow$ diode $D$ **phân cực thuận**."
+      ]
+    }
+  },
+  {
+    "id": "e5-05",
+    "originalCode": "Câu 5",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 1,
+    "type": "mcq",
+    "question": "Đơn vị của điện trở là gì?",
+    "options": [
+      { "id": "A", "text": "Joule" },
+      { "id": "B", "text": "Ohm" },
+      { "id": "C", "text": "Watt" },
+      { "id": "D", "text": "Coulomb" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Ohm, ký hiệu $\\Omega$).",
+      "theoryRef": "Chương 1 – Mục 1.1: Khái niệm và đơn vị điện trở.",
+      "steps": [
+        "Trong hệ đơn vị SI: Điện trở đo bằng **Ohm ($\\Omega$)**; Joule (J) là đơn vị năng lượng/công; Watt (W) là đơn vị công suất; Coulomb (C) là đơn vị điện tích."
+      ]
+    }
+  },
+  {
+    "id": "e5-06",
+    "originalCode": "Câu 6",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 1,
+    "type": "short_answer",
+    "question": "Các nguồn một chiều $E_1 = 8.2\\text{ V}$, $E_2 = 5.6\\text{ V}$, $E_3 = 15.3\\text{ V}$ mắc như hình bên dưới. Biết rằng $V_{AB} = V_A - V_B$ và $V_{CD} = V_C - V_D$. Giá trị của $V_{CD}$ là bao nhiêu (đơn vị V)?\n\n*Chú ý: làm tròn 1 chữ số sau dấu phẩy (có dấu).*",
+    "image": "/images/exam5/q06_sources.png",
+    "correctAnswer": "-15.3",
+    "acceptedAnswers": ["-15.3", "-15.30"],
+    "unit": "V",
+    "numericTolerance": 0.05,
+    "placeholder": "Nhập V_CD (V), ví dụ: -15.3",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$V_{CD} = -15.3\\text{ V}$**.",
+      "theoryRef": "Chương 1 – Mục 1.1: Hiệu điện thế giữa hai điểm và cực tính nguồn áp một chiều.",
+      "steps": [
+        "Quan sát nhánh nối giữa điểm $C$ và điểm $D$: nguồn $E_3 = 15.3\\text{ V}$ có **cực âm ($-$) nối với điểm $C$** và **cực dương ($+$) nối với điểm $D$**.",
+        "Do đó $V_D - V_C = +E_3 = 15.3\\text{ V}$, suy ra: $$V_{CD} = V_C - V_D = -E_3 = -15.3\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e5-07",
+    "originalCode": "Câu 7",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 1,
+    "type": "mcq",
+    "duplicateOf": "e2-20",
+    "question": "Trong mạch điện sau, giá trị điện áp $V$ rơi trên điện trở $2\\text{ k}\\Omega$ là bao nhiêu?",
+    "image": "/images/exam5/q07_voltage.png",
+    "options": [
+      { "id": "A", "text": "$12\\text{ V}$" },
+      { "id": "B", "text": "$24\\text{ V}$" },
+      { "id": "C", "text": "$32\\text{ V}$" },
+      { "id": "D", "text": "$8\\text{ V}$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($24\\text{ V}$).",
+      "theoryRef": "Chương 1 – Mục 1.1: Điện thế nút trong mạch điện.",
+      "steps": [
+        "Đầu dưới ($+$) của điện trở $2\\text{ k}\\Omega$ nối trực tiếp với nút $+24\\text{ V}$, đầu trên ($-$) nối trực tiếp với GND ($0\\text{ V}$).",
+        "Vậy $V = 24\\text{ V} - 0\\text{ V} = 24\\text{ V}$."
+      ]
+    }
+  },
+  {
+    "id": "e5-08",
+    "originalCode": "Câu 8",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 3,
+    "type": "mcq",
+    "question": "Mạch transistor pnp trong hình sau đây được gọi là mạch gì?",
+    "image": "/images/exam5/q08_bjt_cc.png",
+    "options": [
+      { "id": "A", "text": "Mạch E chung" },
+      { "id": "B", "text": "Mạch C chung" },
+      { "id": "C", "text": "Mạch B chung" },
+      { "id": "D", "text": "Không có đáp án đúng" }
+    ],
+    "correctAnswer": "A",
+    "systemKeyNote": "Mâu thuẫn với đáp án Moodle cũ: Hệ thống Moodle 2022.1 chấm đáp án B (Mạch C chung), nhưng trên hình vẽ đây là transistor pnp có cực E nối trực tiếp vào nguồn +V_CC (đất xoay chiều) chung cho cả vòng B-E và C-E, đầu ra lấy ở cực C (R_C) ⇒ theo giáo trình Neamen & Lecture Note Chương 3, đây là MẠCH E CHUNG (Common-Emitter pnp)!",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo bài giảng:** **A (Mạch E chung với transistor pnp)**. *(Đáp án lưu trên hệ thống Moodle cũ 2022.1: B – Mạch C chung.)*",
+      "theoryRef": "Chương 3 – Mục 3.2 & Bài tập 3.1 (Hình 3.24): Mạch E chung dùng transistor pnp.",
+      "steps": [
+        "**Phân tích chuẩn theo bài giảng:** Transistor trên hình có mũi tên hướng **vào** cực Base ở phía trên $\\Rightarrow$ đây là **transistor pnp**, cực trên là **Emitter ($E$)** nối trực tiếp với nguồn chung $+V_{CC}$ (tương đương đất xoay chiều), cực dưới là **Collector ($C$)** nối qua $R_C$ xuống đất.",
+        "Cả vòng đầu vào (B–E với $V_{BB}, R_B$) và vòng đầu ra (C–E với $V_{CC}, R_C$) đều dùng chung cực Emitter ($E$) $\\Rightarrow$ đây là **Mạch E chung** (giống hệt Hình 3.24 trong Bài giảng!).",
+        "**Ghi chú về đáp án hệ thống cũ:** Hệ thống Moodle 2022.1 gán đáp án là **B (Mạch C chung)** do nhầm lẫn khi thấy cực Collector nằm phía dưới nối qua $R_C$ xuống đất (hoặc nhầm với cấu hình Emitter Follower)."
+      ]
+    }
+  },
+  {
+    "id": "e5-09",
+    "originalCode": "Câu 9",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Để thực hiện phân tích một chiều, mạch khuếch đại npn được chuyển thành mạch tương đương Thevenin như hình sau. Biết: $R_{TH} = 38.6\\text{ k}\\Omega$, $V_{TH} = 3.8\\text{ V}$, $R_C = 2\\text{ k}\\Omega$, $R_E = 1.8\\text{ k}\\Omega$, $V_{CC} = 14\\text{ V}$, $\\beta = 130$, $V_{BE(\\text{on})} = 0.7\\text{ V}$. Hãy tính điện áp $V_{CEQ}$ (đơn vị V)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam5/q09_bjt_dc.png",
+    "correctAnswer": "8.399",
+    "acceptedAnswers": ["8.399", "8.40", "8.4"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập V_CEQ (V), ví dụ: 8.399",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$V_{CEQ} = 8.399\\text{ V}$**.",
+      "theoryRef": "Chương 3 – Mục 3.3.2: Phân tích DC mạch phân cực chia áp.",
+      "steps": [
+        "Tính $I_B$: $$I_B = \\frac{V_{TH} - V_{BE(\\text{on})}}{R_{TH} + (1 + \\beta)R_E} = \\frac{3.8 - 0.7}{38.6 + 131 \\times 1.8} = \\frac{3.1}{274.4} = 0.011297\\text{ mA}$$",
+        "Tính $I_C$ và $I_E$: $$I_C = 130 \\times 0.011297 = 1.4687\\text{ mA},\\quad I_E = 131 \\times 0.011297 = 1.4800\\text{ mA}$$",
+        "Tính $V_{CEQ}$: $$V_{CEQ} = V_{CC} - I_C R_C - I_E R_E = 14 - 1.4687 \\times 2 - 1.4800 \\times 1.8 = 14 - 2.9373 - 2.6639 = 8.3988\\text{ V} \\approx 8.399\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e5-10",
+    "originalCode": "Câu 10",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) với $V_A = \\infty$, $V_T = 0.026\\text{ V}$, $\\beta = 160$, $R_E = 1.6\\text{ k}\\Omega$, $R_1 \\parallel R_2 = 16.6\\text{ k}\\Omega$, $R_S = 1.3\\text{ k}\\Omega$, $R_C = 1.6\\text{ k}\\Omega$. Từ phân tích một chiều tìm được $I_{CQ} = 1.2\\text{ mA}$ và $V_{CEQ} = 5.2\\text{ V}$ (tích cực thuận). Hãy tính hệ số điện dẫn truyền $g_m$ (đơn vị $\\text{mA/V}$)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam5/q10_bjt_ac.png",
+    "correctAnswer": "46.154",
+    "acceptedAnswers": ["46.154", "46.15"],
+    "unit": "mA/V",
+    "numericTolerance": 0.02,
+    "placeholder": "Nhập gm (mA/V), ví dụ: 46.154",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$g_m = 46.154\\text{ mA/V}$**.",
+      "theoryRef": "Chương 3 – Mục 3.4.3: Các tham số mô hình $\\pi$-lai ($g_m = I_{CQ}/V_T$).",
+      "steps": [
+        "Áp dụng công thức hệ số điện dẫn truyền $g_m$: $$g_m = \\frac{I_{CQ}}{V_T} = \\frac{1.2\\text{ mA}}{0.026\\text{ V}} = 46.1538\\text{ mA/V} \\approx 46.154\\text{ mA/V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e5-11",
+    "originalCode": "Câu 11",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 3,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại transistor npn ở hình (a) với $V_A = \\infty$, $V_T = 0.026\\text{ V}$, $\\beta = 160$, $R_E = 2\\text{ k}\\Omega$, $R_1 \\parallel R_2 = 16.6\\text{ k}\\Omega$, $R_S = 1.8\\text{ k}\\Omega$, $R_C = 1.8\\text{ k}\\Omega$. Từ phân tích một chiều tìm được $I_{CQ} = 4.3\\text{ mA}$ và $V_{CEQ} = 6.6\\text{ V}$ (tích cực thuận). Hãy tính hệ số khuếch đại điện áp $A_v = \\dfrac{v_o}{v_S}$?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam5/q11_bjt_ac.png",
+    "correctAnswer": "-0.800",
+    "acceptedAnswers": ["-0.800", "-0.80", "-0.8", "-0.801", "-37.509"],
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập Av (ví dụ: -0.800)",
+    "systemKeyNote": "Phát hiện lỗi công thức hệ thống Moodle 2022.1: Theo đúng mạch hình (b) có R_E = 2 kΩ (không có tụ thoát C_E), kết quả chính xác phải là Av = −0.800 (vì |Av| < R_C/R_E = 1.8/2 = 0.9!). Hệ thống Moodle cũ bị lỗi công thức chấm −37.509. App chấp nhận kết quả chuẩn −0.800 (và có ghi chú đối chiếu −37.509).",
+    "explanation": {
+      "summary": "**Phân tích chuẩn theo mạch hình (b):** **$A_v = -0.800$** (tính chính xác $-0.8005$). *(Đáp án trên hệ thống Moodle cũ bị lỗi công thức là `-37.509`.)*",
+      "theoryRef": "Chương 3 – Mục 3.4.4: Mạch khuếch đại E chung có $R_E$ không mắc tụ thoát $C_E$.",
+      "steps": [
+        "**Bước 1 – Tính tham số $\\pi$-lai:** $$g_m = \\frac{4.3}{0.026} = 165.385\\text{ mA/V},\\quad r_\\pi = \\frac{160}{165.385} = 0.9674\\text{ k}\\Omega$$",
+        "**Bước 2 – Tính $R_{ib}$ và $R_i$:** $$R_{ib} = r_\\pi + (1 + \\beta)R_E = 0.9674 + 161 \\times 2 = 322.967\\text{ k}\\Omega$$ $$R_i = (R_1 \\parallel R_2) \\parallel R_{ib} = \\frac{16.6 \\times 322.967}{16.6 + 322.967} = 15.7885\\text{ k}\\Omega$$",
+        "**Bước 3 – Tính $A_v = \\dfrac{v_o}{v_S}$:** $$A_v = -\\frac{\\beta R_C}{R_{ib}} \\cdot \\frac{R_i}{R_i + R_S} = -\\frac{160 \\times 1.8}{322.967} \\cdot \\frac{15.7885}{15.7885 + 1.8} = -0.8917 \\times 0.8977 = -0.8005 \\approx -0.800$$",
+        "**Kiểm chứng nhanh:** Mạch E chung có $R_E$ không thoát tụ luôn có $|A_v| < \\dfrac{R_C}{R_E} = \\dfrac{1.8}{2} = 0.9$, nên kết quả `-37.509` của Moodle cũ là hoàn toàn sai về mặt vật lý (do lỗi công thức cài đặt ngân hàng câu hỏi năm 2022.1)."
+      ]
+    }
+  },
+  {
+    "id": "e5-12",
+    "originalCode": "Câu 12",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 4,
+    "type": "true_false",
+    "question": "Trở kháng đầu ra của một khuếch đại thuật toán (Op-Amp) lý tưởng bằng $0$. Phát biểu trên là Đúng hay Sai?",
+    "options": [
+      { "id": "True", "text": "Đúng" },
+      { "id": "False", "text": "Sai" }
+    ],
+    "correctAnswer": "True",
+    "explanation": {
+      "summary": "Đáp án đúng là **Đúng**.",
+      "theoryRef": "Chương 4 – Mục 4.2: Các tham số lý tưởng của Op-Amp.",
+      "steps": [
+        "Op-Amp lý tưởng có trở kháng đầu vào $R_i = \\infty$, hệ số khuếch đại vòng hở $A_{OL} = \\infty$ và **trở kháng đầu ra $R_o = 0$**."
+      ]
+    }
+  },
+  {
+    "id": "e5-13",
+    "originalCode": "Câu 13",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại vi sai như hình vẽ với $R_1 = R_3 = 10\\text{ k}\\Omega$, $R_2 = R_4 = 43\\text{ k}\\Omega$, điện áp đầu vào $v_1 = 1.3\\text{ V}$, $v_2 = 1.9\\text{ V}$. Hãy tìm điện áp đầu ra $v_o$ (đơn vị V)?\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam5/q13_opamp_diff.png",
+    "correctAnswer": "2.580",
+    "acceptedAnswers": ["2.580", "2.58"],
+    "unit": "V",
+    "numericTolerance": 0.005,
+    "placeholder": "Nhập vo (V), ví dụ: 2.580",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$v_o = 2.580\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.5: Mạch khuếch đại vi sai đối xứng.",
+      "steps": [
+        "Vì $R_1 = R_3 = 10\\text{ k}\\Omega$ và $R_2 = R_4 = 43\\text{ k}\\Omega$, công thức đơn giản hóa thành: $$v_o = \\frac{R_2}{R_1}(v_2 - v_1) = \\frac{43}{10}(1.9 - 1.3) = 4.3 \\times 0.6 = 2.580\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e5-14",
+    "originalCode": "Câu 14",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 4,
+    "type": "short_answer",
+    "question": "Cho mạch khuếch đại cộng không đảo như hình vẽ, tìm giá trị điện áp đầu ra $v_o$ (đơn vị V) biết: $R_1 = 14\\text{ k}\\Omega$, $R_2 = 8\\text{ k}\\Omega$, $R_3 = 7\\text{ k}\\Omega$, $R_4 = 5.9\\text{ k}\\Omega$, $v_{I1} = 23.2\\text{ V}$, $v_{I2} = 9\\text{ V}$.\n\n*Chú ý: làm tròn đến 3 chữ số sau dấu phẩy.*",
+    "image": "/images/exam5/q14_opamp_noninv.png",
+    "correctAnswer": "24.349",
+    "acceptedAnswers": ["24.349"],
+    "unit": "V",
+    "numericTolerance": 0.01,
+    "placeholder": "Nhập vo (V), ví dụ: 24.349",
+    "explanation": {
+      "summary": "Đáp án chính xác: **$v_o = 24.349\\text{ V}$**.",
+      "theoryRef": "Chương 4 – Mục 4.3.2 & Bài tập 4.4: Mạch khuếch đại cộng không đảo (phương pháp xếp chồng / định lý Millman).",
+      "steps": [
+        "**Bước 1 – Tính điện áp tại cực không đảo $v_+$ (vì $i_+ = 0$):** $$v_+ = \\frac{\\dfrac{v_{I1}}{R_3} + \\dfrac{v_{I2}}{R_4}}{\\dfrac{1}{R_3} + \\dfrac{1}{R_4}} = \\frac{R_4 v_{I1} + R_3 v_{I2}}{R_3 + R_4} = \\frac{5.9 \\times 23.2 + 7 \\times 9}{7 + 5.9} = \\frac{136.88 + 63}{12.9} = 15.4946\\text{ V}$$",
+        "**Bước 2 – Tính điện áp đầu ra $v_o$ theo mạch khuếch đại không đảo:** $$v_o = \\left(1 + \\frac{R_2}{R_1}\\right) v_+ = \\left(1 + \\frac{8}{14}\\right) \\times 15.4946 = \\frac{22}{14} \\times 15.4946 = 24.3486\\text{ V} \\approx 24.349\\text{ V}$$"
+      ]
+    }
+  },
+  {
+    "id": "e5-15",
+    "originalCode": "Câu 15",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 5,
+    "type": "short_answer",
+    "question": "Số nhị phân tương đương của số bát phân $(374.26)_8$ là bao nhiêu?\n\n*(Đáp án viết theo dạng không có chữ số `0` vô nghĩa ở đầu/cuối, ví dụ: `1010.110011`.)*",
+    "correctAnswer": "11111100.01011",
+    "acceptedAnswers": ["11111100.01011", "011111100.010110", "11111100.010110"],
+    "placeholder": "Nhập số nhị phân (ví dụ: 11111100.01011)",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`11111100.01011`**.",
+      "theoryRef": "Chương 5 – Mục 5.2: Chuyển đổi giữa hệ bát phân (cơ số 8) và hệ nhị phân (cơ số 2).",
+      "steps": [
+        "Thay mỗi chữ số bát phân bằng đúng **3 bit nhị phân**:\n- $3_8 = 011_2$\n- $7_8 = 111_2$\n- $4_8 = 100_2$\n- $2_8 = 010_2$\n- $6_8 = 110_2$",
+        "Ghép lại: $(374.26)_8 = (011\\,111\\,100\\, . \\,010\\,110)_2$. Bỏ số `0` vô nghĩa ở đầu phần nguyên và cuối phần thập phân: **`11111100.01011`**."
+      ]
+    }
+  },
+  {
+    "id": "e5-16",
+    "originalCode": "Câu 16",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 8,
+    "type": "mcq",
+    "duplicateOf": "e1-07",
+    "question": "Cần thiết kế một bộ đếm nhị phân không đồng bộ, có khả năng đếm sản phẩm trên băng chuyền. Mỗi lần $1$ sản phẩm đi qua $1$ điểm cố định, $1$ xung sẽ được tạo ra đưa vào xung đồng hồ. Nếu số lượng sản phẩm cần đếm tối đa là $500$ thì cần tối thiểu bao nhiêu Flip-flop?",
+    "options": [
+      { "id": "A", "text": "$11$" },
+      { "id": "B", "text": "$10$" },
+      { "id": "C", "text": "$9$" },
+      { "id": "D", "text": "$8$" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** ($9$ Flip-flop).",
+      "theoryRef": "Chương 8 – Mục 8.4: Tính số Flip-flop của bộ đếm nhị phân.",
+      "steps": [
+        "Cần $2^n - 1 \\ge 500 \\Leftrightarrow 2^n \\ge 501$. Vì $2^8 = 256 < 501 < 512 = 2^9$ nên cần tối thiểu **$9$** Flip-flop."
+      ]
+    }
+  },
+  {
+    "id": "e5-17",
+    "originalCode": "Câu 17",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Hãy tối giản hàm Boole 5 biến:\n$$F(A,B,C,D,E) = \\sum m(0, 1, 9, 11, 13, 15, 16, 17, 20, 21, 25, 26, 27, 30, 31)$$\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự `A, A', B, B', C, C', D, D', E, E'`, không dấu cách.*",
+    "correctAnswer": "ABD+AB'D'+A'BE+B'C'D'+C'D'E",
+    "acceptedAnswers": [
+      "ABD+AB'D'+A'BE+B'C'D'+C'D'E",
+      "ABD+AB'D'+A'BE+BC'E+B'C'D'"
+    ],
+    "placeholder": "Nhập biểu thức tối giản 5 biến",
+    "explanation": {
+      "summary": "Đáp án chuẩn (Moodle): **`ABD+AB'D'+A'BE+B'C'D'+C'D'E`** *(biểu thức tương đương: `ABD+AB'D'+A'BE+BC'E+B'C'D'`)*. ",
+      "theoryRef": "Chương 6 – Mục 6.5: Bìa Karnaugh 5 biến (hai lớp $A=0$ và $A=1$).",
+      "steps": [
+        "Gom các nhóm lớn nhất trên bìa K-map 5 biến $(A,B,C,D,E)$:\n- Nhóm 4 ô $\\{26, 27, 30, 31\\}$ $\\Rightarrow ABD$\n- Nhóm 4 ô $\\{16, 17, 20, 21\\}$ $\\Rightarrow AB'D'$\n- Nhóm 4 ô $\\{9, 11, 13, 15\\}$ $\\Rightarrow A'BE$\n- Nhóm 4 ô $\\{0, 1, 16, 17\\}$ $\\Rightarrow B'C'D'$\n- Để phủ minterm còn lại $m_{25}$, có 2 nhóm 4 ô tương đương:\n  + Ghép $\\{1, 9, 17, 25\\} \\Rightarrow C'D'E$ $\\Rightarrow$ **`ABD+AB'D'+A'BE+B'C'D'+C'D'E`**.\n  + Ghép $\\{9, 11, 25, 27\\} \\Rightarrow BC'E$ $\\Rightarrow$ **`ABD+AB'D'+A'BE+BC'E+B'C'D'`**."
+      ]
+    }
+  },
+  {
+    "id": "e5-18",
+    "originalCode": "Câu 18",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 6,
+    "type": "short_answer",
+    "duplicateOf": "e2-09",
+    "question": "Dùng phương pháp Bảng Karnaugh để tối giản hàm Boole sau:\n$$Y(A,B,C,D) = \\sum m(1, 2, 4, 10, 11, 12) + \\sum d(3, 5)$$\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự `A, A', B, B', C, C', D, D'`, không dấu cách.*",
+    "correctAnswer": "A'B'D+BC'D'+B'C",
+    "acceptedAnswers": [
+      "A'B'D+BC'D'+B'C",
+      "A'C'D+BC'D'+B'C",
+      "A'B'D+B'C+BC'D'",
+      "A'C'D+B'C+BC'D'"
+    ],
+    "placeholder": "Nhập biểu thức tối giản (ví dụ: A'B'D+BC'D'+B'C)",
+    "explanation": {
+      "summary": "Có **2 đáp án đúng tương đương**: **`A'B'D+BC'D'+B'C`** hoặc **`A'C'D+BC'D'+B'C`**.",
+      "theoryRef": "Chương 6 – Mục 6.5: Bìa Karnaugh 4 biến có trạng thái tùy định.",
+      "steps": [
+        "Nhóm 4 ô $\\{2, 3(X), 10, 11\\} \\Rightarrow B'C$; nhóm 2 ô $\\{4, 12\\} \\Rightarrow BC'D'$; nhóm 2 ô phủ $m_1$ là $\\{1, 3(X)\\} \\Rightarrow A'B'D$ hoặc $\\{1, 5(X)\\} \\Rightarrow A'C'D$."
+      ]
+    }
+  },
+  {
+    "id": "e5-19",
+    "originalCode": "Câu 19",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 6,
+    "type": "short_answer",
+    "question": "Dùng phương pháp Quine–McCluskey để tối giản hàm Boole 7 biến sau:\n$$Y(A,B,C,D,E,F,G) = \\sum m(60, 62, 80, 81)$$\n\n*Cách viết: `A' = NOT(A)`, dạng tổng các tích, thứ tự chữ cái, không dấu cách.*",
+    "correctAnswer": "AB'CD'E'F'+A'BCDEG'",
+    "acceptedAnswers": ["AB'CD'E'F'+A'BCDEG'", "A'BCDEG'+AB'CD'E'F'"],
+    "placeholder": "Nhập biểu thức tối giản (ví dụ: AB'CD'E'F'+A'BCDEG')",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`AB'CD'E'F'+A'BCDEG'`**.",
+      "theoryRef": "Chương 6 – Mục 6.5: Phương pháp bảng Quine–McCluskey cho hàm nhiều biến ($n > 5$).",
+      "steps": [
+        "Biểu diễn các minterm sang nhị phân 7-bit $(A,B,C,D,E,F,G) = (64,32,16,8,4,2,1)$:\n- $m_{80} = 1010000_2$ (2 bit `1`)\n- $m_{81} = 1010001_2$ (3 bit `1`)\n- $m_{60} = 0111100_2$ (4 bit `1`)\n- $m_{62} = 0111110_2$ (5 bit `1`)",
+        "Ghép các cặp khác nhau đúng 1 bit:\n- $(80, 81)$: `101000-` $\\Rightarrow AB'CD'E'F'$\n- $(60, 62)$: `01111-0` $\\Rightarrow A'BCDEG'$",
+        "Hai tích này không thể ghép tiếp. Sắp theo thứ tự chuẩn (`A` trước `A'`): **`AB'CD'E'F'+A'BCDEG'`**."
+      ]
+    }
+  },
+  {
+    "id": "e5-20",
+    "originalCode": "Câu 20",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 7,
+    "type": "short_answer",
+    "question": "Hàm $F(A,B,C) = \\sum m(1, 3, 5, 6, 7)$ được thực hiện bằng cách sử dụng một bộ MUX 4-1 như hình bên dưới, với $S_1 = A$, $S_0 = C$ (khi $S_1 S_0 = 01$ thì $I_1$ được chọn). Các đầu vào $I_0, I_1, I_2, I_3$ của bộ MUX 4-1 có giá trị logic như thế nào?\n\n*Chú ý cách viết: viết theo thứ tự `I0,I1,I2,I3`, dùng `B'` cho `NOT(B)`, không dùng dấu cách (ví dụ: `B',B,0,1`).*",
+    "image": "/images/exam5/q20_mux4.png",
+    "correctAnswer": "0,1,B,1",
+    "acceptedAnswers": ["0,1,B,1", "0,1,b,1"],
+    "placeholder": "Nhập I0,I1,I2,I3 (ví dụ: 0,1,B,1)",
+    "explanation": {
+      "summary": "Đáp án chính xác là **`0,1,B,1`** *(lưu ý tránh đọc nhầm chữ `B` thành số `8` khi OCR PDF)*.",
+      "theoryRef": "Chương 7 – Mục 7.3: Tổng hợp hàm Boole 3 biến bằng MUX 4-1.",
+      "steps": [
+        "Vì $S_1 = A$, $S_0 = C$, xét từng tổ hợp $(A, C)$ với biến còn lại $B \\in \\{0, 1\\}$ (thứ tự minterm là $ABC = 4A+2B+C$):\n- $I_0$ ($A=0, C=0$): $B=0 \\to m_0=0$; $B=1 \\to m_2=0$ $\\Rightarrow I_0 = 0$.\n- $I_1$ ($A=0, C=1$): $B=0 \\to m_1=1$; $B=1 \\to m_3=1$ $\\Rightarrow I_1 = 1$.\n- $I_2$ ($A=1, C=0$): $B=0 \\to m_4=0$; $B=1 \\to m_6=1$ $\\Rightarrow I_2 = B$.\n- $I_3$ ($A=1, C=1$): $B=0 \\to m_5=1$; $B=1 \\to m_7=1$ $\\Rightarrow I_3 = 1$.",
+        "Kết luận theo thứ tự $I_0, I_1, I_2, I_3$: **`0,1,B,1`**."
+      ]
+    }
+  },
+  {
+    "id": "e5-21",
+    "originalCode": "Câu 21",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 7,
+    "type": "short_answer",
+    "question": "Viết lại hàm logic $Y(D, C, B, A) = \\sum(?)$ cho mạch dùng bộ chọn kênh MUX 8-to-1 như hình vẽ.\n\n*Chú ý cách viết: viết danh sách các minterm tăng dần trong ngoặc tròn, không dấu cách (ví dụ: `(1,2,3,4)`).*",
+    "image": "/images/exam5/q21_mux8.png",
+    "correctAnswer": "(1,2,4,7,9,10,15)",
+    "acceptedAnswers": ["(1,2,4,7,9,10,15)", "1,2,4,7,9,10,15"],
+    "placeholder": "Nhập danh sách minterm, ví dụ: (1,2,4,7,9,10,15)",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`(1,2,4,7,9,10,15)`**.",
+      "theoryRef": "Chương 7 – Mục 7.3: Đọc hàm Boole từ sơ đồ MUX 8-1.",
+      "steps": [
+        "Trọng số $(D, C, B, A) = (8, 4, 2, 1)$ với $S_2 S_1 S_0 = CBA$. Đọc từng đầu vào $I_0..I_7$ trên sơ đồ:\n- $I_0 = 0$ (GND)\n- $I_1 = 1 \\Rightarrow m_1, m_9$\n- $I_2 = 1 \\Rightarrow m_2, m_{10}$\n- $I_3 = 0$ (GND)\n- $I_4 = \\overline{D}$ (qua cổng NOT) $\\Rightarrow m_4$\n- $I_5 = 0$, $I_6 = 0$ (GND)\n- $I_7 = 1 \\Rightarrow m_7, m_{15}$",
+        "Sắp xếp tăng dần: $Y(D,C,B,A) = \\sum m(1, 2, 4, 7, 9, 10, 15)$."
+      ]
+    }
+  },
+  {
+    "id": "e5-22",
+    "originalCode": "Câu 22",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 7,
+    "type": "short_answer",
+    "question": "Viết lại hàm logic $Y(D, C, B, A) = \\sum(?)$ cho mạch dùng bộ chọn kênh MUX 8-to-1 như hình vẽ.\n\n*Chú ý cách viết: viết danh sách các minterm tăng dần trong ngoặc tròn, không dấu cách (ví dụ: `(1,2,3,4)`).*",
+    "image": "/images/exam5/q22_mux8.png",
+    "correctAnswer": "(3,4,5,7,11,12,15)",
+    "acceptedAnswers": ["(3,4,5,7,11,12,15)", "3,4,5,7,11,12,15"],
+    "placeholder": "Nhập danh sách minterm, ví dụ: (3,4,5,7,11,12,15)",
+    "explanation": {
+      "summary": "Đáp án chính xác: **`(3,4,5,7,11,12,15)`**.",
+      "theoryRef": "Chương 7 – Mục 7.3: Đọc hàm Boole từ sơ đồ MUX 8-1.",
+      "steps": [
+        "Đọc từng đầu vào $I_0..I_7$ trên sơ đồ:\n- $I_0 = I_1 = I_2 = 0$ (GND)\n- $I_3 = 1 \\Rightarrow m_3, m_{11}$\n- $I_4 = 1 \\Rightarrow m_4, m_{12}$\n- $I_5 = \\overline{D}$ (qua cổng NOT) $\\Rightarrow m_5$\n- $I_6 = 0$ (GND)\n- $I_7 = 1 \\Rightarrow m_7, m_{15}$",
+        "Sắp xếp tăng dần: $Y(D,C,B,A) = \\sum m(3, 4, 5, 7, 11, 12, 15)$."
+      ]
+    }
+  },
+  {
+    "id": "e5-23",
+    "originalCode": "Câu 23",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 8,
+    "type": "mcq",
+    "question": "Flip-flop JK trong hình sau đồng bộ theo kiểu gì?",
+    "image": "/images/exam5/q23_ff_low.png",
+    "options": [
+      { "id": "A", "text": "Đồng bộ mức cao" },
+      { "id": "B", "text": "Đồng bộ mức thấp" },
+      { "id": "C", "text": "Đồng bộ sườn dương" },
+      { "id": "D", "text": "Đồng bộ sườn âm" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** (Đồng bộ mức thấp).",
+      "theoryRef": "Chương 8 – Mục 8.2: Quy ước ký hiệu xung nhịp CLK.",
+      "steps": [
+        "Ngõ vào `CLK` có **vòng tròn đảo `○`** nhưng **không có hình tam giác `>`** $\\Rightarrow$ kích theo mức thấp (tích cực khi $\\text{CLK} = 0$)."
+      ]
+    }
+  },
+  {
+    "id": "e5-24",
+    "originalCode": "Câu 24",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 8,
+    "type": "mcq",
+    "duplicateOf": "e1-24",
+    "question": "Flip-flop JK trong hình sau đồng bộ theo kiểu gì?",
+    "image": "/images/exam5/q24_ff_falling.png",
+    "options": [
+      { "id": "A", "text": "Đồng bộ sườn dương" },
+      { "id": "B", "text": "Đồng bộ mức cao" },
+      { "id": "C", "text": "Đồng bộ sườn âm" },
+      { "id": "D", "text": "Đồng bộ mức thấp" }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "summary": "Đáp án đúng là **C** (Đồng bộ sườn âm).",
+      "theoryRef": "Chương 8 – Mục 8.2: Quy ước ký hiệu xung nhịp CLK.",
+      "steps": [
+        "Ngõ vào `CLK` có đồng thời **vòng tròn đảo `○`** và **hình tam giác `>`** $\\Rightarrow$ đồng bộ theo sườn âm (cạnh xuống $1 \\to 0$)."
+      ]
+    }
+  },
+  {
+    "id": "e5-25",
+    "originalCode": "Câu 25",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 8,
+    "type": "mcq",
+    "duplicateOf": "e1-03",
+    "question": "Khi thiết kế mạch tuần tự, cần phải xác định điều kiện kích thích cho các Flip-flop tùy theo đáp ứng cần có. Đối với Flip-flop $T$, khi trạng thái hiện tại là $0$ chuyển sang trạng thái tiếp theo là $0$ thì đáp ứng đầu vào cho $T$ là gì?",
+    "options": [
+      { "id": "A", "text": "$T = 1$" },
+      { "id": "B", "text": "$T = 0$" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "summary": "Đáp án đúng là **B** ($T = 0$).",
+      "theoryRef": "Chương 8 – Mục 8.2.4: Bảng kích thích Flip-flop T.",
+      "steps": [
+        "Giữ nguyên trạng thái ($0 \\to 0$) cần $T = 0$."
+      ]
+    }
+  },
+  {
+    "id": "e5-26",
+    "originalCode": "Câu 26",
+    "sourceFile": "[studocu.com] - Thi thử cuối kỳ IT3420_20221 - Đánh giá và Giải đáp câu hỏi 2022.1.pdf",
+    "examId": "exam5_ck20221_a",
+    "examName": "Đề thi thử Cuối kỳ IT3420 (2022.1 – Mã đề A)",
+    "chapter": 8,
+    "type": "essay",
+    "question": "**[Câu tự luận]** Hãy thiết kế hệ thống kiểm tra tính chẵn lẻ (số bit `1` chẵn hay lẻ) của một chuỗi bit đầu vào nối tiếp theo **mô hình Moore**:\n\na. Vẽ sơ đồ trạng thái và lập bảng chuyển trạng thái.\nb. Sử dụng **Flip-flop $D$** và các cổng logic cơ bản để thiết kế và vẽ mạch.\nc. Thiết kế mạch giải mã để hiển thị kết quả chẵn (`0`) / lẻ (`1`) trên một **LED 7 thanh chung Cathode** (xem hình dưới).",
+    "image": "/images/exam5/q26_led7.png",
+    "correctAnswer": "Xem bài giải mẫu chi tiết",
+    "explanation": {
+      "summary": "Bài giải mẫu đầy đủ theo mô hình **Moore** 2 trạng thái ($S_0$: Chẵn / $Z=0$, $S_1$: Lẻ / $Z=1$) dùng 1 Flip-flop $D$ ($D = Q \\oplus X$, $Z = Q$) và mạch giải mã LED 7 thanh chung Cathode hiển thị `0` và `1`.",
+      "theoryRef": "Chương 8 – Mục 8.5, 8.6 & Bài tập 8.3: Thiết kế máy trạng thái Moore kiểm tra chẵn lẻ dùng Flip-flop D.",
+      "diagramSvg": "/images/svg/fsm_exam5_moore_parity.svg",
+      "steps": [
+        "**Phần a – Định nghĩa trạng thái & Bảng chuyển trạng thái (Moore):**\nCần 2 trạng thái (1 Flip-flop $D$, biến trạng thái $Q$):\n- $S_0$ ($Q = 0$): Tổng số bit `1` đã nhận là **chẵn** $\\Rightarrow$ đầu ra $Z = 0$.\n- $S_1$ ($Q = 1$): Tổng số bit `1` đã nhận là **lẻ** $\\Rightarrow$ đầu ra $Z = 1$.\n\n| Trạng thái hiện tại ($Q$) | Đầu vào $X = 0$ ($Q^+$) | Đầu vào $X = 1$ ($Q^+$) | Đầu ra Moore ($Z$) |\n|---|---|---|---|\n| $S_0$ (`0` – Chẵn) | `0` ($S_0$) | `1` ($S_1$) | `0` |\n| $S_1$ (`1` – Lẻ) | `1` ($S_1$) | `0` ($S_0$) | `1` |",
+        "**Phần b – Bảng kích thích Flip-flop $D$ và phương trình mạch:**\nVới Flip-flop $D$, ta có $D = Q^+$. Từ bảng chuyển trạng thái:\n$$D = \\overline{Q}X + Q\\overline{X} = Q \\oplus X, \\qquad Z = Q$$\nMạch gồm **1 Flip-flop $D$** và **1 cổng XOR 2 ngõ vào** (nhận $X$ và $Q$, đầu ra nối vào chân $D$; ngõ ra $Q$ là tín hiệu $Z$).",
+        "**Phần c – Mạch giải mã LED 7 thanh chung Cathode hiển thị `0` (chẵn, $Z=0$) và `1` (lẻ, $Z=1$):**\n\n| Trạng thái | $Z$ | $a$ | $b$ | $c$ | $d$ | $e$ | $f$ | $g$ |\n|---|---|---|---|---|---|---|---|---|\n| Chẵn (`0`) | `0` | 1 | 1 | 1 | 1 | 1 | 1 | 0 |\n| Lẻ (`1`) | `1` | 0 | 1 | 1 | 0 | 0 | 0 | 0 |\n\nBiểu thức tối giản cực gọn:\n- $a = d = e = f = \\overline{Z}$ (dùng trực tiếp chân $\\overline{Q}$ của Flip-flop!)\n- $b = c = 1$ (nối thẳng lên nguồn mức cao $V_{CC}$)\n- $g = 0$ (nối thẳng xuống đất GND)"
+      ]
+    }
+  }
+]
